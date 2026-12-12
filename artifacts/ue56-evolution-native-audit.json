@@ -1,0 +1,1039 @@
+{
+  "format": "ue56-evolution-native-audit-1",
+  "source_sha256": "54fcca2edaeb359867d7bd3fc5bd88687e84ea069488be1b0a011bb3eefae6cc",
+  "entry": "0x6D098 -> 0x1F0552C",
+  "dispatch_table": "0x1F081C4",
+  "row_format": "<BBHHH: method, qualifier, parameter, target, auxiliary",
+  "tested_row_policy": "qualifier=0, auxiliary=0; explicit actual ROM item/move/target IDs",
+  "method_conditions": {
+    "4": "mode=0 and current level >= parameter",
+    "7": "mode in {2,3} and supplied item ID equals parameter; item use path must be independently verified",
+    "16": "mode=0 and one of four learned move IDs equals parameter; no extra level threshold",
+    "19": "mode=0 and level >= parameter and native RTC hour in 18..23 or 0..5",
+    "22": "mode=0 and level >= parameter and native gender code 0 (male)",
+    "23": "mode=0 and level >= parameter and native gender code 254 (female)"
+  },
+  "common_conditions": [
+    "Native held effect 38 blocks evolution except item modes 2/3 (0x1F0555A..0x1F05560 and 0x1F059BE..0x1F059CC).",
+    "Only qualifier=0 and auxiliary=0 are licensed by this audit; nonzero fields can add location, weather, type or other conditions.",
+    "The actual function supports species1200 -> target1201 after its table pointer is relocated in the CPU fixture."
+  ],
+  "native_examples": [
+    {
+      "species": 1,
+      "name": "妙蛙种子",
+      "slot": 0,
+      "offset": "0xF387E8",
+      "method": 4,
+      "qualifier": 0,
+      "parameter": 16,
+      "target": 2,
+      "target_name": "妙蛙草",
+      "auxiliary": 0
+    },
+    {
+      "species": 39,
+      "name": "胖丁",
+      "slot": 0,
+      "offset": "0xF38DD8",
+      "method": 7,
+      "qualifier": 0,
+      "parameter": 94,
+      "target": 40,
+      "target_name": "胖可丁",
+      "auxiliary": 0
+    },
+    {
+      "species": 108,
+      "name": "大舌头",
+      "slot": 0,
+      "offset": "0xF398A0",
+      "method": 16,
+      "qualifier": 0,
+      "parameter": 205,
+      "target": 516,
+      "target_name": "大舌舔",
+      "auxiliary": 0
+    },
+    {
+      "species": 104,
+      "name": "卡拉卡拉",
+      "slot": 0,
+      "offset": "0xF39800",
+      "method": 4,
+      "qualifier": 255,
+      "parameter": 28,
+      "target": 105,
+      "target_name": "嘎啦嘎啦",
+      "auxiliary": 0
+    },
+    {
+      "species": 720,
+      "name": "小狮狮",
+      "slot": 0,
+      "offset": "0xF3F840",
+      "method": 22,
+      "qualifier": 0,
+      "parameter": 35,
+      "target": 721,
+      "target_name": "火炎狮",
+      "auxiliary": 0
+    },
+    {
+      "species": 720,
+      "name": "小狮狮",
+      "slot": 1,
+      "offset": "0xF3F848",
+      "method": 23,
+      "qualifier": 0,
+      "parameter": 35,
+      "target": 999,
+      "target_name": "火炎狮",
+      "auxiliary": 0
+    }
+  ],
+  "byte_evidence": {
+    "entry_jump": {
+      "start": "0x6D098",
+      "end_exclusive": "0x6D0A0",
+      "hex": "004b18472d55f009"
+    },
+    "dispatch": {
+      "start": "0x1F055CC",
+      "end_exclusive": "0x1F055DA",
+      "hex": "2c78222c2ad89d4aa300d3589f46"
+    },
+    "level_and_qualifier": {
+      "start": "0x1F055E0",
+      "end_exclusive": "0x1F05628",
+      "hex": "6b88019a93421fd86b78ff2b00d1eee1fe2b00d1dde100275b46002b00d1ece100230221621f1206120e91425b411b061b0e00d0e1e101221b3c2406240ea2425b411b0600d0d8e1"
+    },
+    "item": {
+      "start": "0x1F0564A",
+      "end_exclusive": "0x1F0565A",
+      "hex": "049b012bebd86b88059a9342e7d1c6e7"
+    },
+    "known_move": {
+      "start": "0x1F057C6",
+      "end_exclusive": "0x1F057F8",
+      "hex": "6b78ff2b00d12ce10d27fe2b00d12fe1a146544600223900200000f0bbf96b88984200d12ae101373f063f0e112ff1d1a246"
+    },
+    "night": {
+      "start": "0x1F05780",
+      "end_exclusive": "0x1F05790",
+      "hex": "05211220fff76afe002800d028e74be7"
+    },
+    "time_helper": {
+      "start": "0x1F0545C",
+      "end_exclusive": "0x1F05498",
+      "hex": "70b50e4b05000c0000f076fb0c4b9a78ac4209d300200300aa4243419442404118400006000e70bd00231800aa42584194425b4118430006000ef4e7"
+    },
+    "gender": {
+      "start": "0x1F05946",
+      "end_exclusive": "0x1F05966",
+      "hex": "5046444b00f003f9fe2800d069e644e65046404b00f0fbf8002800d13de660e6"
+    },
+    "common_mode_and_return": {
+      "start": "0x1F059DA",
+      "end_exclusive": "0x1F059F2",
+      "hex": "b9464b465746002b17d18022bb7f52425340bb77a8881ee6"
+    },
+    "held_effect": {
+      "start": "0x1F05552",
+      "end_exclusive": "0x1F05560",
+      "hex": "1800b94b00f0fdfa262800d12ee2"
+    },
+    "held_effect_item_exception": {
+      "start": "0x1F059BE",
+      "end_exclusive": "0x1F059CE",
+      "hex": "5b46023b1b061b0e012b00d930e6c8e5"
+    },
+    "stone_ui_callback": {
+      "start": "0xFE378",
+      "end_exclusive": "0xFE394",
+      "hex": "00b50006000e034a03491160fef76cfe01bc004728630003757c1b08"
+    },
+    "party_item_callback": {
+      "start": "0x1B7C74",
+      "end_exclusive": "0x1B7C9C",
+      "hex": "70b50e1c0006050e0520ebf691fd0f4a0f4908681060487a0e4c21880022fef745fc000600281dd0"
+    },
+    "party_effect_call": {
+      "start": "0x1B6570",
+      "end_exclusive": "0x1B6582",
+      "hex": "291c331cb5f6c6fb0006000e70bc02bc0847"
+    },
+    "item_effect_id_limit": {
+      "start": "0x6BE70",
+      "end_exclusive": "0x6BE94",
+      "hex": "2004000ca5283bd80549a00040180068002807d1039daf2d07d031e0644002028ce53108"
+    },
+    "item_effect_jump_table": {
+      "start": "0x6C3FA",
+      "end_exclusive": "0x6C430",
+      "hex": "98000349401800688746229d32082a9d320810c4060830c4060830c40608dcc4060800c70608aac90608aac90608aac9060894c90608"
+    },
+    "item_mode2_call": {
+      "start": "0x6C994",
+      "end_exclusive": "0x6C9AA",
+      "hex": "40460221039a00f07dfb0004010c002901d0fff79bfa"
+    }
+  },
+  "existing_stones": [
+    {
+      "item_id": 95,
+      "name": "火之石",
+      "field_callback": "0x80FE379",
+      "effect_pointer": "0x831E4F6",
+      "effect_first6_hex": "000000008000"
+    },
+    {
+      "item_id": 96,
+      "name": "雷之石",
+      "field_callback": "0x80FE379",
+      "effect_pointer": "0x831E4FC",
+      "effect_first6_hex": "000000008000"
+    },
+    {
+      "item_id": 101,
+      "name": "冰之石",
+      "field_callback": "0x80FE379",
+      "effect_pointer": "0x831E508",
+      "effect_first6_hex": "000000008000"
+    }
+  ],
+  "stone_path": [
+    "Field callback 0xFE378 stores 0x081B7C75 at RAM 0x03006328 and opens party flow via 0xFD060; it does not directly call evolution mode2.",
+    "Party callback 0x1B7C74 calls 0x1B6520, then 0x1B6574 invokes 0x6BD04/0x6BD28 item-effect interpreter.",
+    "Item-effect interpreter accepts (itemID-13)<=0xA5, then indexes pointers at 0x31E58C+(itemID-13)*4.",
+    "All three stones have effect byte4 bit7 set; byte4 bit7 dispatch is 0x6C410 slot7 -> 0x6C994.",
+    "0x6C996 sets mode2 and 0x6C99A calls the actual 0x6D098 evolution entry."
+  ],
+  "cpu": {
+    "case_count": 24,
+    "passed": 24,
+    "cases": [
+      {
+        "method": 4,
+        "parameter": 30,
+        "inputs": {
+          "level": 29
+        },
+        "actual": 0,
+        "expected": 0,
+        "passed": true,
+        "pokemon_lookups": [
+          {
+            "lookup": "GetMonData",
+            "field": 12,
+            "value": 0
+          },
+          {
+            "lookup": "GetMonData",
+            "field": 11,
+            "value": 1200
+          },
+          {
+            "lookup": "GetMonData",
+            "field": 56,
+            "value": 29
+          },
+          {
+            "lookup": "GetMonData",
+            "field": 0,
+            "value": 0
+          }
+        ]
+      },
+      {
+        "method": 4,
+        "parameter": 30,
+        "inputs": {
+          "level": 30
+        },
+        "actual": 1201,
+        "expected": 1201,
+        "passed": true,
+        "pokemon_lookups": [
+          {
+            "lookup": "GetMonData",
+            "field": 12,
+            "value": 0
+          },
+          {
+            "lookup": "GetMonData",
+            "field": 11,
+            "value": 1200
+          },
+          {
+            "lookup": "GetMonData",
+            "field": 56,
+            "value": 30
+          },
+          {
+            "lookup": "GetMonData",
+            "field": 0,
+            "value": 0
+          }
+        ]
+      },
+      {
+        "method": 4,
+        "parameter": 30,
+        "inputs": {
+          "level": 31
+        },
+        "actual": 1201,
+        "expected": 1201,
+        "passed": true,
+        "pokemon_lookups": [
+          {
+            "lookup": "GetMonData",
+            "field": 12,
+            "value": 0
+          },
+          {
+            "lookup": "GetMonData",
+            "field": 11,
+            "value": 1200
+          },
+          {
+            "lookup": "GetMonData",
+            "field": 56,
+            "value": 31
+          },
+          {
+            "lookup": "GetMonData",
+            "field": 0,
+            "value": 0
+          }
+        ]
+      },
+      {
+        "method": 4,
+        "parameter": 30,
+        "inputs": {
+          "level": 30,
+          "mode": 2,
+          "item": 30
+        },
+        "actual": 0,
+        "expected": 0,
+        "passed": true,
+        "pokemon_lookups": [
+          {
+            "lookup": "GetMonData",
+            "field": 12,
+            "value": 0
+          },
+          {
+            "lookup": "GetMonData",
+            "field": 11,
+            "value": 1200
+          },
+          {
+            "lookup": "GetMonData",
+            "field": 56,
+            "value": 30
+          },
+          {
+            "lookup": "GetMonData",
+            "field": 0,
+            "value": 0
+          }
+        ]
+      },
+      {
+        "method": 4,
+        "parameter": 30,
+        "inputs": {
+          "level": 30,
+          "hold_effect": 38
+        },
+        "actual": 0,
+        "expected": 0,
+        "passed": true,
+        "pokemon_lookups": [
+          {
+            "lookup": "GetMonData",
+            "field": 12,
+            "value": 0
+          }
+        ]
+      },
+      {
+        "method": 7,
+        "parameter": 96,
+        "inputs": {
+          "mode": 2,
+          "item": 96
+        },
+        "actual": 1201,
+        "expected": 1201,
+        "passed": true,
+        "pokemon_lookups": [
+          {
+            "lookup": "GetMonData",
+            "field": 12,
+            "value": 0
+          },
+          {
+            "lookup": "GetMonData",
+            "field": 11,
+            "value": 1200
+          },
+          {
+            "lookup": "GetMonData",
+            "field": 56,
+            "value": 30
+          },
+          {
+            "lookup": "GetMonData",
+            "field": 0,
+            "value": 0
+          }
+        ]
+      },
+      {
+        "method": 7,
+        "parameter": 96,
+        "inputs": {
+          "mode": 3,
+          "item": 96
+        },
+        "actual": 1201,
+        "expected": 1201,
+        "passed": true,
+        "pokemon_lookups": [
+          {
+            "lookup": "GetMonData",
+            "field": 12,
+            "value": 0
+          },
+          {
+            "lookup": "GetMonData",
+            "field": 11,
+            "value": 1200
+          },
+          {
+            "lookup": "GetMonData",
+            "field": 56,
+            "value": 30
+          },
+          {
+            "lookup": "GetMonData",
+            "field": 0,
+            "value": 0
+          }
+        ]
+      },
+      {
+        "method": 7,
+        "parameter": 96,
+        "inputs": {
+          "mode": 2,
+          "item": 95
+        },
+        "actual": 0,
+        "expected": 0,
+        "passed": true,
+        "pokemon_lookups": [
+          {
+            "lookup": "GetMonData",
+            "field": 12,
+            "value": 0
+          },
+          {
+            "lookup": "GetMonData",
+            "field": 11,
+            "value": 1200
+          },
+          {
+            "lookup": "GetMonData",
+            "field": 56,
+            "value": 30
+          },
+          {
+            "lookup": "GetMonData",
+            "field": 0,
+            "value": 0
+          }
+        ]
+      },
+      {
+        "method": 7,
+        "parameter": 96,
+        "inputs": {
+          "mode": 0,
+          "item": 96
+        },
+        "actual": 0,
+        "expected": 0,
+        "passed": true,
+        "pokemon_lookups": [
+          {
+            "lookup": "GetMonData",
+            "field": 12,
+            "value": 0
+          },
+          {
+            "lookup": "GetMonData",
+            "field": 11,
+            "value": 1200
+          },
+          {
+            "lookup": "GetMonData",
+            "field": 56,
+            "value": 30
+          },
+          {
+            "lookup": "GetMonData",
+            "field": 0,
+            "value": 0
+          }
+        ]
+      },
+      {
+        "method": 16,
+        "parameter": 205,
+        "inputs": {
+          "move": 205
+        },
+        "actual": 1201,
+        "expected": 1201,
+        "passed": true,
+        "pokemon_lookups": [
+          {
+            "lookup": "GetMonData",
+            "field": 12,
+            "value": 0
+          },
+          {
+            "lookup": "GetMonData",
+            "field": 11,
+            "value": 1200
+          },
+          {
+            "lookup": "GetMonData",
+            "field": 56,
+            "value": 30
+          },
+          {
+            "lookup": "GetMonData",
+            "field": 0,
+            "value": 0
+          },
+          {
+            "lookup": "GetMonData",
+            "field": 13,
+            "value": 205
+          }
+        ]
+      },
+      {
+        "method": 16,
+        "parameter": 205,
+        "inputs": {
+          "move": 204
+        },
+        "actual": 0,
+        "expected": 0,
+        "passed": true,
+        "pokemon_lookups": [
+          {
+            "lookup": "GetMonData",
+            "field": 12,
+            "value": 0
+          },
+          {
+            "lookup": "GetMonData",
+            "field": 11,
+            "value": 1200
+          },
+          {
+            "lookup": "GetMonData",
+            "field": 56,
+            "value": 30
+          },
+          {
+            "lookup": "GetMonData",
+            "field": 0,
+            "value": 0
+          },
+          {
+            "lookup": "GetMonData",
+            "field": 13,
+            "value": 204
+          },
+          {
+            "lookup": "GetMonData",
+            "field": 14,
+            "value": 0
+          },
+          {
+            "lookup": "GetMonData",
+            "field": 15,
+            "value": 0
+          },
+          {
+            "lookup": "GetMonData",
+            "field": 16,
+            "value": 0
+          }
+        ]
+      },
+      {
+        "method": 16,
+        "parameter": 205,
+        "inputs": {
+          "move": 205,
+          "mode": 2
+        },
+        "actual": 0,
+        "expected": 0,
+        "passed": true,
+        "pokemon_lookups": [
+          {
+            "lookup": "GetMonData",
+            "field": 12,
+            "value": 0
+          },
+          {
+            "lookup": "GetMonData",
+            "field": 11,
+            "value": 1200
+          },
+          {
+            "lookup": "GetMonData",
+            "field": 56,
+            "value": 30
+          },
+          {
+            "lookup": "GetMonData",
+            "field": 0,
+            "value": 0
+          },
+          {
+            "lookup": "GetMonData",
+            "field": 13,
+            "value": 205
+          }
+        ]
+      },
+      {
+        "method": 19,
+        "parameter": 30,
+        "inputs": {
+          "hour": 17,
+          "level": 30
+        },
+        "actual": 0,
+        "expected": 0,
+        "passed": true,
+        "pokemon_lookups": [
+          {
+            "lookup": "GetMonData",
+            "field": 12,
+            "value": 0
+          },
+          {
+            "lookup": "GetMonData",
+            "field": 11,
+            "value": 1200
+          },
+          {
+            "lookup": "GetMonData",
+            "field": 56,
+            "value": 30
+          },
+          {
+            "lookup": "GetMonData",
+            "field": 0,
+            "value": 0
+          }
+        ]
+      },
+      {
+        "method": 19,
+        "parameter": 30,
+        "inputs": {
+          "hour": 18,
+          "level": 30
+        },
+        "actual": 1201,
+        "expected": 1201,
+        "passed": true,
+        "pokemon_lookups": [
+          {
+            "lookup": "GetMonData",
+            "field": 12,
+            "value": 0
+          },
+          {
+            "lookup": "GetMonData",
+            "field": 11,
+            "value": 1200
+          },
+          {
+            "lookup": "GetMonData",
+            "field": 56,
+            "value": 30
+          },
+          {
+            "lookup": "GetMonData",
+            "field": 0,
+            "value": 0
+          }
+        ]
+      },
+      {
+        "method": 19,
+        "parameter": 30,
+        "inputs": {
+          "hour": 23,
+          "level": 30
+        },
+        "actual": 1201,
+        "expected": 1201,
+        "passed": true,
+        "pokemon_lookups": [
+          {
+            "lookup": "GetMonData",
+            "field": 12,
+            "value": 0
+          },
+          {
+            "lookup": "GetMonData",
+            "field": 11,
+            "value": 1200
+          },
+          {
+            "lookup": "GetMonData",
+            "field": 56,
+            "value": 30
+          },
+          {
+            "lookup": "GetMonData",
+            "field": 0,
+            "value": 0
+          }
+        ]
+      },
+      {
+        "method": 19,
+        "parameter": 30,
+        "inputs": {
+          "hour": 0,
+          "level": 30
+        },
+        "actual": 1201,
+        "expected": 1201,
+        "passed": true,
+        "pokemon_lookups": [
+          {
+            "lookup": "GetMonData",
+            "field": 12,
+            "value": 0
+          },
+          {
+            "lookup": "GetMonData",
+            "field": 11,
+            "value": 1200
+          },
+          {
+            "lookup": "GetMonData",
+            "field": 56,
+            "value": 30
+          },
+          {
+            "lookup": "GetMonData",
+            "field": 0,
+            "value": 0
+          }
+        ]
+      },
+      {
+        "method": 19,
+        "parameter": 30,
+        "inputs": {
+          "hour": 5,
+          "level": 30
+        },
+        "actual": 1201,
+        "expected": 1201,
+        "passed": true,
+        "pokemon_lookups": [
+          {
+            "lookup": "GetMonData",
+            "field": 12,
+            "value": 0
+          },
+          {
+            "lookup": "GetMonData",
+            "field": 11,
+            "value": 1200
+          },
+          {
+            "lookup": "GetMonData",
+            "field": 56,
+            "value": 30
+          },
+          {
+            "lookup": "GetMonData",
+            "field": 0,
+            "value": 0
+          }
+        ]
+      },
+      {
+        "method": 19,
+        "parameter": 30,
+        "inputs": {
+          "hour": 6,
+          "level": 30
+        },
+        "actual": 0,
+        "expected": 0,
+        "passed": true,
+        "pokemon_lookups": [
+          {
+            "lookup": "GetMonData",
+            "field": 12,
+            "value": 0
+          },
+          {
+            "lookup": "GetMonData",
+            "field": 11,
+            "value": 1200
+          },
+          {
+            "lookup": "GetMonData",
+            "field": 56,
+            "value": 30
+          },
+          {
+            "lookup": "GetMonData",
+            "field": 0,
+            "value": 0
+          }
+        ]
+      },
+      {
+        "method": 19,
+        "parameter": 30,
+        "inputs": {
+          "hour": 20,
+          "level": 29
+        },
+        "actual": 0,
+        "expected": 0,
+        "passed": true,
+        "pokemon_lookups": [
+          {
+            "lookup": "GetMonData",
+            "field": 12,
+            "value": 0
+          },
+          {
+            "lookup": "GetMonData",
+            "field": 11,
+            "value": 1200
+          },
+          {
+            "lookup": "GetMonData",
+            "field": 56,
+            "value": 29
+          },
+          {
+            "lookup": "GetMonData",
+            "field": 0,
+            "value": 0
+          }
+        ]
+      },
+      {
+        "method": 22,
+        "parameter": 18,
+        "inputs": {
+          "gender": 0,
+          "level": 18
+        },
+        "actual": 1201,
+        "expected": 1201,
+        "passed": true,
+        "pokemon_lookups": [
+          {
+            "lookup": "GetMonData",
+            "field": 12,
+            "value": 0
+          },
+          {
+            "lookup": "GetMonData",
+            "field": 11,
+            "value": 1200
+          },
+          {
+            "lookup": "GetMonData",
+            "field": 56,
+            "value": 18
+          },
+          {
+            "lookup": "GetMonData",
+            "field": 0,
+            "value": 0
+          }
+        ]
+      },
+      {
+        "method": 22,
+        "parameter": 18,
+        "inputs": {
+          "gender": 254,
+          "level": 18
+        },
+        "actual": 0,
+        "expected": 0,
+        "passed": true,
+        "pokemon_lookups": [
+          {
+            "lookup": "GetMonData",
+            "field": 12,
+            "value": 0
+          },
+          {
+            "lookup": "GetMonData",
+            "field": 11,
+            "value": 1200
+          },
+          {
+            "lookup": "GetMonData",
+            "field": 56,
+            "value": 18
+          },
+          {
+            "lookup": "GetMonData",
+            "field": 0,
+            "value": 0
+          }
+        ]
+      },
+      {
+        "method": 22,
+        "parameter": 18,
+        "inputs": {
+          "gender": 255,
+          "level": 18
+        },
+        "actual": 0,
+        "expected": 0,
+        "passed": true,
+        "pokemon_lookups": [
+          {
+            "lookup": "GetMonData",
+            "field": 12,
+            "value": 0
+          },
+          {
+            "lookup": "GetMonData",
+            "field": 11,
+            "value": 1200
+          },
+          {
+            "lookup": "GetMonData",
+            "field": 56,
+            "value": 18
+          },
+          {
+            "lookup": "GetMonData",
+            "field": 0,
+            "value": 0
+          }
+        ]
+      },
+      {
+        "method": 23,
+        "parameter": 18,
+        "inputs": {
+          "gender": 254,
+          "level": 18
+        },
+        "actual": 1201,
+        "expected": 1201,
+        "passed": true,
+        "pokemon_lookups": [
+          {
+            "lookup": "GetMonData",
+            "field": 12,
+            "value": 0
+          },
+          {
+            "lookup": "GetMonData",
+            "field": 11,
+            "value": 1200
+          },
+          {
+            "lookup": "GetMonData",
+            "field": 56,
+            "value": 18
+          },
+          {
+            "lookup": "GetMonData",
+            "field": 0,
+            "value": 0
+          }
+        ]
+      },
+      {
+        "method": 23,
+        "parameter": 18,
+        "inputs": {
+          "gender": 0,
+          "level": 18
+        },
+        "actual": 0,
+        "expected": 0,
+        "passed": true,
+        "pokemon_lookups": [
+          {
+            "lookup": "GetMonData",
+            "field": 12,
+            "value": 0
+          },
+          {
+            "lookup": "GetMonData",
+            "field": 11,
+            "value": 1200
+          },
+          {
+            "lookup": "GetMonData",
+            "field": 56,
+            "value": 18
+          },
+          {
+            "lookup": "GetMonData",
+            "field": 0,
+            "value": 0
+          }
+        ]
+      }
+    ],
+    "fixture": "Memory-only table at 0x1E00000; species1200 ->1201; source ROM code unmodified",
+    "stubs": {
+      "0x6A518": "GetMonData controlled fields listed for each test",
+      "0xD74DC": "Held effect lookup, default0 or explicit38",
+      "0x6D070": "Nature lookup returns0",
+      "0x2E7BE0": "Unsigned remainder helper returns0 for personality0",
+      "0x69FC4": "Gender lookup returns explicit native code",
+      "0x2F588": "RTC refresh returns without overwriting controlled hour at0x03005CFA",
+      "0x03000000": "Stop after normal function return"
+    }
+  },
+  "limitations": [
+    "These 24 CPU cases test the full actual evolution selection function with controlled external lookups, not full menu use, bag consumption, animation or saved evolved Pokemon.",
+    "Stone menu/effect path is byte-verified static evidence only, not exercised end to end by these CPU cases.",
+    "New Armor/Teacup IDs cannot use the old effect interpreter merely by copying an item record/callback: its itemID<=178 bound and indexed effect table still apply.",
+    "Night means this engine's RTC18:00..05:59. Equivalence to another game's time system is outside this audit.",
+    "No implementation is established for battle move-use counters, walking counters, multiplayer, family-size randomness, recoil totals, coin counts or unsupported source conditions.",
+    "Native method26 is party-type plus level, not generic night evolution. Method18 has a species797 time exception and was not licensed here."
+  ]
+}

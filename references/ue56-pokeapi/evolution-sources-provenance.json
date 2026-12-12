@@ -1,0 +1,90 @@
+{
+  "format": "ue56-evolution-sources-provenance-1",
+  "source_rom_sha256": "54fcca2edaeb359867d7bd3fc5bd88687e84ea069488be1b0a011bb3eefae6cc",
+  "files": [
+    {
+      "path": "references/ue56-upstream/include/config/overworld.h",
+      "bytes": 17566,
+      "sha256": "85d30914688cbc1c24226568977333fc3656befc558f3840d8b1c2c3671cb2fd",
+      "repository": "https://github.com/rh-hideout/pokeemerald-expansion",
+      "commit": "201cbf9668b92cf66eabff8ba31aeef5314f6a1a",
+      "url": "https://raw.githubusercontent.com/rh-hideout/pokeemerald-expansion/201cbf9668b92cf66eabff8ba31aeef5314f6a1a/include/config/overworld.h",
+      "retrieval": "existing fixed-commit local archive"
+    },
+    {
+      "path": "references/ue56-upstream/include/constants/rtc.h",
+      "bytes": 2862,
+      "sha256": "727c2e6197403246e3576ae75151fc629e2afec51b0845b305af298a12e37e28",
+      "repository": "https://github.com/rh-hideout/pokeemerald-expansion",
+      "commit": "201cbf9668b92cf66eabff8ba31aeef5314f6a1a",
+      "url": "https://raw.githubusercontent.com/rh-hideout/pokeemerald-expansion/201cbf9668b92cf66eabff8ba31aeef5314f6a1a/include/constants/rtc.h",
+      "retrieval": "existing fixed-commit local archive"
+    },
+    {
+      "path": "references/ue56-upstream/src/rtc.c",
+      "bytes": 11486,
+      "sha256": "65e00b2f5a452fce33d4217f469c836f550f9d6c4a5ff972b6bab14010e46dd0",
+      "repository": "https://github.com/rh-hideout/pokeemerald-expansion",
+      "commit": "201cbf9668b92cf66eabff8ba31aeef5314f6a1a",
+      "url": "https://raw.githubusercontent.com/rh-hideout/pokeemerald-expansion/201cbf9668b92cf66eabff8ba31aeef5314f6a1a/src/rtc.c",
+      "retrieval": "existing fixed-commit local archive"
+    },
+    {
+      "path": "references/ue56-upstream/src/pokemon.c",
+      "bytes": 238033,
+      "sha256": "71ba1102b4f8ae253ed067613ef29dd8273ea59a995e38f315666655051aecf3",
+      "repository": "https://github.com/rh-hideout/pokeemerald-expansion",
+      "commit": "201cbf9668b92cf66eabff8ba31aeef5314f6a1a",
+      "url": "https://raw.githubusercontent.com/rh-hideout/pokeemerald-expansion/201cbf9668b92cf66eabff8ba31aeef5314f6a1a/src/pokemon.c",
+      "retrieval": "existing fixed-commit local archive"
+    },
+    {
+      "path": "references/scarlet-violet/src_data_items.h",
+      "bytes": 506153,
+      "sha256": "107f1b78a457f3a9c48749f325d674b62fe559b0ebfc365db13e82b00b19ecd3",
+      "repository": "https://github.com/rh-hideout/pokeemerald-expansion",
+      "commit": "201cbf9668b92cf66eabff8ba31aeef5314f6a1a",
+      "url": "https://raw.githubusercontent.com/rh-hideout/pokeemerald-expansion/201cbf9668b92cf66eabff8ba31aeef5314f6a1a/src/data/items.h",
+      "retrieval": "existing fixed-commit local source"
+    },
+    {
+      "path": "references/ue56-pokeapi/items.csv",
+      "bytes": 59564,
+      "sha256": "f08cd6dc30b447cb91cbe9232c79052e8521f32f6105bb1489b5bfabf4ca3241",
+      "repository": "https://github.com/PokeAPI/pokeapi",
+      "commit": "e4f981e5cb03c1fe33d436b1ee8e1197fbb0af84",
+      "url": "https://raw.githubusercontent.com/PokeAPI/pokeapi/e4f981e5cb03c1fe33d436b1ee8e1197fbb0af84/data/v2/csv/items.csv",
+      "retrieval": "immutable raw commit download"
+    },
+    {
+      "path": "references/ue56-pokeapi/item_names.csv",
+      "bytes": 498541,
+      "sha256": "26a46cb2e0a9e47e7a17115b9cce8b30d23f24d616f9c2aa44cbe7d8e0dea5c2",
+      "repository": "https://github.com/PokeAPI/pokeapi",
+      "commit": "e4f981e5cb03c1fe33d436b1ee8e1197fbb0af84",
+      "url": "https://raw.githubusercontent.com/PokeAPI/pokeapi/e4f981e5cb03c1fe33d436b1ee8e1197fbb0af84/data/v2/csv/item_names.csv",
+      "retrieval": "immutable raw commit download"
+    },
+    {
+      "path": "references/ue56-pokeapi/pokemon_evolution.csv",
+      "bytes": 37836,
+      "sha256": "e78be51c8805551fffccd5551a556e752e4a76ff1b52482b53b409dd3882e1dd",
+      "repository": "https://github.com/PokeAPI/pokeapi",
+      "commit": "e4f981e5cb03c1fe33d436b1ee8e1197fbb0af84",
+      "url": "https://raw.githubusercontent.com/PokeAPI/pokeapi/e4f981e5cb03c1fe33d436b1ee8e1197fbb0af84/data/v2/csv/pokemon_evolution.csv",
+      "retrieval": "immutable raw commit download"
+    },
+    {
+      "path": "artifacts/ue56-evolution-native-audit.json",
+      "bytes": 26210,
+      "sha256": "2b4505601b191892285c6062e4cf9e3dff2816a79b229fe4adef3471bb078703",
+      "retrieval": "existing local derived evidence; see referenced provenance"
+    },
+    {
+      "path": "references/sv-champions/data/01-pokemon.csv",
+      "bytes": 25130,
+      "sha256": "14991acc4f7cd0c28f712141c43e896fa12f22b7f2cb917513f9e4ff327824c0",
+      "retrieval": "existing local derived evidence; see referenced provenance"
+    }
+  ]
+}

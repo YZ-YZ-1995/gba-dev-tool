@@ -1,0 +1,121 @@
+﻿record_id,category,name_zh,name_en,source_work,version_group,generation,release_date,source_ids,verification,notes,national_dex_no,genus_zh,types,abilities,base_stats_hp_atk_def_spa_spd_spe,base_stat_total,is_legendary,is_mythical,paradox_group,variety_count,varieties
+PKM-0906,pokemon,新叶喵,sprigatito,宝可梦 朱/紫（本体）,,9,2022-11-18,S01;S02,api,,906,草猫宝可梦,grass,overgrow|protean,40|61|54|45|45|65,310,false,false,,1,sprigatito
+PKM-0907,pokemon,蒂蕾喵,floragato,宝可梦 朱/紫（本体）,,9,2022-11-18,S01;S02,api,,907,草猫宝可梦,grass,overgrow|protean,61|80|63|60|63|83,410,false,false,,1,floragato
+PKM-0908,pokemon,魔幻假面喵,meowscarada,宝可梦 朱/紫（本体）,,9,2022-11-18,S01;S02,api,,908,魔术师宝可梦,grass|dark,overgrow|protean,76|110|70|81|70|123,530,false,false,,1,meowscarada
+PKM-0909,pokemon,呆火鳄,fuecoco,宝可梦 朱/紫（本体）,,9,2022-11-18,S01;S02,api,,909,火鳄宝可梦,fire,blaze|unaware,67|45|59|63|40|36,310,false,false,,1,fuecoco
+PKM-0910,pokemon,炙烫鳄,crocalor,宝可梦 朱/紫（本体）,,9,2022-11-18,S01;S02,api,,910,火鳄宝可梦,fire,blaze|unaware,81|55|78|90|58|49,411,false,false,,1,crocalor
+PKM-0911,pokemon,骨纹巨声鳄,skeledirge,宝可梦 朱/紫（本体）,,9,2022-11-18,S01;S02,api,,911,歌手宝可梦,fire|ghost,blaze|unaware,104|75|100|110|75|66,530,false,false,,1,skeledirge
+PKM-0912,pokemon,润水鸭,quaxly,宝可梦 朱/紫（本体）,,9,2022-11-18,S01;S02,api,,912,小鸭宝可梦,water,torrent|moxie,55|65|45|50|45|50,310,false,false,,1,quaxly
+PKM-0913,pokemon,涌跃鸭,quaxwell,宝可梦 朱/紫（本体）,,9,2022-11-18,S01;S02,api,,913,习艺宝可梦,water,torrent|moxie,70|85|65|65|60|65,410,false,false,,1,quaxwell
+PKM-0914,pokemon,狂欢浪舞鸭,quaquaval,宝可梦 朱/紫（本体）,,9,2022-11-18,S01;S02,api,,914,舞者宝可梦,water|fighting,torrent|moxie,85|120|80|85|75|85,530,false,false,,1,quaquaval
+PKM-0915,pokemon,爱吃豚,lechonk,宝可梦 朱/紫（本体）,,9,2022-11-18,S01;S02,api,,915,猪宝可梦,normal,aroma-veil|gluttony|thick-fat,54|45|40|35|45|35,254,false,false,,1,lechonk
+PKM-0916,pokemon,飘香豚,oinkologne,宝可梦 朱/紫（本体）,,9,2022-11-18,S01;S02,api,,916,猪宝可梦,normal,lingering-aroma|gluttony|thick-fat,110|100|75|59|80|65,489,false,false,,2,oinkologne-male|oinkologne-female
+PKM-0917,pokemon,团珠蛛,tarountula,宝可梦 朱/紫（本体）,,9,2022-11-18,S01;S02,api,,917,线球宝可梦,bug,insomnia|stakeout,35|41|45|29|40|20,210,false,false,,1,tarountula
+PKM-0918,pokemon,操陷蛛,spidops,宝可梦 朱/紫（本体）,,9,2022-11-18,S01;S02,api,,918,陷阱宝可梦,bug,insomnia|stakeout,60|79|92|52|86|35,404,false,false,,1,spidops
+PKM-0919,pokemon,豆蟋蟀,nymble,宝可梦 朱/紫（本体）,,9,2022-11-18,S01;S02,api,,919,蝗虫宝可梦,bug,swarm|tinted-lens,33|46|40|21|25|45,210,false,false,,1,nymble
+PKM-0920,pokemon,烈腿蝗,lokix,宝可梦 朱/紫（本体）,,9,2022-11-18,S01;S02,api,,920,蝗虫宝可梦,bug|dark,swarm|tinted-lens,71|102|78|52|55|92,450,false,false,,1,lokix
+PKM-0921,pokemon,布拨,pawmi,宝可梦 朱/紫（本体）,,9,2022-11-18,S01;S02,api,,921,鼠宝可梦,electric,static|natural-cure|iron-fist,45|50|20|40|25|60,240,false,false,,1,pawmi
+PKM-0922,pokemon,布土拨,pawmo,宝可梦 朱/紫（本体）,,9,2022-11-18,S01;S02,api,,922,鼠宝可梦,electric|fighting,volt-absorb|natural-cure|iron-fist,60|75|40|50|40|85,350,false,false,,1,pawmo
+PKM-0923,pokemon,巴布土拨,pawmot,宝可梦 朱/紫（本体）,,9,2022-11-18,S01;S02,api,,923,押掌宝可梦,electric|fighting,volt-absorb|natural-cure|iron-fist,70|115|70|70|60|105,490,false,false,,1,pawmot
+PKM-0924,pokemon,一对鼠,tandemaus,宝可梦 朱/紫（本体）,,9,2022-11-18,S01;S02,api,,924,成对宝可梦,normal,run-away|pickup|own-tempo,50|50|45|40|45|75,305,false,false,,1,tandemaus
+PKM-0925,pokemon,一家鼠,maushold,宝可梦 朱/紫（本体）,,9,2022-11-18,S01;S02,api,,925,家族宝可梦,normal,friend-guard|cheek-pouch|technician,74|75|70|65|75|111,470,false,false,,2,maushold-family-of-four|maushold-family-of-three
+PKM-0926,pokemon,狗仔包,fidough,宝可梦 朱/紫（本体）,,9,2022-11-18,S01;S02,api,,926,小狗宝可梦,fairy,own-tempo|klutz,37|55|70|30|55|65,312,false,false,,1,fidough
+PKM-0927,pokemon,麻花犬,dachsbun,宝可梦 朱/紫（本体）,,9,2022-11-18,S01;S02,api,,927,狗宝可梦,fairy,well-baked-body|aroma-veil,57|80|115|50|80|95,477,false,false,,1,dachsbun
+PKM-0928,pokemon,迷你芙,smoliv,宝可梦 朱/紫（本体）,,9,2022-11-18,S01;S02,api,,928,橄榄宝可梦,grass|normal,early-bird|harvest,41|35|45|58|51|30,260,false,false,,1,smoliv
+PKM-0929,pokemon,奥利纽,dolliv,宝可梦 朱/紫（本体）,,9,2022-11-18,S01;S02,api,,929,橄榄宝可梦,grass|normal,early-bird|harvest,52|53|60|78|78|33,354,false,false,,1,dolliv
+PKM-0930,pokemon,奥利瓦,arboliva,宝可梦 朱/紫（本体）,,9,2022-11-18,S01;S02,api,,930,橄榄宝可梦,grass|normal,seed-sower|harvest,78|69|90|125|109|39,510,false,false,,1,arboliva
+PKM-0931,pokemon,怒鹦哥,squawkabilly,宝可梦 朱/紫（本体）,,9,2022-11-18,S01;S02,api,,931,鹦鹉宝可梦,normal|flying,intimidate|hustle|guts,82|96|51|45|51|92,417,false,false,,4,squawkabilly-green-plumage|squawkabilly-blue-plumage|squawkabilly-yellow-plumage|squawkabilly-white-plumage
+PKM-0932,pokemon,盐石宝,nacli,宝可梦 朱/紫（本体）,,9,2022-11-18,S01;S02,api,,932,岩盐宝可梦,rock,purifying-salt|sturdy|clear-body,55|55|75|35|35|25,280,false,false,,1,nacli
+PKM-0933,pokemon,盐石垒,naclstack,宝可梦 朱/紫（本体）,,9,2022-11-18,S01;S02,api,,933,岩盐宝可梦,rock,purifying-salt|sturdy|clear-body,60|60|100|35|65|35,355,false,false,,1,naclstack
+PKM-0934,pokemon,盐石巨灵,garganacl,宝可梦 朱/紫（本体）,,9,2022-11-18,S01;S02,api,,934,岩盐宝可梦,rock,purifying-salt|sturdy|clear-body,100|100|130|45|90|35,500,false,false,,1,garganacl
+PKM-0935,pokemon,炭小侍,charcadet,宝可梦 朱/紫（本体）,,9,2022-11-18,S01;S02,api,,935,小火星宝可梦,fire,flash-fire|flame-body,40|50|40|50|40|35,255,false,false,,1,charcadet
+PKM-0936,pokemon,红莲铠骑,armarouge,宝可梦 朱/紫（本体）,,9,2022-11-18,S01;S02,api,,936,火战士宝可梦,fire|psychic,flash-fire|weak-armor,85|60|100|125|80|75,525,false,false,,1,armarouge
+PKM-0937,pokemon,苍炎刃鬼,ceruledge,宝可梦 朱/紫（本体）,,9,2022-11-18,S01;S02,api,,937,火剑士宝可梦,fire|ghost,flash-fire|weak-armor,75|125|80|60|100|85,525,false,false,,1,ceruledge
+PKM-0938,pokemon,光蚪仔,tadbulb,宝可梦 朱/紫（本体）,,9,2022-11-18,S01;S02,api,,938,电蝌蚪宝可梦,electric,own-tempo|static|damp,61|31|41|59|35|45,272,false,false,,1,tadbulb
+PKM-0939,pokemon,电肚蛙,bellibolt,宝可梦 朱/紫（本体）,,9,2022-11-18,S01;S02,api,,939,电蛙宝可梦,electric,electromorphosis|static|damp,109|64|91|103|83|45,495,false,false,,1,bellibolt
+PKM-0940,pokemon,电海燕,wattrel,宝可梦 朱/紫（本体）,,9,2022-11-18,S01;S02,api,,940,海燕宝可梦,electric|flying,wind-power|volt-absorb|competitive,40|40|35|55|40|70,280,false,false,,1,wattrel
+PKM-0941,pokemon,大电海燕,kilowattrel,宝可梦 朱/紫（本体）,,9,2022-11-18,S01;S02,api,,941,军舰鸟宝可梦,electric|flying,wind-power|volt-absorb|competitive,70|70|60|105|60|125,490,false,false,,1,kilowattrel
+PKM-0942,pokemon,偶叫獒,maschiff,宝可梦 朱/紫（本体）,,9,2022-11-18,S01;S02,api,,942,小辈宝可梦,dark,intimidate|run-away|stakeout,60|78|60|40|51|51,340,false,false,,1,maschiff
+PKM-0943,pokemon,獒教父,mabosstiff,宝可梦 朱/紫（本体）,,9,2022-11-18,S01;S02,api,,943,大佬宝可梦,dark,intimidate|guard-dog|stakeout,80|120|90|60|70|85,505,false,false,,1,mabosstiff
+PKM-0944,pokemon,滋汁鼹,shroodle,宝可梦 朱/紫（本体）,,9,2022-11-18,S01;S02,api,,944,毒鼠宝可梦,poison|normal,unburden|pickpocket|prankster,40|65|35|40|35|75,290,false,false,,1,shroodle
+PKM-0945,pokemon,涂标客,grafaiai,宝可梦 朱/紫（本体）,,9,2022-11-18,S01;S02,api,,945,毒猴宝可梦,poison|normal,unburden|poison-touch|prankster,63|95|65|80|72|110,485,false,false,,1,grafaiai
+PKM-0946,pokemon,纳噬草,bramblin,宝可梦 朱/紫（本体）,,9,2022-11-18,S01;S02,api,,946,滚草宝可梦,grass|ghost,wind-rider|infiltrator,40|65|30|45|35|60,275,false,false,,1,bramblin
+PKM-0947,pokemon,怖纳噬草,brambleghast,宝可梦 朱/紫（本体）,,9,2022-11-18,S01;S02,api,,947,滚草宝可梦,grass|ghost,wind-rider|infiltrator,55|115|70|80|70|90,480,false,false,,1,brambleghast
+PKM-0948,pokemon,原野水母,toedscool,宝可梦 朱/紫（本体）,,9,2022-11-18,S01;S02,api,,948,木耳宝可梦,ground|grass,mycelium-might,40|40|35|50|100|70,335,false,false,,1,toedscool
+PKM-0949,pokemon,陆地水母,toedscruel,宝可梦 朱/紫（本体）,,9,2022-11-18,S01;S02,api,,949,木耳宝可梦,ground|grass,mycelium-might,80|70|65|80|120|100,515,false,false,,1,toedscruel
+PKM-0950,pokemon,毛崖蟹,klawf,宝可梦 朱/紫（本体）,,9,2022-11-18,S01;S02,api,,950,埋伏宝可梦,rock,anger-shell|shell-armor|regenerator,70|100|115|35|55|75,450,false,false,,1,klawf
+PKM-0951,pokemon,热辣娃,capsakid,宝可梦 朱/紫（本体）,,9,2022-11-18,S01;S02,api,,951,热辣宝可梦,grass,chlorophyll|insomnia|klutz,50|62|40|62|40|50,304,false,false,,1,capsakid
+PKM-0952,pokemon,狠辣椒,scovillain,宝可梦 朱/紫（本体）,,9,2022-11-18,S01;S02,api,,952,热辣宝可梦,grass|fire,chlorophyll|insomnia|moody,65|108|65|108|65|75,486,false,false,,2,scovillain|scovillain-mega
+PKM-0953,pokemon,虫滚泥,rellor,宝可梦 朱/紫（本体）,,9,2022-11-18,S01;S02,api,,953,滚动宝可梦,bug,compound-eyes|shed-skin,41|50|60|31|58|30,270,false,false,,1,rellor
+PKM-0954,pokemon,虫甲圣,rabsca,宝可梦 朱/紫（本体）,,9,2022-11-18,S01;S02,api,,954,滚动宝可梦,bug|psychic,synchronize|telepathy,75|50|85|115|100|45,470,false,false,,1,rabsca
+PKM-0955,pokemon,飘飘雏,flittle,宝可梦 朱/紫（本体）,,9,2022-11-18,S01;S02,api,,955,褶边宝可梦,psychic,anticipation|frisk|speed-boost,30|35|30|55|30|75,255,false,false,,1,flittle
+PKM-0956,pokemon,超能艳鸵,espathra,宝可梦 朱/紫（本体）,,9,2022-11-18,S01;S02,api,,956,鸵鸟宝可梦,psychic,opportunist|frisk|speed-boost,95|60|60|101|60|105,481,false,false,,1,espathra
+PKM-0957,pokemon,小锻匠,tinkatink,宝可梦 朱/紫（本体）,,9,2022-11-18,S01;S02,api,,957,锤炼宝可梦,fairy|steel,mold-breaker|own-tempo|pickpocket,50|45|45|35|64|58,297,false,false,,1,tinkatink
+PKM-0958,pokemon,巧锻匠,tinkatuff,宝可梦 朱/紫（本体）,,9,2022-11-18,S01;S02,api,,958,锤子宝可梦,fairy|steel,mold-breaker|own-tempo|pickpocket,65|55|55|45|82|78,380,false,false,,1,tinkatuff
+PKM-0959,pokemon,巨锻匠,tinkaton,宝可梦 朱/紫（本体）,,9,2022-11-18,S01;S02,api,,959,锤子宝可梦,fairy|steel,mold-breaker|own-tempo|pickpocket,85|75|77|70|105|94,506,false,false,,1,tinkaton
+PKM-0960,pokemon,海地鼠,wiglett,宝可梦 朱/紫（本体）,,9,2022-11-18,S01;S02,api,,960,糯鳗宝可梦,water,gooey|rattled|sand-veil,10|55|25|35|25|95,245,false,false,,1,wiglett
+PKM-0961,pokemon,三海地鼠,wugtrio,宝可梦 朱/紫（本体）,,9,2022-11-18,S01;S02,api,,961,糯鳗宝可梦,water,gooey|rattled|sand-veil,35|100|50|50|70|120,425,false,false,,1,wugtrio
+PKM-0962,pokemon,下石鸟,bombirdier,宝可梦 朱/紫（本体）,,9,2022-11-18,S01;S02,api,,962,掉东西宝可梦,flying|dark,big-pecks|keen-eye|rocky-payload,70|103|85|60|85|82,485,false,false,,1,bombirdier
+PKM-0963,pokemon,波普海豚,finizen,宝可梦 朱/紫（本体）,,9,2022-11-18,S01;S02,api,,963,海豚宝可梦,water,water-veil,70|45|40|45|40|75,315,false,false,,1,finizen
+PKM-0964,pokemon,海豚侠,palafin,宝可梦 朱/紫（本体）,,9,2022-11-18,S01;S02,api,,964,海豚宝可梦,water,zero-to-hero,100|70|72|53|62|100,457,false,false,,2,palafin-zero|palafin-hero
+PKM-0965,pokemon,噗隆隆,varoom,宝可梦 朱/紫（本体）,,9,2022-11-18,S01;S02,api,,965,单汽缸宝可梦,steel|poison,overcoat|slow-start,45|70|63|30|45|47,300,false,false,,1,varoom
+PKM-0966,pokemon,普隆隆姆,revavroom,宝可梦 朱/紫（本体）,,9,2022-11-18,S01;S02,api,,966,多汽缸宝可梦,steel|poison,overcoat|filter,80|119|90|54|67|90,500,false,false,,1,revavroom
+PKM-0967,pokemon,摩托蜥,cyclizar,宝可梦 朱/紫（本体）,,9,2022-11-18,S01;S02,api,,967,坐骑宝可梦,dragon|normal,shed-skin|regenerator,70|95|65|85|65|121,501,false,false,,1,cyclizar
+PKM-0968,pokemon,拖拖蚓,orthworm,宝可梦 朱/紫（本体）,,9,2022-11-18,S01;S02,api,,968,蚯蚓宝可梦,steel,earth-eater|sand-veil,70|85|145|60|55|65,480,false,false,,1,orthworm
+PKM-0969,pokemon,晶光芽,glimmet,宝可梦 朱/紫（本体）,,9,2022-11-18,S01;S02,api,,969,矿石宝可梦,rock|poison,toxic-debris|corrosion,48|35|42|105|60|60,350,false,false,,1,glimmet
+PKM-0970,pokemon,晶光花,glimmora,宝可梦 朱/紫（本体）,,9,2022-11-18,S01;S02,api,,970,矿石宝可梦,rock|poison,toxic-debris|corrosion,83|55|90|130|81|86,525,false,false,,2,glimmora|glimmora-mega
+PKM-0971,pokemon,墓仔狗,greavard,宝可梦 朱/紫（本体）,,9,2022-11-18,S01;S02,api,,971,鬼犬宝可梦,ghost,pickup|fluffy,50|61|60|30|55|34,290,false,false,,1,greavard
+PKM-0972,pokemon,墓扬犬,houndstone,宝可梦 朱/紫（本体）,,9,2022-11-18,S01;S02,api,,972,鬼犬宝可梦,ghost,sand-rush|fluffy,72|101|100|50|97|68,488,false,false,,1,houndstone
+PKM-0973,pokemon,缠红鹤,flamigo,宝可梦 朱/紫（本体）,,9,2022-11-18,S01;S02,api,,973,同步宝可梦,flying|fighting,scrappy|tangled-feet|costar,82|115|74|75|64|90,500,false,false,,1,flamigo
+PKM-0974,pokemon,走鲸,cetoddle,宝可梦 朱/紫（本体）,,9,2022-11-18,S01;S02,api,,974,陆鲸宝可梦,ice,thick-fat|snow-cloak|sheer-force,108|68|45|30|40|43,334,false,false,,1,cetoddle
+PKM-0975,pokemon,浩大鲸,cetitan,宝可梦 朱/紫（本体）,,9,2022-11-18,S01;S02,api,,975,陆鲸宝可梦,ice,thick-fat|slush-rush|sheer-force,170|113|65|45|55|73,521,false,false,,1,cetitan
+PKM-0976,pokemon,轻身鳕,veluza,宝可梦 朱/紫（本体）,,9,2022-11-18,S01;S02,api,,976,卸除宝可梦,water|psychic,mold-breaker|sharpness,90|102|73|78|65|70,478,false,false,,1,veluza
+PKM-0977,pokemon,吃吼霸,dondozo,宝可梦 朱/紫（本体）,,9,2022-11-18,S01;S02,api,,977,大鲶宝可梦,water,unaware|oblivious|water-veil,150|100|115|65|65|35,530,false,false,,1,dondozo
+PKM-0978,pokemon,米立龙,tatsugiri,宝可梦 朱/紫（本体）,,9,2022-11-18,S01;S02,api,,978,拟态宝可梦,dragon|water,commander|storm-drain,68|50|60|120|95|82,475,false,false,,6,tatsugiri-curly|tatsugiri-droopy|tatsugiri-stretchy|tatsugiri-curly-mega|tatsugiri-droopy-mega|tatsugiri-stretchy-mega
+PKM-0979,pokemon,弃世猴,annihilape,宝可梦 朱/紫（本体）,,9,2022-11-18,S01;S02,api,,979,愤怒猴宝可梦,fighting|ghost,vital-spirit|inner-focus|defiant,110|115|80|50|90|90,535,false,false,,1,annihilape
+PKM-0980,pokemon,土王,clodsire,宝可梦 朱/紫（本体）,,9,2022-11-18,S01;S02,api,,980,刺鱼宝可梦,poison|ground,poison-point|water-absorb|unaware,130|75|60|45|100|20,430,false,false,,1,clodsire
+PKM-0981,pokemon,奇麒麟,farigiraf,宝可梦 朱/紫（本体）,,9,2022-11-18,S01;S02,api,,981,长颈宝可梦,normal|psychic,cud-chew|armor-tail|sap-sipper,120|90|70|110|70|60,520,false,false,,1,farigiraf
+PKM-0982,pokemon,土龙节节,dudunsparce,宝可梦 朱/紫（本体）,,9,2022-11-18,S01;S02,api,,982,地蛇宝可梦,normal,serene-grace|run-away|rattled,125|100|80|85|75|55,520,false,false,,2,dudunsparce-two-segment|dudunsparce-three-segment
+PKM-0983,pokemon,仆刀将军,kingambit,宝可梦 朱/紫（本体）,,9,2022-11-18,S01;S02,api,,983,大刀宝可梦,dark|steel,defiant|supreme-overlord|pressure,100|135|120|60|85|50,550,false,false,,1,kingambit
+PKM-0984,pokemon,雄伟牙,great-tusk,宝可梦 朱/紫（本体）,,9,2022-11-18,S01;S02,api,,984,悖谬宝可梦,ground|fighting,protosynthesis,115|131|131|53|53|87,570,false,false,古代悖谬（Paradox / 朱版）,1,great-tusk
+PKM-0985,pokemon,吼叫尾,scream-tail,宝可梦 朱/紫（本体）,,9,2022-11-18,S01;S02,api,,985,悖谬宝可梦,fairy|psychic,protosynthesis,115|65|99|65|115|111,570,false,false,古代悖谬（Paradox / 朱版）,1,scream-tail
+PKM-0986,pokemon,猛恶菇,brute-bonnet,宝可梦 朱/紫（本体）,,9,2022-11-18,S01;S02,api,,986,悖谬宝可梦,grass|dark,protosynthesis,111|127|99|79|99|55,570,false,false,古代悖谬（Paradox / 朱版）,1,brute-bonnet
+PKM-0987,pokemon,振翼发,flutter-mane,宝可梦 朱/紫（本体）,,9,2022-11-18,S01;S02,api,,987,悖谬宝可梦,ghost|fairy,protosynthesis,55|55|55|135|135|135,570,false,false,古代悖谬（Paradox / 朱版）,1,flutter-mane
+PKM-0988,pokemon,爬地翅,slither-wing,宝可梦 朱/紫（本体）,,9,2022-11-18,S01;S02,api,,988,悖谬宝可梦,bug|fighting,protosynthesis,85|135|79|85|105|81,570,false,false,古代悖谬（Paradox / 朱版）,1,slither-wing
+PKM-0989,pokemon,沙铁皮,sandy-shocks,宝可梦 朱/紫（本体）,,9,2022-11-18,S01;S02,api,,989,悖谬宝可梦,electric|ground,protosynthesis,85|81|97|121|85|101,570,false,false,古代悖谬（Paradox / 朱版）,1,sandy-shocks
+PKM-0990,pokemon,铁辙迹,iron-treads,宝可梦 朱/紫（本体）,,9,2022-11-18,S01;S02,api,,990,悖谬宝可梦,ground|steel,quark-drive,90|112|120|72|70|106,570,false,false,未来悖谬（Paradox / 紫版）,1,iron-treads
+PKM-0991,pokemon,铁包袱,iron-bundle,宝可梦 朱/紫（本体）,,9,2022-11-18,S01;S02,api,,991,悖谬宝可梦,ice|water,quark-drive,56|80|114|124|60|136,570,false,false,未来悖谬（Paradox / 紫版）,1,iron-bundle
+PKM-0992,pokemon,铁臂膀,iron-hands,宝可梦 朱/紫（本体）,,9,2022-11-18,S01;S02,api,,992,悖谬宝可梦,fighting|electric,quark-drive,154|140|108|50|68|50,570,false,false,未来悖谬（Paradox / 紫版）,1,iron-hands
+PKM-0993,pokemon,铁脖颈,iron-jugulis,宝可梦 朱/紫（本体）,,9,2022-11-18,S01;S02,api,,993,悖谬宝可梦,dark|flying,quark-drive,94|80|86|122|80|108,570,false,false,未来悖谬（Paradox / 紫版）,1,iron-jugulis
+PKM-0994,pokemon,铁毒蛾,iron-moth,宝可梦 朱/紫（本体）,,9,2022-11-18,S01;S02,api,,994,悖谬宝可梦,fire|poison,quark-drive,80|70|60|140|110|110,570,false,false,未来悖谬（Paradox / 紫版）,1,iron-moth
+PKM-0995,pokemon,铁荆棘,iron-thorns,宝可梦 朱/紫（本体）,,9,2022-11-18,S01;S02,api,,995,悖谬宝可梦,rock|electric,quark-drive,100|134|110|70|84|72,570,false,false,未来悖谬（Paradox / 紫版）,1,iron-thorns
+PKM-0996,pokemon,凉脊龙,frigibax,宝可梦 朱/紫（本体）,,9,2022-11-18,S01;S02,api,,996,冰鳍宝可梦,dragon|ice,thermal-exchange|ice-body,65|75|45|35|45|55,320,false,false,,1,frigibax
+PKM-0997,pokemon,冻脊龙,arctibax,宝可梦 朱/紫（本体）,,9,2022-11-18,S01;S02,api,,997,冰鳍宝可梦,dragon|ice,thermal-exchange|ice-body,90|95|66|45|65|62,423,false,false,,1,arctibax
+PKM-0998,pokemon,戟脊龙,baxcalibur,宝可梦 朱/紫（本体）,,9,2022-11-18,S01;S02,api,,998,冰龙宝可梦,dragon|ice,thermal-exchange|ice-body,115|145|92|75|86|87,600,false,false,,2,baxcalibur|baxcalibur-mega
+PKM-0999,pokemon,索财灵,gimmighoul,宝可梦 朱/紫（本体）,,9,2022-11-18,S01;S02,api,,999,宝箱宝可梦,ghost,rattled,45|30|70|75|70|10,300,false,false,,2,gimmighoul|gimmighoul-roaming
+PKM-1000,pokemon,赛富豪,gholdengo,宝可梦 朱/紫（本体）,,9,2022-11-18,S01;S02,api,,1000,宝者宝可梦,steel|ghost,good-as-gold,87|60|95|133|91|84,550,false,false,,1,gholdengo
+PKM-1001,pokemon,古简蜗,wo-chien,宝可梦 朱/紫（本体）,,9,2022-11-18,S01;S02,api,,1001,灾厄宝可梦,dark|grass,tablets-of-ruin,85|85|100|95|135|70,570,true,false,,1,wo-chien
+PKM-1002,pokemon,古剑豹,chien-pao,宝可梦 朱/紫（本体）,,9,2022-11-18,S01;S02,api,,1002,灾厄宝可梦,dark|ice,sword-of-ruin,80|120|80|90|65|135,570,true,false,,1,chien-pao
+PKM-1003,pokemon,古鼎鹿,ting-lu,宝可梦 朱/紫（本体）,,9,2022-11-18,S01;S02,api,,1003,灾厄宝可梦,dark|ground,vessel-of-ruin,155|110|125|55|80|45,570,true,false,,1,ting-lu
+PKM-1004,pokemon,古玉鱼,chi-yu,宝可梦 朱/紫（本体）,,9,2022-11-18,S01;S02,api,,1004,灾厄宝可梦,dark|fire,beads-of-ruin,55|80|80|135|120|100,570,true,false,,1,chi-yu
+PKM-1005,pokemon,轰鸣月,roaring-moon,宝可梦 朱/紫（本体）,,9,2022-11-18,S01;S02,api,,1005,悖谬宝可梦,dragon|dark,protosynthesis,105|139|71|55|101|119,590,false,false,古代悖谬（Paradox / 朱版）,1,roaring-moon
+PKM-1006,pokemon,铁武者,iron-valiant,宝可梦 朱/紫（本体）,,9,2022-11-18,S01;S02,api,,1006,悖谬宝可梦,fairy|fighting,quark-drive,74|130|90|120|60|116,590,false,false,未来悖谬（Paradox / 紫版）,1,iron-valiant
+PKM-1007,pokemon,故勒顿,koraidon,宝可梦 朱/紫（本体）,,9,2022-11-18,S01;S02,api,,1007,悖谬宝可梦,fighting|dragon,orichalcum-pulse,100|135|115|85|100|135,670,true,false,,5,koraidon|koraidon-limited-build|koraidon-sprinting-build|koraidon-swimming-build|koraidon-gliding-build
+PKM-1008,pokemon,密勒顿,miraidon,宝可梦 朱/紫（本体）,,9,2022-11-18,S01;S02,api,,1008,悖谬宝可梦,electric|dragon,hadron-engine,100|85|100|135|115|135,670,true,false,,5,miraidon|miraidon-low-power-mode|miraidon-drive-mode|miraidon-aquatic-mode|miraidon-glide-mode
+PKM-1009,pokemon,波荡水,walking-wake,宝可梦 朱/紫 v1.2.0,,9,2023-02-27,S01;S02;S17,api,,1009,悖谬宝可梦,water|dragon,protosynthesis,99|83|91|125|83|109,590,false,false,古代悖谬（Paradox / 朱版）,1,walking-wake
+PKM-1010,pokemon,铁斑叶,iron-leaves,宝可梦 朱/紫 v1.2.0,,9,2023-02-27,S01;S02;S17,api,,1010,悖谬宝可梦,grass|psychic,quark-drive,90|130|88|70|108|104,590,false,false,未来悖谬（Paradox / 紫版）,1,iron-leaves
+PKM-1011,pokemon,裹蜜虫,dipplin,零之秘宝·碧之假面,,9,2023-09-13,S01;S02,api,,1011,糖苹果宝可梦,grass|dragon,supersweet-syrup|gluttony|sticky-hold,80|80|110|95|80|40,485,false,false,,1,dipplin
+PKM-1012,pokemon,斯魔茶,poltchageist,零之秘宝·碧之假面,,9,2023-09-13,S01;S02,api,,1012,抹茶宝可梦,grass|ghost,hospitality|heatproof,40|45|45|74|54|50,308,false,false,,1,poltchageist
+PKM-1013,pokemon,来悲粗茶,sinistcha,零之秘宝·碧之假面,,9,2023-09-13,S01;S02,api,,1013,抹茶宝可梦,grass|ghost,hospitality|heatproof,71|60|106|121|80|70,508,false,false,,1,sinistcha
+PKM-1014,pokemon,够赞狗,okidogi,零之秘宝·碧之假面,,9,2023-09-13,S01;S02,api,,1014,随从宝可梦,poison|fighting,toxic-chain|guard-dog,88|128|115|58|86|80,555,true,false,,1,okidogi
+PKM-1015,pokemon,愿增猿,munkidori,零之秘宝·碧之假面,,9,2023-09-13,S01;S02,api,,1015,随从宝可梦,poison|psychic,toxic-chain|frisk,88|75|66|130|90|106,555,true,false,,1,munkidori
+PKM-1016,pokemon,吉雉鸡,fezandipiti,零之秘宝·碧之假面,,9,2023-09-13,S01;S02,api,,1016,随从宝可梦,poison|fairy,toxic-chain|technician,88|91|82|70|125|99,555,true,false,,1,fezandipiti
+PKM-1017,pokemon,厄诡椪,ogerpon,零之秘宝·碧之假面,,9,2023-09-13,S01;S02,api,,1017,面具宝可梦,grass,defiant,80|120|84|60|96|110,550,true,false,,4,ogerpon|ogerpon-wellspring-mask|ogerpon-hearthflame-mask|ogerpon-cornerstone-mask
+PKM-1018,pokemon,铝钢桥龙,archaludon,零之秘宝·蓝之圆盘,,9,2023-12-14,S01;S02,api,,1018,合金宝可梦,steel|dragon,stamina|sturdy|stalwart,90|105|130|125|65|85,600,false,false,,1,archaludon
+PKM-1019,pokemon,蜜集大蛇,hydrapple,零之秘宝·蓝之圆盘,,9,2023-12-14,S01;S02,api,,1019,苹果大蛇宝可梦,grass|dragon,supersweet-syrup|regenerator|sticky-hold,106|80|110|120|80|44,540,false,false,,1,hydrapple
+PKM-1020,pokemon,破空焰,gouging-fire,零之秘宝·蓝之圆盘,,9,2023-12-14,S01;S02,api,,1020,悖谬宝可梦,fire|dragon,protosynthesis,105|115|121|65|93|91,590,false,false,古代悖谬（Paradox / 朱版）,1,gouging-fire
+PKM-1021,pokemon,猛雷鼓,raging-bolt,零之秘宝·蓝之圆盘,,9,2023-12-14,S01;S02,api,,1021,悖谬宝可梦,electric|dragon,protosynthesis,125|73|91|137|89|75,590,false,false,古代悖谬（Paradox / 朱版）,1,raging-bolt
+PKM-1022,pokemon,铁磐岩,iron-boulder,零之秘宝·蓝之圆盘,,9,2023-12-14,S01;S02,api,,1022,悖谬宝可梦,rock|psychic,quark-drive,90|120|80|68|108|124,590,false,false,未来悖谬（Paradox / 紫版）,1,iron-boulder
+PKM-1023,pokemon,铁头壳,iron-crown,零之秘宝·蓝之圆盘,,9,2023-12-14,S01;S02,api,,1023,悖谬宝可梦,steel|psychic,quark-drive,90|72|100|122|108|98,590,false,false,未来悖谬（Paradox / 紫版）,1,iron-crown
+PKM-1024,pokemon,太乐巴戈斯,terapagos,零之秘宝·蓝之圆盘,,9,2023-12-14,S01;S02,api,,1024,太晶宝可梦,normal,tera-shift,90|65|85|65|85|60,450,true,false,,3,terapagos|terapagos-terastal|terapagos-stellar
+PKM-1025,pokemon,桃歹郎,pecharunt,零之秘宝·蓝之圆盘,,9,2023-12-14,S01;S02,api,,1025,支配宝可梦,poison|ghost,poison-puppeteer,88|88|160|88|88|88,600,false,true,,1,pecharunt

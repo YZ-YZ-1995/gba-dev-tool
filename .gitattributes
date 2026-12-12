@@ -8,3 +8,6 @@
 *.gz binary
 *.json -text
 /outputs/** -text
+# Preserve fingerprints for the inputs checked while replaying the public project.
+/references/** -text
+/src/gba_tool/data/** -text
