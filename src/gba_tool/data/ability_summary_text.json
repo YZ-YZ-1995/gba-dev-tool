@@ -1,0 +1,637 @@
+{
+  "baseline_sha256": "5b3959386d5578d81ae8de938a0d7fbb015939905e6eccd7572af5eb54cf1b3b",
+  "rows": [
+    {
+      "id": 18,
+      "cell": 24777960,
+      "start": 22188064,
+      "incoming": [
+        24777960
+      ],
+      "before": "097a0f2f057d0c390e5f10430c0201bd0ce20bdb057d087937fe0f21057e057d08790fe6022e05a1074a053c0522016008c737ff",
+      "after": "097a0f2f057d10430c0201bd0ce20bdb057d087937fe022e05a1074a053c0522016008c7057d087937ffffffffffffffffffffff",
+      "text": "免疫火招式并提升火力。|超级进化后保留火力。",
+      "max_widths": [
+        132,
+        120
+      ]
+    },
+    {
+      "id": 50,
+      "cell": 24778088,
+      "start": 22977832,
+      "incoming": [
+        24778088
+      ],
+      "before": "0195034d09d202b30f000bd81030035c10a10cd411173b0f0209d201d60c210c3d04290ce7054837ff",
+      "after": "0195034d0cd408600f000bd81030035c3bfe07d701d60c210c3d04290ce7054837ffffffffffffffff",
+      "text": "必定逃离野生战斗，|可不受束缚替换。",
+      "max_widths": [
+        108,
+        96
+      ]
+    },
+    {
+      "id": 340,
+      "cell": 24779248,
+      "start": 22126160,
+      "incoming": [
+        24779248
+      ],
+      "before": "0da40c180dc20f4d10430c02030b0e3204c304f309b501a7030b0ce70bcb37ff",
+      "after": "0da40c180dc20f4d10430c02fe04f309b501a7030b0ce70bcb37ffffffffffff",
+      "text": "无视吸引招式|和目标的替身。",
+      "max_widths": [
+        72,
+        84
+      ]
+    },
+    {
+      "id": 342,
+      "cell": 24779256,
+      "start": 12460368,
+      "incoming": [
+        24779256
+      ],
+      "before": "ccd9e7e8e3e6d9e700c2ca00ebdcd9e200dcdde800d6ed00d500c1e6e3e9e2d8aee8ede4d900e1e3ead9adff",
+      "after": "031f097e10430c020da40e323bfe0565041e112602d3c2ca030ba2baa537ffffffffffffffffffffffffffff",
+      "text": "地面招式无效，|回复最大HP的1/4。",
+      "max_widths": [
+        84,
+        112
+      ]
+    },
+    {
+      "id": 343,
+      "cell": 24779260,
+      "start": 12481032,
+      "incoming": [
+        24779260
+      ],
+      "before": "0725028503040c9f030b016307d70966056e01a1024b0e0d0d14030b0cd90e5f37ff",
+      "after": "072502850c9f030b016307d70966fe056e057e030a0e0d0d140cd90e5f37ffffffff",
+      "text": "接触它的宝可梦|会获得相同特性。",
+      "max_widths": [
+        84,
+        96
+      ]
+    },
+    {
+      "id": 344,
+      "cell": 24779264,
+      "start": 12491304,
+      "incoming": [
+        24779264
+      ],
+      "before": "0c210304046d05840bed056e01d70de60b0202010223031f37ff",
+      "after": "0c210304046d05840522fe01d70de60b0202010223031f37ffff",
+      "text": "受到攻击后|布下青草场地。",
+      "max_widths": [
+        60,
+        84
+      ]
+    },
+    {
+      "id": 345,
+      "cell": 24779268,
+      "start": 12568840,
+      "incoming": [
+        24779268
+      ],
+      "before": "0c210304057d0c390e5f10430c02046d05840bed046d05840ce204493b01d6056e10f50ba937ff",
+      "after": "0c21057d10430c02046d05840bed046d05840ce20449fe01bd097a0f2f10f50ba937ffffffffff",
+      "text": "受火招式攻击时攻击提高|并免疫灼伤。",
+      "max_widths": [
+        132,
+        72
+      ]
+    },
+    {
+      "id": 346,
+      "cell": 24779272,
+      "start": 18200508,
+      "incoming": [
+        24779272
+      ],
+      "before": "0c2110430c02046d058407071092014a0e930bed3b046d05843a0cd9046d04f30c7c036d0ce204493b03c30fa704f30cd903c30707031437ff",
+      "after": "0c21058407071092014a0e930bed3bfe0c4e046d04f30c7c036d0bdb3b0c4e03c3070737ffffffffffffffffffffffffffffffffffffffffff",
+      "text": "受击降至半血时，|双攻和速度升，双防降。",
+      "max_widths": [
+        96,
+        132
+      ]
+    },
+    {
+      "id": 347,
+      "cell": 24779276,
+      "start": 22867224,
+      "incoming": [
+        24779276
+      ],
+      "before": "01d60f270e0a0b6b0f3c02253b0f7208bc10430c020ba904cc05e0014a37ff",
+      "after": "097a0f2f0f3c022537fe0f7208bc10430c020ba904cc05e0014a37ffffffff",
+      "text": "免疫异常。|幽灵招式伤害减半。",
+      "max_widths": [
+        60,
+        108
+      ]
+    },
+    {
+      "id": 348,
+      "cell": 24779280,
+      "start": 12491332,
+      "incoming": [
+        24779280
+      ],
+      "before": "0c210304057d0c390e5f10430c02046d05840bed01d6056e0c210ba93b03c30fa702d304050ce2044937ff",
+      "after": "057d0c390e5f10430c020da40e323bfe03c30fa702d304050ce2044937ffffffffffffffffffffffffffff",
+      "text": "火属性招式无效，|防御大幅提高。",
+      "max_widths": [
+        96,
+        84
+      ]
+    },
+    {
+      "id": 349,
+      "cell": 24779284,
+      "start": 18204620,
+      "incoming": [
+        24779284
+      ],
+      "before": "0c21030403ea030b10430c02057f02950aab0c5603ea0bed046d05840ce204493b01bd097a0f2f03ea030b10430c0237ff",
+      "after": "03ea10430c0204f30d9803c00c5603eafe0ce20bdb046d058437097a0f2f03ea10430c0237ffffffffffffffffffffffff",
+      "text": "风招式和我方顺风|提升攻击。免疫风招式。",
+      "max_widths": [
+        96,
+        132
+      ]
+    },
+    {
+      "id": 350,
+      "cell": 24779288,
+      "start": 4446312,
+      "incoming": [
+        24779288
+      ],
+      "before": "0c2103040d660de90bed046d05840ce204493b01d6056e01780ad810970ce7054837ff",
+      "after": "0d660de90ce20449046d058437fe097a0f2f0ad8109705480de637ffffffffffffffff",
+      "text": "威吓提高攻击。|免疫强制换下。",
+      "max_widths": [
+        84,
+        84
+      ]
+    },
+    {
+      "id": 351,
+      "cell": 24779292,
+      "start": 12479644,
+      "incoming": [
+        24779292
+      ],
+      "before": "0ebb0beb0c390e5f030b10430c020d660879056e0ce2044937ff",
+      "after": "0ebb0beb0c390e5f10430c02fe0d6608790ce2044937ffffffff",
+      "text": "岩石属性招式|威力提高。",
+      "max_widths": [
+        72,
+        60
+      ]
+    },
+    {
+      "id": 352,
+      "cell": 24779296,
+      "start": 11485912,
+      "incoming": [
+        24779296
+      ],
+      "before": "0c21030403ea030b10430c02057f02950aab0c5603ea0bed3b074a0b6b0266032e10e30cad37ff",
+      "after": "0c2103ea10430c02057f02950aab0c5603ea0bedfe074a0b6b0266032e10e30cad37ffffffffff",
+      "text": "受风招式或吹起顺风时|进入充电状态。",
+      "max_widths": [
+        120,
+        84
+      ]
+    },
+    {
+      "id": 353,
+      "cell": 24779300,
+      "start": 19105752,
+      "incoming": [
+        18256856,
+        24779300
+      ],
+      "before": "05480de605220f240f500e660e590cad030b09d208790fe502ae030e02233b108203041030035c07330c3d37ff",
+      "after": "05480de605220f240f500e660e590cadfe0fe5030e02233b108210921030035c07330c3d37ffffffffffffffff",
+      "text": "换下后以英雄形态|再登场，直至战斗结束。",
+      "max_widths": [
+        96,
+        132
+      ]
+    },
+    {
+      "id": 354,
+      "cell": 24779304,
+      "start": 18657332,
+      "incoming": [
+        22195040,
+        24779304
+      ],
+      "before": "0c4e02d20bed074a0b6b0d1401480256051f013307e810a13b0ce204490a9f0dab0e1b09d20879089005a137ff",
+      "after": "0c4e02d2074a0b6b0d1401480256051f013307e810a1fe0a9f0dab0e1b09d2087904610bdb089005a137ffffff",
+      "text": "双打进入同伴吃吼霸口中|其五项能力各升两级。",
+      "max_widths": [
+        132,
+        120
+      ]
+    },
+    {
+      "id": 356,
+      "cell": 24779312,
+      "start": 23191076,
+      "incoming": [
+        18309108,
+        24779312
+      ],
+      "before": "0b090ced0ce20449027802230bed1126044909d208793b0c7c036da2ada601733b0a9f0c9ea2ada4017337ff",
+      "after": "0b090ced0ce20449027802230bed1126044909d20879fe0c7c036da2ada601733b0a9f0f8ea2ada4017337ff",
+      "text": "晴天提高出场时最高能力|速度1.5倍，其余1.3倍。",
+      "max_widths": [
+        132,
+        144
+      ]
+    },
+    {
+      "id": 357,
+      "cell": 24779316,
+      "start": 9386980,
+      "incoming": [
+        18309112,
+        24779316
+      ],
+      "before": "032e02230ce20449027802230bed1126044909d208793b0c7c036da2ada601733b0a9f0c9ea2ada4017337ff",
+      "after": "032e02230ce20449027802230bed1126044909d20879fe0c7c036da2ada601733b0a9f0f8ea2ada4017337ff",
+      "text": "电场提高出场时最高能力|速度1.5倍，其余1.3倍。",
+      "max_widths": [
+        132,
+        144
+      ]
+    },
+    {
+      "id": 358,
+      "cell": 24779320,
+      "start": 4377912,
+      "incoming": [
+        24779320
+      ],
+      "before": "01d6056e0c2103040a9f0c9e016307d70966030b01a1053c10430c020f5e0e1937ff",
+      "after": "097a0f2f0a9f0c9e016307d70966030bfe01a1053c10430c0237ffffffffffffffff",
+      "text": "免疫其他宝可梦的|变化招式。",
+      "max_widths": [
+        96,
+        60
+      ]
+    },
+    {
+      "id": 363,
+      "cell": 24779340,
+      "start": 12546320,
+      "incoming": [
+        24779340
+      ],
+      "before": "027802230bed0ced0ab301a10b093b0b090ced0bed046d05840ce2044937ff",
+      "after": "030e02230f4d03a50b090ced37fe0b090ced0ce20bdb046d058437ffffffff",
+      "text": "登场引发晴天。|晴天提升攻击。",
+      "max_widths": [
+        84,
+        84
+      ]
+    },
+    {
+      "id": 364,
+      "cell": 24779344,
+      "start": 12568732,
+      "incoming": [
+        24779344
+      ],
+      "before": "027802230bed01a10d70032e0ab30223031f3b032e02230bed0cd9046d0ce2044937ff",
+      "after": "030e022301d70de6032e022337fe032e02230de60cd9046d0ce2044937ffffffffffff",
+      "text": "登场布下电场。|电场下特攻提高。",
+      "max_widths": [
+        84,
+        96
+      ]
+    },
+    {
+      "id": 365,
+      "cell": 24779348,
+      "start": 22145424,
+      "incoming": [
+        24779348
+      ],
+      "before": "03790c1b024b046e0ce2044909d208790bed3b04640c890ce204490e0d0d14030b09d20879030f05a137ff",
+      "after": "03790c1b09d208790ce20bdb0bedfe04640c890ce20bdb0e0d0d14030f05a137ffffffffffffffffffffff",
+      "text": "对手能力提升时|跟随提升相同等级。",
+      "max_widths": [
+        84,
+        108
+      ]
+    },
+    {
+      "id": 366,
+      "cell": 24779352,
+      "start": 12459220,
+      "incoming": [
+        15995264,
+        15995308,
+        15995396,
+        15995880,
+        15995924,
+        15995968,
+        15996012,
+        15996056,
+        15996100,
+        15996144,
+        15996188,
+        15996232,
+        15996276,
+        15996320,
+        15996364,
+        15996408,
+        15996452,
+        15996496,
+        15996540,
+        15996584,
+        15996628,
+        15997772,
+        15997992,
+        24779352,
+        24779392,
+        24779404
+      ],
+      "before": "0e3204c302dd0bf10e03ff",
+      "after": "025604c5030b0c3c04c3fe0de6056504f507330c3d0bed0fe5025637ff",
+      "text": "吃过的树果|下回合结束时再吃。",
+      "max_widths": [
+        60,
+        108
+      ]
+    },
+    {
+      "id": 367,
+      "cell": 24779356,
+      "start": 18573204,
+      "incoming": [
+        23023504,
+        24779356
+      ],
+      "before": "027802230bed01130d9803c001b10c6302ae0c420ce2044910430c020d6608793b095702ae0f0b024b3b112603850dab024b37ff",
+      "after": "030e022301130d14014803000de602ae0c42100b0d66fe095702ae0f0b024b3b112603850dab024b37ffffffffffffffffffffff",
+      "text": "登场按同伴倒下次数增威|每次一成，最多五成。",
+      "max_widths": [
+        132,
+        120
+      ]
+    },
+    {
+      "id": 368,
+      "cell": 24779360,
+      "start": 18215888,
+      "incoming": [
+        24779360
+      ],
+      "before": "027802230bed3b041e109702c6057b0d140148030b09d20879030f05a101a1053c04f3078b0ab310e30cad37ff",
+      "after": "030e0223041e109702c6057b0d140148030bfe09d20879030f05a104f3078b0ab310e30cad37ffffffffffffff",
+      "text": "登场复制存活同伴的|能力等级和聚气状态。",
+      "max_widths": [
+        108,
+        120
+      ]
+    },
+    {
+      "id": 371,
+      "cell": 24779372,
+      "start": 13932412,
+      "incoming": [
+        24779372
+      ],
+      "before": "01a1053c10430c020fe60d140f730dec036d09d0112605220bf502783b01bd0525090e07d70525090e030b03790c1b0cd90e5f37ff",
+      "after": "01a1053c10430c020d140f730dec036d112605220278fe0aeb0da40c1807d70525090e030b0cd90e5f37ffffffffffffffffffffff",
+      "text": "变化招式同优先度最后出|且无视可忽略的特性。",
+      "max_widths": [
+        132,
+        120
+      ]
+    },
+    {
+      "id": 372,
+      "cell": 24779376,
+      "start": 16084688,
+      "incoming": [
+        24779376
+      ],
+      "before": "0f0b014204f3045b035c10430c0209d2058410a10f7208bc3b01d60c21099410a10707031404f303790c1b0b9f01990ce204490f5e0e1937ff",
+      "after": "0f0b014204f3045b035c10430c0209d202d20f7208bcfe0da40c180b9f01990ce20bdb0aeb099410a101d60707ffffffffffffffffffffffff",
+      "text": "一般和格斗招式能打幽灵|无视闪避提升且命中不降",
+      "max_widths": [
+        132,
+        132
+      ]
+    },
+    {
+      "id": 373,
+      "cell": 24779380,
+      "start": 19461148,
+      "incoming": [
+        24779380
+      ],
+      "before": "095702231030035c0c1c02ae027802230bed3b0bf503790c1b0b9f0199070703140f0b05a137ff",
+      "after": "095702231030035c0c1c02ae030e02233bfe03790c1b0b9f019907070f0b05a137ffffffffffff",
+      "text": "每场战斗首次登场，|对手闪避降一级。",
+      "max_widths": [
+        108,
+        96
+      ]
+    },
+    {
+      "id": 374,
+      "cell": 24779384,
+      "start": 18316248,
+      "incoming": [
+        24779384
+      ],
+      "before": "027802230bed3b0565041e02c6057b0d140148112602d3c2ca030b0c6703d9107f0f0b37ff",
+      "after": "030e02230bed0d700d1401480565041efe112602d3c2ca030b0c6703d9107f0f0b37ffffff",
+      "text": "登场时为同伴回复|最大HP的四分之一。",
+      "max_widths": [
+        96,
+        112
+      ]
+    },
+    {
+      "id": 375,
+      "cell": 24779388,
+      "start": 22569000,
+      "incoming": [
+        24779388
+      ],
+      "before": "046d05840bed0f7e0bed0bf503790c1b0e0a0b6b0797036337ff",
+      "after": "046d05840f7e0bed0b43fe03790c1b0e0a0b6b0797036337ffff",
+      "text": "攻击有时让|对手陷入剧毒。",
+      "max_widths": [
+        60,
+        84
+      ]
+    },
+    {
+      "id": 377,
+      "cell": 24779396,
+      "start": 3644856,
+      "incoming": [
+        3644792,
+        24779396
+      ],
+      "before": "0cac084b012c04540c5c030e02230bed01a10d700cac07570e590cad3b01bd057e030a0cac075705c207d537ff",
+      "after": "030e022301a10d700cac07570e590cad3bfe01bd057e030a0cac075705c207d537ffffffffffffffffffffffff",
+      "text": "登场变为太晶形态，|并获得太晶甲壳。",
+      "max_widths": [
+        108,
+        96
+      ]
+    },
+    {
+      "id": 378,
+      "cell": 24779400,
+      "start": 3645160,
+      "incoming": [
+        24779400
+      ],
+      "before": "09340ce608790bed3b09d21001024b0ba904cc030b10430c0203790a9f0e3204c301d605bc3b0c390e5f097a0f2f0b540f7e0e3237ff",
+      "after": "0934c2ca0bed0c2105840e3204c301d605bc37fe0fb90f7e0c390e5f097a0f2f0b540f7e0e3237ffffffffffffffffffffffffffffff",
+      "text": "满HP时受击效果不佳。|原有属性免疫仍有效。",
+      "max_widths": [
+        124,
+        120
+      ]
+    },
+    {
+      "id": 380,
+      "cell": 24779408,
+      "start": 18020304,
+      "incoming": [
+        24779408
+      ],
+      "before": "0cd302d5083e0bf50a9f0c9e016307d7096610a103630bed3b0f02056e0bf50a9f0579090c37ff",
+      "after": "0bf50a9f0c9e016307d7096610a103630bedfe0f020bf50a9f0579090c37ffffffffffffffffff",
+      "text": "使其他宝可梦中毒时|也使其混乱。",
+      "max_widths": [
+        108,
+        72
+      ]
+    },
+    {
+      "id": 381,
+      "cell": 24779412,
+      "start": 22052264,
+      "incoming": [
+        24779412
+      ],
+      "before": "07250285085510430c0209d202890d2003790c1b030b0c1d10d037ff",
+      "after": "0725028510430c0209d2fe02890d2003790c1b0c1d10d037ffffffff",
+      "text": "接触招式能|穿透对手守住。",
+      "max_widths": [
+        60,
+        84
+      ]
+    },
+    {
+      "id": 382,
+      "cell": 24779416,
+      "start": 24464088,
+      "incoming": [
+        24779416
+      ],
+      "before": "0f0b01420c390e5f030b10430c0201a10d7008cd0c390e5f3b0d660879056e0ce2044937ff",
+      "after": "0f0b014210430c0201a10d7008cd0c390e5ffe0aeb0d6608790ce2044937ffffffffffffff",
+      "text": "一般招式变为龙属性|且威力提高。",
+      "max_widths": [
+        108,
+        72
+      ]
+    },
+    {
+      "id": 383,
+      "cell": 24779420,
+      "start": 18584272,
+      "incoming": [
+        19483172,
+        24779420
+      ],
+      "before": "0e7908793a0ab30e200b143a057d0c5110430c023a04aa04f50565041e04f30bd802260113078601da0b090ced07330c8637ff",
+      "after": "0e7908793a0ab30e200b143a057d0c5110430c02fe04aa04f50565041e3a0bd802260113078601da0b090cedffffffffffffff",
+      "text": "蓄力、气象球、火水招式|光合回复、生长按局部晴天",
+      "max_widths": [
+        132,
+        144
+      ]
+    },
+    {
+      "id": 384,
+      "cell": 24779424,
+      "start": 22515344,
+      "incoming": [
+        24779424
+      ],
+      "before": "0c21030410430c020ba904cc0bed056e10f50ba9046d0584105237ff",
+      "after": "0c2110430c020ba904cc0bedfe10f50ba9046d0584105237ffffffff",
+      "text": "受招式伤害时|灼伤攻击者。",
+      "max_widths": [
+        72,
+        72
+      ]
+    },
+    {
+      "id": 385,
+      "cell": 24779428,
+      "start": 18054084,
+      "incoming": [
+        24779428
+      ],
+      "before": "0a69040b039d01d60c21031f097e10430c0204f3031f097e0e0a123b0f5e0e193b0584030003790c1b05221126044909d208790ce2044937ff",
+      "after": "0a69040b097a0f2f031f097e046d058404f30e0a123bfe0584030003790c1b05221126044909d208790ce20449ffffffffffffffffffffffff",
+      "text": "飘浮免疫地面攻击和陷阱|击倒对手后最高能力提高",
+      "max_widths": [
+        132,
+        132
+      ]
+    },
+    {
+      "id": 386,
+      "cell": 24779432,
+      "start": 18647360,
+      "incoming": [
+        24779432
+      ],
+      "before": "0bf50f71057d0c390e5f10430c020bed3b046d0584057f0cd9046d056e0ce2044937ff",
+      "after": "0bf50278057d10430c020bedfe0ce20449046d0584057f0cd9046d37ffffffffffffff",
+      "text": "使出火招式时|提高攻击或特攻。",
+      "max_widths": [
+        72,
+        96
+      ]
+    },
+    {
+      "id": 387,
+      "cell": 24779436,
+      "start": 12546380,
+      "incoming": [
+        24779436
+      ],
+      "before": "0c21030407250285085510430c02030b0ba904cc056e05e0014a37ff",
+      "after": "0c210725028510430c02046d0584fe0ba904cc05e0014a37ffffffff",
+      "text": "受接触招式攻击|伤害减半。",
+      "max_widths": [
+        84,
+        60
+      ]
+    }
+  ]
+}

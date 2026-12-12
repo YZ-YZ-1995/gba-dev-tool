@@ -1,0 +1,375 @@
+{
+  "format": "native-extended-tileset-gap-1",
+  "source_sha256": "54fcca2edaeb359867d7bd3fc5bd88687e84ea069488be1b0a011bb3eefae6cc",
+  "verified_working_sha256": "ac8ee96c31f8e86ce50d55ea736cb1cee7b58cc13a1631d32e9855923a0775d0",
+  "range": [
+    3676672,
+    3679728
+  ],
+  "retained_source_sha256": "a1c875f043c009276e3c4939c7a8fa909175a5ce69dcbbe6289aaad0c417e943",
+  "references": [
+    {
+      "site": 532607,
+      "word": 137896072,
+      "source": true,
+      "start": 532606,
+      "end": 532612,
+      "kind": "complete_native_Thumb_arithmetic",
+      "sha256": "1890cb52c2c2736adbf338c3e761abc4ebb0b3c38ff390c7de06c50865920f19"
+    },
+    {
+      "site": 573499,
+      "word": 137894778,
+      "source": true,
+      "start": 573498,
+      "end": 573504,
+      "kind": "complete_native_Thumb_arithmetic",
+      "sha256": "62770beabcb4a2684f31c089d2c0cd11a3fe45ccd8750f8c8f91bfecb997dae0"
+    },
+    {
+      "site": 609873,
+      "word": 137896824,
+      "source": true,
+      "start": 609872,
+      "end": 609878,
+      "kind": "complete_native_Thumb_arithmetic",
+      "sha256": "db01f26a55758dada51f09eb2bae6a1ea09f08edc07e8288cc2945ea2807147e"
+    },
+    {
+      "site": 609945,
+      "word": 137896824,
+      "source": true,
+      "start": 609944,
+      "end": 609950,
+      "kind": "complete_native_Thumb_arithmetic",
+      "sha256": "db01f26a55758dada51f09eb2bae6a1ea09f08edc07e8288cc2945ea2807147e"
+    },
+    {
+      "site": 610017,
+      "word": 137896824,
+      "source": true,
+      "start": 610016,
+      "end": 610022,
+      "kind": "complete_native_Thumb_arithmetic",
+      "sha256": "db01f26a55758dada51f09eb2bae6a1ea09f08edc07e8288cc2945ea2807147e"
+    },
+    {
+      "site": 610089,
+      "word": 137896824,
+      "source": true,
+      "start": 610088,
+      "end": 610094,
+      "kind": "complete_native_Thumb_arithmetic",
+      "sha256": "db01f26a55758dada51f09eb2bae6a1ea09f08edc07e8288cc2945ea2807147e"
+    },
+    {
+      "site": 1508843,
+      "word": 137896002,
+      "source": true,
+      "start": 1508842,
+      "end": 1508848,
+      "kind": "complete_native_Thumb_arithmetic",
+      "sha256": "834c8ae00015f06dcd6cb9bcc45dd4f4521bd4562612a6066511e3e410650d27"
+    },
+    {
+      "site": 7490134,
+      "word": 137894676,
+      "source": true,
+      "start": 7487708,
+      "end": 7494186,
+      "kind": "complete_original_native_audio_payload",
+      "sha256": "bd21e23ade02af256d71d501ba084021a4323a77b898504011fc57c9d2db51f1"
+    },
+    {
+      "site": 16234264,
+      "word": 137895735,
+      "source": true,
+      "start": 16232716,
+      "end": 16234832,
+      "kind": "word_in_closed_retired_stock_background_tail",
+      "sha256": "94fc37a91c596524eabe6a33bb66c86287a81b8c1c32707b9648433f726ad4cd"
+    },
+    {
+      "site": 7153694,
+      "word": 171449610,
+      "source": true,
+      "start": 7150140,
+      "end": 7180890,
+      "kind": "complete_original_native_audio_payload",
+      "sha256": "913f33821b41297b7f5553b7f1053b00b0fa6bfa682b9f09c63bd8c0b2d10b07"
+    },
+    {
+      "site": 7266522,
+      "word": 171451651,
+      "source": true,
+      "start": 7253264,
+      "end": 7267272,
+      "kind": "complete_original_native_audio_payload",
+      "sha256": "34cb8108cb477d65f18796db2ba554b78528c8d82daa0eb67d74a0dff4ab8353"
+    },
+    {
+      "site": 7401057,
+      "word": 171450088,
+      "source": true,
+      "start": 7396980,
+      "end": 7408308,
+      "kind": "complete_original_native_audio_payload",
+      "sha256": "2b8d05dcf9e80aadb564d14e81ca4324ffab8839ccdb1e8d617a67ef4758f4c2"
+    },
+    {
+      "site": 14363419,
+      "word": 171449020,
+      "source": true,
+      "start": 14363392,
+      "end": 14363430,
+      "kind": "complete_original_LZ_data",
+      "sha256": "eef9c8ea9b82a29a98d2e93f3aae30edc166839e29ae46cd4584062d7b1390c3"
+    },
+    {
+      "site": 18909544,
+      "word": 171450914,
+      "source": true,
+      "start": 18909440,
+      "end": 18909630,
+      "kind": "complete_original_LZ_data",
+      "sha256": "62c9b4ae5c5b1e783b325bc39268db6c22726c25dd36da6df0070cc158af0fa4"
+    },
+    {
+      "site": 19114109,
+      "word": 171450916,
+      "source": true,
+      "start": 19113200,
+      "end": 19114326,
+      "kind": "complete_original_LZ_data",
+      "sha256": "30c79a2c75681d0a64d2fbc3d59f7a3f1430658793f85d50d48dce140144f750"
+    },
+    {
+      "site": 7485306,
+      "word": 205003469,
+      "source": true,
+      "start": 7480520,
+      "end": 7487691,
+      "kind": "complete_original_native_audio_payload",
+      "sha256": "df7b9288e65443194c35948c863870ea20f973dc0d29076017506250386ba0a1"
+    },
+    {
+      "site": 8267669,
+      "word": 205006171,
+      "source": true,
+      "start": 8266912,
+      "end": 8270839,
+      "kind": "complete_original_native_audio_payload",
+      "sha256": "b64831ec5e3d3b5544e4dd389b7b092771fc24118a47eb497324f99fd53a53ae"
+    },
+    {
+      "site": 8300489,
+      "word": 205005463,
+      "source": true,
+      "start": 8296828,
+      "end": 8304583,
+      "kind": "complete_original_native_audio_payload",
+      "sha256": "ca905ccd012abcc6d8235251a42a65c83b5e0704bbc444487722143d35976e43"
+    },
+    {
+      "site": 14492051,
+      "word": 205005580,
+      "source": true,
+      "start": 14491664,
+      "end": 14492078,
+      "kind": "complete_original_LZ_data",
+      "sha256": "5829dd31012cae729780d2cc711df3c7c42fc77df6f39a11c4f736210371081c"
+    },
+    {
+      "site": 14492655,
+      "word": 205005580,
+      "source": true,
+      "start": 14492300,
+      "end": 14492682,
+      "kind": "complete_original_LZ_data",
+      "sha256": "43c2dde76fc6c7b337fa6d4323e08d4c005b41a49709f5b9fa04028172085d15"
+    },
+    {
+      "site": 532607,
+      "word": 137896072,
+      "source": false,
+      "start": 532606,
+      "end": 532612,
+      "kind": "complete_native_Thumb_arithmetic",
+      "sha256": "1890cb52c2c2736adbf338c3e761abc4ebb0b3c38ff390c7de06c50865920f19"
+    },
+    {
+      "site": 573499,
+      "word": 137894778,
+      "source": false,
+      "start": 573498,
+      "end": 573504,
+      "kind": "complete_native_Thumb_arithmetic",
+      "sha256": "62770beabcb4a2684f31c089d2c0cd11a3fe45ccd8750f8c8f91bfecb997dae0"
+    },
+    {
+      "site": 609873,
+      "word": 137896824,
+      "source": false,
+      "start": 609872,
+      "end": 609878,
+      "kind": "complete_native_Thumb_arithmetic",
+      "sha256": "db01f26a55758dada51f09eb2bae6a1ea09f08edc07e8288cc2945ea2807147e"
+    },
+    {
+      "site": 609945,
+      "word": 137896824,
+      "source": false,
+      "start": 609944,
+      "end": 609950,
+      "kind": "complete_native_Thumb_arithmetic",
+      "sha256": "db01f26a55758dada51f09eb2bae6a1ea09f08edc07e8288cc2945ea2807147e"
+    },
+    {
+      "site": 610017,
+      "word": 137896824,
+      "source": false,
+      "start": 610016,
+      "end": 610022,
+      "kind": "complete_native_Thumb_arithmetic",
+      "sha256": "db01f26a55758dada51f09eb2bae6a1ea09f08edc07e8288cc2945ea2807147e"
+    },
+    {
+      "site": 610089,
+      "word": 137896824,
+      "source": false,
+      "start": 610088,
+      "end": 610094,
+      "kind": "complete_native_Thumb_arithmetic",
+      "sha256": "db01f26a55758dada51f09eb2bae6a1ea09f08edc07e8288cc2945ea2807147e"
+    },
+    {
+      "site": 1508843,
+      "word": 137896002,
+      "source": false,
+      "start": 1508842,
+      "end": 1508848,
+      "kind": "complete_native_Thumb_arithmetic",
+      "sha256": "834c8ae00015f06dcd6cb9bcc45dd4f4521bd4562612a6066511e3e410650d27"
+    },
+    {
+      "site": 7490134,
+      "word": 137894676,
+      "source": false,
+      "start": 7487708,
+      "end": 7494186,
+      "kind": "complete_original_native_audio_payload",
+      "sha256": "bd21e23ade02af256d71d501ba084021a4323a77b898504011fc57c9d2db51f1"
+    },
+    {
+      "site": 7153694,
+      "word": 171449610,
+      "source": false,
+      "start": 7150140,
+      "end": 7180890,
+      "kind": "complete_original_native_audio_payload",
+      "sha256": "913f33821b41297b7f5553b7f1053b00b0fa6bfa682b9f09c63bd8c0b2d10b07"
+    },
+    {
+      "site": 7266522,
+      "word": 171451651,
+      "source": false,
+      "start": 7253264,
+      "end": 7267272,
+      "kind": "complete_original_native_audio_payload",
+      "sha256": "34cb8108cb477d65f18796db2ba554b78528c8d82daa0eb67d74a0dff4ab8353"
+    },
+    {
+      "site": 7401057,
+      "word": 171450088,
+      "source": false,
+      "start": 7396980,
+      "end": 7408308,
+      "kind": "complete_original_native_audio_payload",
+      "sha256": "2b8d05dcf9e80aadb564d14e81ca4324ffab8839ccdb1e8d617a67ef4758f4c2"
+    },
+    {
+      "site": 14363419,
+      "word": 171449020,
+      "source": false,
+      "start": 14363392,
+      "end": 14363430,
+      "kind": "complete_original_LZ_data",
+      "sha256": "eef9c8ea9b82a29a98d2e93f3aae30edc166839e29ae46cd4584062d7b1390c3"
+    },
+    {
+      "site": 18909544,
+      "word": 171450914,
+      "source": false,
+      "start": 18909440,
+      "end": 18909630,
+      "kind": "complete_original_LZ_data",
+      "sha256": "62c9b4ae5c5b1e783b325bc39268db6c22726c25dd36da6df0070cc158af0fa4"
+    },
+    {
+      "site": 19114109,
+      "word": 171450916,
+      "source": false,
+      "start": 19113200,
+      "end": 19114326,
+      "kind": "complete_original_LZ_data",
+      "sha256": "30c79a2c75681d0a64d2fbc3d59f7a3f1430658793f85d50d48dce140144f750"
+    },
+    {
+      "site": 7485306,
+      "word": 205003469,
+      "source": false,
+      "start": 7480520,
+      "end": 7487691,
+      "kind": "complete_original_native_audio_payload",
+      "sha256": "df7b9288e65443194c35948c863870ea20f973dc0d29076017506250386ba0a1"
+    },
+    {
+      "site": 8267669,
+      "word": 205006171,
+      "source": false,
+      "start": 8266912,
+      "end": 8270839,
+      "kind": "complete_original_native_audio_payload",
+      "sha256": "b64831ec5e3d3b5544e4dd389b7b092771fc24118a47eb497324f99fd53a53ae"
+    },
+    {
+      "site": 8300489,
+      "word": 205005463,
+      "source": false,
+      "start": 8296828,
+      "end": 8304583,
+      "kind": "complete_original_native_audio_payload",
+      "sha256": "ca905ccd012abcc6d8235251a42a65c83b5e0704bbc444487722143d35976e43"
+    },
+    {
+      "site": 14492051,
+      "word": 205005580,
+      "source": false,
+      "start": 14491664,
+      "end": 14492078,
+      "kind": "complete_original_LZ_data",
+      "sha256": "5829dd31012cae729780d2cc711df3c7c42fc77df6f39a11c4f736210371081c"
+    },
+    {
+      "site": 14492655,
+      "word": 205005580,
+      "source": false,
+      "start": 14492300,
+      "end": 14492682,
+      "kind": "complete_original_LZ_data",
+      "sha256": "43c2dde76fc6c7b337fa6d4323e08d4c005b41a49709f5b9fa04028172085d15"
+    }
+  ],
+  "dependencies": [
+    {
+      "start": 3669760,
+      "end": 3676672,
+      "sha256": "82eec5ad244bc79d0380bffcca90f9121334b8494ad52e593baff095a42b9583"
+    },
+    {
+      "start": 3679728,
+      "end": 3680000,
+      "sha256": "48a15fd7f6161b18a876a389a6899cfc24dff279e7e306a178fd3a4d6ccd32a7"
+    }
+  ]
+}

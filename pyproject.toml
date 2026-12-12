@@ -1,0 +1,19 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "gba-dev-tool"
+version = "0.8.0"
+description = "Verified, non-destructive GBA ROM data editor"
+requires-python = ">=3.11"
+dependencies = []
+
+[project.scripts]
+gba-tool = "gba_tool.cli:main"
+
+[tool.setuptools.packages.find]
+where = ["src"]
+
+[tool.setuptools.package-data]
+gba_tool = ["data/*.txt", "data/*.json", "data/*.bin", "data/*.lz", "web_*.html", "web_*.js", "web_*.css", "web_*.svg"]

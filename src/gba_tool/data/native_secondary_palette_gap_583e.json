@@ -1,0 +1,185 @@
+{
+  "format": "native-secondary-palette-padding-1",
+  "source_sha256": "54fcca2edaeb359867d7bd3fc5bd88687e84ea069488be1b0a011bb3eefae6cc",
+  "verified_working_sha256": "3e5b9d7937cc805e27c893f9373416489256c9caf5714d2746de2b84d835637a",
+  "range": [
+    5783100,
+    5783848
+  ],
+  "fill": [
+    5782448,
+    5798508
+  ],
+  "retained_source_sha256": "557f6ae7d848327edca5df66c4642f7a4d3a13535c790ac46f1e315e0e71b76f",
+  "references": [],
+  "dependencies": [
+    {
+      "start": 10900748,
+      "end": 10900772,
+      "sha256": "b20884e5f46f4374653e918dcf1755fe7faf43e142677b4eaf044064d9aa648b"
+    },
+    {
+      "start": 560540,
+      "end": 560560,
+      "sha256": "3d7c07344c3a1750d32ec650fdaecabe33208fc1aa23a00f381e39e94c10efe1"
+    },
+    {
+      "start": 13268276,
+      "end": 13268304,
+      "sha256": "c9621f59b5915c6c7fc84b3bdb0bbfdff53a6ede63e2677140fd37bfca5261ab"
+    },
+    {
+      "start": 11395660,
+      "end": 11395688,
+      "sha256": "1ba8363f9ddc7575dd80785731c424a7a3a80281ad743c658bf30ca696899eaa"
+    },
+    {
+      "start": 13304692,
+      "end": 13304720,
+      "sha256": "d3fb3c855c5baa154e8e16c6e9e87b799e687100bffdfd2e19b16b1092b9d852"
+    },
+    {
+      "start": 13372356,
+      "end": 13372384,
+      "sha256": "79f35ff298be63d2cc6e2fc2e2051271e83d2b09c2b68e50a895735b64737149"
+    },
+    {
+      "start": 13388204,
+      "end": 13388232,
+      "sha256": "ab089fd59ee214bbf346bd21e22df2bc884c5f813d6fc4ad7550c074c33bf0c0"
+    },
+    {
+      "start": 13276152,
+      "end": 13276176,
+      "sha256": "fd1e98254fbb9a50664096d87389c83254a1569f53352194e7ef4732cc7cac1e"
+    },
+    {
+      "start": 11397680,
+      "end": 11397704,
+      "sha256": "8e9f708b9ddcef6eae232185c41fff00971aa655d364145274197703354d7b32"
+    },
+    {
+      "start": 13312280,
+      "end": 13312304,
+      "sha256": "2fa2f80d7a3db544f5be76b00538a7f9230564794314589ab420cc7f017ade4f"
+    },
+    {
+      "start": 13376012,
+      "end": 13376036,
+      "sha256": "5a78c8c7fa5c6b86b09c282039fcee5b0c22674701b68a7101f15213f51d3301"
+    },
+    {
+      "start": 13392656,
+      "end": 13392680,
+      "sha256": "fac4cd97292814496e159dbe3eb89dedf3d77c016df3441eb05609efde501af1"
+    },
+    {
+      "start": 5785700,
+      "end": 5785708,
+      "sha256": "12a3ae445661ce5dee78d0650d33362dec29c4f82af05e7e57fb595bbbacf0ca"
+    },
+    {
+      "start": 5787464,
+      "end": 5787472,
+      "sha256": "12a3ae445661ce5dee78d0650d33362dec29c4f82af05e7e57fb595bbbacf0ca"
+    },
+    {
+      "start": 5788732,
+      "end": 5790020,
+      "sha256": "acb7e98800540b36b936cc55ecf49a888ec22ee6c26833f35196ac33d2bccc43"
+    },
+    {
+      "start": 5796180,
+      "end": 5796188,
+      "sha256": "12a3ae445661ce5dee78d0650d33362dec29c4f82af05e7e57fb595bbbacf0ca"
+    },
+    {
+      "start": 5797148,
+      "end": 5798540,
+      "sha256": "5131696492bf539ef719901b2c94b2ebd55504629bd5a9da53008e68373a43dc"
+    },
+    {
+      "start": 5795072,
+      "end": 5795084,
+      "sha256": "8688d249e9d047b4fc2fb89ce05afe9ec89252ffccdd969de6eef260dd7ffb21"
+    },
+    {
+      "start": 5791740,
+      "end": 5791828,
+      "sha256": "fc351643198ac4ec4e78649c99ad06b4cd45b554005990cdc70e520b49dd9bf0"
+    },
+    {
+      "start": 5792760,
+      "end": 5794128,
+      "sha256": "a314ff778bfa5a04042b5f6fde89ee87f36bacdfe34a657562d9e0c8ed72eca1"
+    },
+    {
+      "start": 5781936,
+      "end": 5783100,
+      "sha256": "dffa70dfa9a50e940324f6af6860a8b302a1e63d03aff4af68032a73e13889a5"
+    },
+    {
+      "start": 5783848,
+      "end": 5784136,
+      "sha256": "c49fd3b652e068233b78f7300696e2201ddf3932072b8b303de297e7d0354827"
+    }
+  ],
+  "loaded_palette": {
+    "descriptor": 10900748,
+    "role": 1,
+    "root_layout": 11397680,
+    "layout_pointer_cell": 11397700,
+    "kind": "loaded_palette",
+    "pointer_cell": 10900756,
+    "start": 5782128,
+    "end": 5782352,
+    "sha256": "d2540b9d60c2313ee7dba6251a914577fcfe5397ec8fcfb0a242df43556202ea"
+  },
+  "maps": [
+    [
+      36,
+      6,
+      13268276,
+      13276152,
+      70,
+      56,
+      13268312
+    ],
+    [
+      36,
+      10,
+      11395660,
+      11397680,
+      31,
+      32,
+      11395696
+    ],
+    [
+      36,
+      13,
+      13304692,
+      13312280,
+      64,
+      59,
+      13304728
+    ],
+    [
+      36,
+      26,
+      13372356,
+      13376012,
+      67,
+      27,
+      13372392
+    ],
+    [
+      36,
+      28,
+      13388204,
+      13392656,
+      69,
+      32,
+      13388240
+    ]
+  ]
+}

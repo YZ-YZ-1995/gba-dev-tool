@@ -1,0 +1,2456 @@
+{
+  "format": "ue56-compressed-map-rows-1",
+  "source_sha256": "54fcca2edaeb359867d7bd3fc5bd88687e84ea069488be1b0a011bb3eefae6cc",
+  "tested_candidate_sha256": "2ce54cfa6331a12d6b17f8a33b3ec683c9440a06e3740e61cec87f6a83c342bc",
+  "blob_sha256": "56f7a25eed8287b956dcc9482b60537ccfe96017870bfc6ab5c21f30c8ab882e",
+  "blocks": [
+    {
+      "start": 11693984,
+      "end": 11697024,
+      "sha256": "b010dc22a3b6c31be093ec0c7f222a47d92c288635c7ebed14ddae97da1c117f",
+      "width": 38,
+      "height": 40,
+      "free_start": 11696052,
+      "free_bytes": 972,
+      "references": [
+        {
+          "site": 832047,
+          "value": 213022976,
+          "mirror": 201326592,
+          "delta": 2400,
+          "classification": "cross_native_code_pointer_word",
+          "origin": {
+            "start": 832044,
+            "end": 832052,
+            "sha256": "9c7974d99ac50a94f043c9ba6618a41f573be5de3c90f339198a464215b4c10f",
+            "actual_pointer_words": [
+              {
+                "pointer_cell": 832048,
+                "value": 135049849
+              }
+            ]
+          }
+        },
+        {
+          "site": 8073581,
+          "value": 145913301,
+          "mirror": 134217728,
+          "delta": 1589,
+          "classification": "known_bdpcm_sample_data_within_native_S_logical_bound",
+          "origin": {
+            "start": 8070812,
+            "end": 8075625,
+            "classification": "known_bdpcm_sample_data_within_native_S_logical_bound",
+            "wave_start": 8070796,
+            "header_hex": "010000000040a4000000000075240000",
+            "native_S": 9333,
+            "sha256": "38bbad2db4837e13b93229e5f5113d10651605654f3ea7c05e603a610ddcbe0b",
+            "owners": [
+              {
+                "table": 16024800,
+                "reverse": false,
+                "cry_id": 101,
+                "pointer_at": 16026016
+              },
+              {
+                "table": 16039200,
+                "reverse": true,
+                "cry_id": 101,
+                "pointer_at": 16040416
+              }
+            ],
+            "note": "This bounds only byte-origin classification, not exclusive audio ownership or recycling; full driver blocks can read farther."
+          }
+        },
+        {
+          "site": 11697036,
+          "value": 145911712,
+          "mirror": 134217728,
+          "delta": 0,
+          "classification": "native_layout_data_pointer"
+        },
+        {
+          "site": 19257070,
+          "value": 145913271,
+          "mirror": 134217728,
+          "delta": 1559,
+          "classification": "known_lz_image_data",
+          "origin": {
+            "start": 19255192,
+            "end": 19257272,
+            "classification": "known_lz_image_data",
+            "sha256": "19a4ba3e6ab9866c707319031f406ae6c099ba0d81b9024e01f8dea563b13300",
+            "owners": [
+              [
+                "front_sprite",
+                300,
+                15864704
+              ]
+            ]
+          }
+        }
+      ],
+      "owners": [
+        [
+          34,
+          64,
+          11693948,
+          11697024,
+          38,
+          40,
+          11693984
+        ]
+      ],
+      "blob_offset": 0,
+      "payload_bytes": 2068
+    },
+    {
+      "start": 10889496,
+      "end": 10892776,
+      "sha256": "522f6cbf3b515254ecd9c3d05f9610da053d9ae5f3524d3658a316950d21ac1f",
+      "width": 41,
+      "height": 40,
+      "free_start": 10891628,
+      "free_bytes": 1148,
+      "references": [
+        {
+          "site": 7489434,
+          "value": 178661941,
+          "mirror": 167772160,
+          "delta": 285,
+          "classification": "native_audio_sample_bytes",
+          "origin": {
+            "start": 7487708,
+            "end": 7494187,
+            "classification": "native_audio_sample_bytes",
+            "sha256": "ad18089a90f8bbec7e94a66a5fcdde6237f7154bc3832501d79c0d260b1367fb",
+            "wave_start": 7487692,
+            "wave_header_hex": "00000000000cd100000000004e190000",
+            "wave_category": "probable_native_pcm"
+          }
+        },
+        {
+          "site": 10892788,
+          "value": 145107224,
+          "mirror": 134217728,
+          "delta": 0,
+          "classification": "native_layout_data_pointer"
+        },
+        {
+          "site": 20000752,
+          "value": 212219061,
+          "mirror": 201326592,
+          "delta": 2973,
+          "classification": "referenced_native_lz_stream",
+          "origin": {
+            "start": 20000136,
+            "end": 20001072,
+            "decoded_bytes": 2048,
+            "pointer_site": 16892752,
+            "classification": "referenced_native_lz_stream",
+            "sha256": "faa94234f32b87e600284d9b16c99925fbc831b466996feb0f11eb6b664669d9",
+            "decoded_sha256": "6bdb6861cf7864482709cc9493e7b350ec5844a51861d8c05b6d53e96948755a"
+          }
+        },
+        {
+          "site": 21913485,
+          "value": 145107978,
+          "mirror": 134217728,
+          "delta": 754,
+          "classification": "known_lz_image_data",
+          "origin": {
+            "start": 21911608,
+            "end": 21914277,
+            "classification": "known_lz_image_data",
+            "sha256": "1de49d2fc5a62c68bc672448e72250d8546f55c39de05e83debf865a7b78a63a",
+            "owners": [
+              [
+                "front_sprite",
+                6,
+                15862352
+              ]
+            ]
+          }
+        }
+      ],
+      "owners": [
+        [
+          35,
+          31,
+          10889460,
+          10892776,
+          41,
+          40,
+          10889496
+        ]
+      ],
+      "blob_offset": 2068,
+      "payload_bytes": 2132
+    },
+    {
+      "start": 11494152,
+      "end": 11495944,
+      "sha256": "e31915db77bbc26ca208c06ee59c17741f98284893fe23329ea5c56867cf584a",
+      "width": 56,
+      "height": 16,
+      "free_start": 11494872,
+      "free_bytes": 1072,
+      "references": [
+        {
+          "site": 8527679,
+          "value": 212822391,
+          "mirror": 201326592,
+          "delta": 1647,
+          "classification": "native_audio_sample_bytes",
+          "origin": {
+            "start": 8524704,
+            "end": 8530572,
+            "classification": "native_audio_sample_bytes",
+            "sha256": "5c3a9eb0dc9e4721c7c1a6996d78851fbc31b5a38057fddb3d67b6f5b080b069",
+            "wave_start": 8524688,
+            "wave_header_hex": "010000000040a40000000000732c0000",
+            "wave_category": "native_cry_with_prior_nominal_bounds"
+          }
+        },
+        {
+          "site": 11495956,
+          "value": 145711880,
+          "mirror": 134217728,
+          "delta": 0,
+          "classification": "native_layout_data_pointer"
+        },
+        {
+          "site": 15849823,
+          "value": 145712130,
+          "mirror": 134217728,
+          "delta": 250,
+          "classification": "known_species_stats_scalar_data",
+          "origin": {
+            "start": 15828704,
+            "end": 15862304,
+            "classification": "known_species_stats_scalar_data",
+            "sha256": "98f350b6705cf28f263bcfb0cf7d8d3dea043a186fe717b2917feda10d51aef9",
+            "note": "Fixed native species/evolution/mapping/compatibility records contain scalar bytes, not GBA pointers; their tables are already covered by existing source-reference audits."
+          }
+        },
+        {
+          "site": 19384900,
+          "value": 145712646,
+          "mirror": 134217728,
+          "delta": 766,
+          "classification": "known_lz_image_data",
+          "origin": {
+            "start": 19383752,
+            "end": 19385525,
+            "classification": "known_lz_image_data",
+            "sha256": "a1fe6b41a8aa7fd322d7b02421b0fcb5b50aa43d4c58dd5a561179f16cde7549",
+            "owners": [
+              [
+                "front_sprite",
+                355,
+                15865144
+              ]
+            ]
+          }
+        },
+        {
+          "site": 19517038,
+          "value": 145713667,
+          "mirror": 134217728,
+          "delta": 1787,
+          "classification": "known_lz_image_data",
+          "origin": {
+            "start": 19515904,
+            "end": 19517463,
+            "classification": "known_lz_image_data",
+            "sha256": "9f13239a779bde34ed4fd29ad527317e38316ca0704d52e8d761620e5478a7ab",
+            "owners": [
+              [
+                "front_sprite",
+                407,
+                15865560
+              ]
+            ]
+          }
+        }
+      ],
+      "owners": [
+        [
+          37,
+          67,
+          11494116,
+          11495944,
+          56,
+          16,
+          11494152
+        ]
+      ],
+      "blob_offset": 4200,
+      "payload_bytes": 720
+    },
+    {
+      "start": 11867284,
+      "end": 11870248,
+      "sha256": "01b0124d66d0b9b491a7dd7b8f71f0b60a1b852fbf3560e5d48067b99bc1679c",
+      "width": 39,
+      "height": 38,
+      "free_start": 11869256,
+      "free_bytes": 992,
+      "references": [
+        {
+          "site": 701579,
+          "value": 179641352,
+          "mirror": 167772160,
+          "delta": 1908,
+          "classification": "cross_native_code_pointer_word",
+          "origin": {
+            "start": 701576,
+            "end": 701584,
+            "sha256": "ccc7c1e6a0d347ffb3f6ce6097aea1b475c7b575c0020a7d3daa83f9493d274a",
+            "actual_pointer_words": [
+              {
+                "pointer_cell": 701576,
+                "value": 134919412
+              },
+              {
+                "pointer_cell": 701580,
+                "value": 134919452
+              }
+            ]
+          }
+        },
+        {
+          "site": 701583,
+          "value": 179641352,
+          "mirror": 167772160,
+          "delta": 1908,
+          "classification": "cross_native_code_pointer_word",
+          "origin": {
+            "start": 701580,
+            "end": 701588,
+            "sha256": "1470cdb13701b1c598dde01bc731c7c5b0c28b20f301c33e63a6749592d84ab5",
+            "actual_pointer_words": [
+              {
+                "pointer_cell": 701580,
+                "value": 134919452
+              },
+              {
+                "pointer_cell": 701584,
+                "value": 134919452
+              }
+            ]
+          }
+        },
+        {
+          "site": 701587,
+          "value": 179641352,
+          "mirror": 167772160,
+          "delta": 1908,
+          "classification": "cross_native_code_pointer_word",
+          "origin": {
+            "start": 701584,
+            "end": 701592,
+            "sha256": "1470cdb13701b1c598dde01bc731c7c5b0c28b20f301c33e63a6749592d84ab5",
+            "actual_pointer_words": [
+              {
+                "pointer_cell": 701584,
+                "value": 134919452
+              },
+              {
+                "pointer_cell": 701588,
+                "value": 134919452
+              }
+            ]
+          }
+        },
+        {
+          "site": 701591,
+          "value": 179641352,
+          "mirror": 167772160,
+          "delta": 1908,
+          "classification": "cross_native_code_pointer_word",
+          "origin": {
+            "start": 701588,
+            "end": 701596,
+            "sha256": "1470cdb13701b1c598dde01bc731c7c5b0c28b20f301c33e63a6749592d84ab5",
+            "actual_pointer_words": [
+              {
+                "pointer_cell": 701588,
+                "value": 134919452
+              },
+              {
+                "pointer_cell": 701592,
+                "value": 134919452
+              }
+            ]
+          }
+        },
+        {
+          "site": 11870260,
+          "value": 146085012,
+          "mirror": 134217728,
+          "delta": 0,
+          "classification": "native_layout_data_pointer"
+        },
+        {
+          "site": 18733891,
+          "value": 146085888,
+          "mirror": 134217728,
+          "delta": 876,
+          "classification": "known_lz_image_data",
+          "origin": {
+            "start": 18733372,
+            "end": 18734026,
+            "classification": "known_lz_image_data",
+            "sha256": "e1139e7a58ac867167d4ff87c51c0e8e4aa60e9510b80306b3d2068dad497f07",
+            "owners": [
+              [
+                "back_sprite",
+                101,
+                15872712
+              ]
+            ]
+          }
+        },
+        {
+          "site": 19256927,
+          "value": 146087176,
+          "mirror": 134217728,
+          "delta": 2164,
+          "classification": "known_lz_image_data",
+          "origin": {
+            "start": 19255192,
+            "end": 19257272,
+            "classification": "known_lz_image_data",
+            "sha256": "19a4ba3e6ab9866c707319031f406ae6c099ba0d81b9024e01f8dea563b13300",
+            "owners": [
+              [
+                "front_sprite",
+                300,
+                15864704
+              ]
+            ]
+          }
+        },
+        {
+          "site": 21845191,
+          "value": 213196089,
+          "mirror": 201326592,
+          "delta": 2213,
+          "classification": "known_lz_image_data",
+          "origin": {
+            "start": 21845168,
+            "end": 21845204,
+            "classification": "known_lz_image_data",
+            "sha256": "34fba2c3d9bf5b4f207ca9e606db41a87a78220544945b24da12de9550a691ee",
+            "owners": [
+              [
+                "normal_palette",
+                578,
+                15886128
+              ]
+            ]
+          }
+        }
+      ],
+      "owners": [
+        [
+          35,
+          54,
+          11867248,
+          11870248,
+          39,
+          38,
+          11867284
+        ]
+      ],
+      "blob_offset": 4920,
+      "payload_bytes": 1972
+    },
+    {
+      "start": 4443968,
+      "end": 4446418,
+      "sha256": "49f989b0f2eaf080d2b8ef9d32a3b4297bab86025d2b0f5d6a7d20fa27a35fb1",
+      "width": 35,
+      "height": 35,
+      "free_start": 4445440,
+      "free_bytes": 978,
+      "references": [
+        {
+          "site": 4446432,
+          "value": 138661696,
+          "mirror": 134217728,
+          "delta": 0,
+          "classification": "native_layout_data_pointer"
+        },
+        {
+          "site": 7974242,
+          "value": 138663844,
+          "mirror": 134217728,
+          "delta": 2148,
+          "classification": "known_bdpcm_sample_data_within_native_S_logical_bound",
+          "origin": {
+            "start": 7972924,
+            "end": 7977840,
+            "classification": "known_bdpcm_sample_data_within_native_S_logical_bound",
+            "wave_start": 7972908,
+            "header_hex": "010000000040a400000000003e250000",
+            "native_S": 9534,
+            "sha256": "9fa359380009dd95220ab9307fe8c7d715d079ba0f712ea61f117189a300f11c",
+            "owners": [
+              {
+                "table": 16024800,
+                "reverse": false,
+                "cry_id": 83,
+                "pointer_at": 16025800
+              },
+              {
+                "table": 16039200,
+                "reverse": true,
+                "cry_id": 83,
+                "pointer_at": 16040200
+              }
+            ],
+            "note": "This bounds only byte-origin classification, not exclusive audio ownership or recycling; full driver blocks can read farther."
+          }
+        },
+        {
+          "site": 8732229,
+          "value": 172217372,
+          "mirror": 167772160,
+          "delta": 1244,
+          "classification": "native_audio_sample_bytes",
+          "origin": {
+            "start": 8731176,
+            "end": 8733599,
+            "classification": "native_audio_sample_bytes",
+            "sha256": "02ff09dc2886f091d5dfe14ebe7deaa26d1cab720a0093bfcbe5f093ce907a59",
+            "wave_start": 8731160,
+            "wave_header_hex": "010000000040a4000000000058120000",
+            "wave_category": "native_cry_with_prior_nominal_bounds"
+          }
+        },
+        {
+          "site": 8822939,
+          "value": 138663813,
+          "mirror": 134217728,
+          "delta": 2117,
+          "classification": "known_bdpcm_sample_data_within_native_S_logical_bound",
+          "origin": {
+            "start": 8822116,
+            "end": 8825019,
+            "classification": "known_bdpcm_sample_data_within_native_S_logical_bound",
+            "wave_start": 8822100,
+            "header_hex": "010000000040a40000000000fe150000",
+            "native_S": 5630,
+            "sha256": "e9e7a2900ca7672a9fa3aea937f94cbe50be31829b54e9a0861a989f7ff43f9e",
+            "owners": [
+              {
+                "table": 16024800,
+                "reverse": false,
+                "cry_id": 287,
+                "pointer_at": 16028248
+              },
+              {
+                "table": 16039200,
+                "reverse": true,
+                "cry_id": 287,
+                "pointer_at": 16042648
+              }
+            ],
+            "note": "This bounds only byte-origin classification, not exclusive audio ownership or recycling; full driver blocks can read farther."
+          }
+        },
+        {
+          "site": 8845469,
+          "value": 205771530,
+          "mirror": 201326592,
+          "delta": 970,
+          "classification": "known_bdpcm_sample_data_within_native_S_logical_bound",
+          "origin": {
+            "start": 8845336,
+            "end": 8848562,
+            "classification": "known_bdpcm_sample_data_within_native_S_logical_bound",
+            "wave_start": 8845320,
+            "header_hex": "010000000040a400000000006f180000",
+            "native_S": 6255,
+            "sha256": "1a79f262dc880aec997a3cd6db3d6870277252fc4aa0df4a7dd8b96171c150eb",
+            "owners": [
+              {
+                "table": 16024800,
+                "reverse": false,
+                "cry_id": 294,
+                "pointer_at": 16028332
+              },
+              {
+                "table": 16039200,
+                "reverse": true,
+                "cry_id": 294,
+                "pointer_at": 16042732
+              }
+            ],
+            "note": "This bounds only byte-origin classification, not exclusive audio ownership or recycling; full driver blocks can read farther."
+          }
+        },
+        {
+          "site": 8853342,
+          "value": 205770798,
+          "mirror": 201326592,
+          "delta": 238,
+          "classification": "native_audio_sample_bytes",
+          "origin": {
+            "start": 8851168,
+            "end": 8854273,
+            "classification": "native_audio_sample_bytes",
+            "sha256": "a0620937122ae94e98d4dff4beadcc99411ed63569c4ee31e92da1000cc17a33",
+            "wave_start": 8851152,
+            "wave_header_hex": "010000000040a4000000000082170000",
+            "wave_category": "native_cry_with_prior_nominal_bounds"
+          }
+        },
+        {
+          "site": 8970543,
+          "value": 205772284,
+          "mirror": 201326592,
+          "delta": 1724,
+          "classification": "known_bdpcm_sample_data_within_native_S_logical_bound",
+          "origin": {
+            "start": 8968896,
+            "end": 8972084,
+            "classification": "known_bdpcm_sample_data_within_native_S_logical_bound",
+            "wave_start": 8968880,
+            "header_hex": "010000000040a4000000000025180000",
+            "native_S": 6181,
+            "sha256": "364510565e6554d0d102e3b9577d53608d384fd79443b639933ebb2db7923fbc",
+            "owners": [
+              {
+                "table": 16024800,
+                "reverse": false,
+                "cry_id": 329,
+                "pointer_at": 16028752
+              },
+              {
+                "table": 16039200,
+                "reverse": true,
+                "cry_id": 329,
+                "pointer_at": 16043152
+              }
+            ],
+            "note": "This bounds only byte-origin classification, not exclusive audio ownership or recycling; full driver blocks can read farther."
+          }
+        },
+        {
+          "site": 9236675,
+          "value": 205771467,
+          "mirror": 201326592,
+          "delta": 907,
+          "classification": "native_audio_sample_bytes",
+          "origin": {
+            "start": 9236124,
+            "end": 9238192,
+            "classification": "native_audio_sample_bytes",
+            "sha256": "4883c0f1d89d813524725c1eddfe2a0737927d75c84c5211c77296c2e26e99bd",
+            "wave_start": 9236108,
+            "wave_header_hex": "010000000040a40000000000a90f0000",
+            "wave_category": "native_cry_with_prior_nominal_bounds"
+          }
+        }
+      ],
+      "owners": [
+        [
+          24,
+          50,
+          4736056,
+          4446420,
+          35,
+          35,
+          4443968
+        ]
+      ],
+      "blob_offset": 6892,
+      "payload_bytes": 1472
+    },
+    {
+      "start": 11891084,
+      "end": 11893900,
+      "sha256": "17fa12bada04b4f4d9aa25c62fe2341ea15c4df67003979fc7a14ef04c9f8dec",
+      "width": 44,
+      "height": 32,
+      "free_start": 11892960,
+      "free_bytes": 940,
+      "references": [
+        {
+          "site": 3714556,
+          "value": 146109856,
+          "mirror": 134217728,
+          "delta": 1044,
+          "classification": "known_tileset_lz_stream_data",
+          "origin": {
+            "descriptor": 4062500,
+            "flag": 1,
+            "pointer_field": 4062504,
+            "start": 3711372,
+            "end": 3715993,
+            "encoded_bytes": 4621,
+            "decoded_bytes": 14848,
+            "decoded_sha256": "c3719fff07eb43bc2af176af917750fedc6029db8690334e973130f95e0cc41a",
+            "encoded_sha256": "244aa0ad53e287f003562a269a6de7fd91e501a5c14c70b4e901e11138472084",
+            "classification": "known_tileset_lz_stream_data",
+            "native_loader_chain": [
+              560202,
+              560224,
+              1677968,
+              1678272,
+              1678308,
+              3043472
+            ]
+          }
+        },
+        {
+          "site": 11893912,
+          "value": 146108812,
+          "mirror": 134217728,
+          "delta": 0,
+          "classification": "native_layout_data_pointer"
+        },
+        {
+          "site": 19255812,
+          "value": 146110395,
+          "mirror": 134217728,
+          "delta": 1583,
+          "classification": "known_lz_image_data",
+          "origin": {
+            "start": 19255192,
+            "end": 19257272,
+            "classification": "known_lz_image_data",
+            "sha256": "19a4ba3e6ab9866c707319031f406ae6c099ba0d81b9024e01f8dea563b13300",
+            "owners": [
+              [
+                "front_sprite",
+                300,
+                15864704
+              ]
+            ]
+          }
+        },
+        {
+          "site": 19752418,
+          "value": 213220441,
+          "mirror": 201326592,
+          "delta": 2765,
+          "classification": "known_lz_image_data",
+          "origin": {
+            "start": 19751424,
+            "end": 19752740,
+            "classification": "known_lz_image_data",
+            "sha256": "f38fa6c6b535901432813a1b699b7d7ade19881870280cb91bb7c0f8f48ed956",
+            "owners": [
+              [
+                "front_sprite",
+                527,
+                15866520
+              ]
+            ]
+          }
+        },
+        {
+          "site": 21380619,
+          "value": 179665305,
+          "mirror": 167772160,
+          "delta": 2061,
+          "classification": "known_lz_image_data",
+          "origin": {
+            "start": 21380096,
+            "end": 21381049,
+            "classification": "known_lz_image_data",
+            "sha256": "96458737f240b0f31851b2a11866c61258cca482f6347593301ca640a3cb7a77",
+            "owners": [
+              [
+                "back_sprite",
+                932,
+                15879360
+              ]
+            ]
+          }
+        }
+      ],
+      "owners": [
+        [
+          34,
+          72,
+          11891048,
+          11893900,
+          44,
+          32,
+          11891084
+        ]
+      ],
+      "blob_offset": 8364,
+      "payload_bytes": 1876
+    },
+    {
+      "start": 11497216,
+      "end": 11499116,
+      "sha256": "3abee657bd30bde59adbe694958f8ca1220325defb3bf36be16b8a2bdeee7a00",
+      "width": 50,
+      "height": 19,
+      "free_start": 11498184,
+      "free_bytes": 932,
+      "references": [
+        {
+          "site": 11499128,
+          "value": 145714944,
+          "mirror": 134217728,
+          "delta": 0,
+          "classification": "native_layout_data_pointer"
+        },
+        {
+          "site": 19138999,
+          "value": 145716795,
+          "mirror": 134217728,
+          "delta": 1851,
+          "classification": "known_lz_image_data",
+          "origin": {
+            "start": 19136788,
+            "end": 19139033,
+            "classification": "known_lz_image_data",
+            "sha256": "ba9d0b09bffd64124c0d7a57a07a993f5fbfaf7c7994fe2e6dfdafad16f6ecbf",
+            "owners": [
+              [
+                "front_sprite",
+                243,
+                15864248
+              ]
+            ]
+          }
+        },
+        {
+          "site": 22320135,
+          "value": 179270845,
+          "mirror": 167772160,
+          "delta": 1469,
+          "classification": "known_lz_image_data",
+          "origin": {
+            "start": 22318760,
+            "end": 22320342,
+            "classification": "known_lz_image_data",
+            "sha256": "a0dfd760f43505242417dedb0a7ffae6ff9e06c3a5bffabb6e9fd3f0bac3ad2b",
+            "owners": [
+              [
+                "front_sprite",
+                255,
+                15864344
+              ]
+            ]
+          }
+        }
+      ],
+      "owners": [
+        [
+          37,
+          69,
+          11497180,
+          11499116,
+          50,
+          19,
+          11497216
+        ]
+      ],
+      "blob_offset": 10240,
+      "payload_bytes": 968
+    },
+    {
+      "start": 11653512,
+      "end": 11655312,
+      "sha256": "83ebae7c2cf4493933e87e322d571bfffa24bd76e1c3ab7a5944ea7a209fe9ae",
+      "width": 30,
+      "height": 30,
+      "free_start": 11654476,
+      "free_bytes": 836,
+      "references": [
+        {
+          "site": 7490849,
+          "value": 212980759,
+          "mirror": 201326592,
+          "delta": 655,
+          "classification": "native_audio_sample_bytes",
+          "origin": {
+            "start": 7487708,
+            "end": 7494187,
+            "classification": "native_audio_sample_bytes",
+            "sha256": "ad18089a90f8bbec7e94a66a5fcdde6237f7154bc3832501d79c0d260b1367fb",
+            "wave_start": 7487692,
+            "wave_header_hex": "00000000000cd100000000004e190000",
+            "wave_category": "probable_native_pcm"
+          }
+        },
+        {
+          "site": 9170029,
+          "value": 212981688,
+          "mirror": 201326592,
+          "delta": 1584,
+          "classification": "native_audio_sample_bytes",
+          "origin": {
+            "start": 9168876,
+            "end": 9176327,
+            "classification": "native_audio_sample_bytes",
+            "sha256": "fb0c0a51a92da00a45e6beb34cd6fd289a51bdb05d320599cbacb16acbe40b17",
+            "wave_start": 9168860,
+            "wave_header_hex": "010000000040a4000000000071380000",
+            "wave_category": "native_cry_with_prior_nominal_bounds"
+          }
+        },
+        {
+          "site": 11655324,
+          "value": 145871240,
+          "mirror": 134217728,
+          "delta": 0,
+          "classification": "native_layout_data_pointer"
+        },
+        {
+          "site": 19613177,
+          "value": 145872885,
+          "mirror": 134217728,
+          "delta": 1645,
+          "classification": "known_lz_image_data",
+          "origin": {
+            "start": 19612368,
+            "end": 19613636,
+            "classification": "known_lz_image_data",
+            "sha256": "709e53e3b9d150443eaf88386ed93c4c84e53bded5ee4d80c76ede45444ff124",
+            "owners": [
+              [
+                "front_sprite",
+                474,
+                15866096
+              ]
+            ]
+          }
+        }
+      ],
+      "owners": [
+        [
+          34,
+          87,
+          11653476,
+          11655312,
+          30,
+          30,
+          11653512
+        ]
+      ],
+      "blob_offset": 11208,
+      "payload_bytes": 964
+    },
+    {
+      "start": 11484092,
+      "end": 11485952,
+      "sha256": "2846083d7c42c19500121563866d9654ed2a43cdf2dcc52f8b975503a0756266",
+      "width": 31,
+      "height": 30,
+      "free_start": 11485228,
+      "free_bytes": 724,
+      "references": [
+        {
+          "site": 11485964,
+          "value": 145701820,
+          "mirror": 134217728,
+          "delta": 0,
+          "classification": "native_layout_data_pointer"
+        },
+        {
+          "site": 13248036,
+          "value": 179257423,
+          "mirror": 167772160,
+          "delta": 1171,
+          "classification": "known_tileset_lz_stream_data",
+          "origin": {
+            "descriptor": 4060956,
+            "flag": 1,
+            "pointer_field": 4060960,
+            "start": 13243216,
+            "end": 13249791,
+            "encoded_bytes": 6575,
+            "decoded_bytes": 16128,
+            "decoded_sha256": "4f9cca8502fd451035e3cd59d79f4c22889f4de66f50b0417ce47dc55236ca95",
+            "encoded_sha256": "30bd9c973516232251b39219159a7c49704ed64e2a2ef6fa77a9d0baa6c7a19e",
+            "classification": "known_tileset_lz_stream_data",
+            "native_loader_chain": [
+              560202,
+              560224,
+              1677968,
+              1678272,
+              1678308,
+              3043472
+            ]
+          }
+        },
+        {
+          "site": 15837979,
+          "value": 145701905,
+          "mirror": 134217728,
+          "delta": 85,
+          "classification": "known_species_stats_scalar_data",
+          "origin": {
+            "start": 15828704,
+            "end": 15862304,
+            "classification": "known_species_stats_scalar_data",
+            "sha256": "98f350b6705cf28f263bcfb0cf7d8d3dea043a186fe717b2917feda10d51aef9",
+            "note": "Fixed native species/evolution/mapping/compatibility records contain scalar bytes, not GBA pointers; their tables are already covered by existing source-reference audits."
+          }
+        },
+        {
+          "site": 19112212,
+          "value": 179258026,
+          "mirror": 167772160,
+          "delta": 1774,
+          "classification": "known_lz_image_data",
+          "origin": {
+            "start": 19110388,
+            "end": 19112423,
+            "classification": "known_lz_image_data",
+            "sha256": "f55a13a25ee477166981d19591403f8850ed013cd42f81629fad1157ba9d6f01",
+            "owners": [
+              [
+                "front_sprite",
+                232,
+                15864160
+              ]
+            ]
+          }
+        }
+      ],
+      "owners": [
+        [
+          35,
+          71,
+          11484056,
+          11485952,
+          31,
+          30,
+          11484092
+        ]
+      ],
+      "blob_offset": 12172,
+      "payload_bytes": 1136
+    },
+    {
+      "start": 11361944,
+      "end": 11363996,
+      "sha256": "e8734f4e961d8762cba8e800f64e8f5a808ece1b5668f2775c62ada05414f52a",
+      "width": 27,
+      "height": 38,
+      "free_start": 11363420,
+      "free_bytes": 576,
+      "references": [
+        {
+          "site": 699739,
+          "value": 179135744,
+          "mirror": 167772160,
+          "delta": 1640,
+          "classification": "cross_native_code_pointer_word",
+          "origin": {
+            "start": 699736,
+            "end": 699744,
+            "sha256": "0222fac8007c033764cf27c32f87cc06a6b97f124759fe316396f4411ddf2556",
+            "actual_pointer_words": [
+              {
+                "pointer_cell": 699740,
+                "value": 134917477
+              }
+            ]
+          }
+        },
+        {
+          "site": 11364008,
+          "value": 145579672,
+          "mirror": 134217728,
+          "delta": 0,
+          "classification": "native_layout_data_pointer"
+        },
+        {
+          "site": 18802724,
+          "value": 145581583,
+          "mirror": 134217728,
+          "delta": 1911,
+          "classification": "known_lz_image_data",
+          "origin": {
+            "start": 18801408,
+            "end": 18803493,
+            "classification": "known_lz_image_data",
+            "sha256": "0a8bf8c2461e46ed96136a647bd447a6fb4bcc77ce3901e287e3cf5e0187e8c2",
+            "owners": [
+              [
+                "front_sprite",
+                126,
+                15863312
+              ]
+            ]
+          }
+        },
+        {
+          "site": 18938858,
+          "value": 145580280,
+          "mirror": 134217728,
+          "delta": 608,
+          "classification": "known_lz_image_data",
+          "origin": {
+            "start": 18937560,
+            "end": 18939436,
+            "classification": "known_lz_image_data",
+            "sha256": "3582cf7857343064cbdec4f411146a89dbea220f0343513b4ed03403f4a7b970",
+            "owners": [
+              [
+                "front_sprite",
+                157,
+                15863560
+              ]
+            ]
+          }
+        },
+        {
+          "site": 19449158,
+          "value": 145581605,
+          "mirror": 134217728,
+          "delta": 1933,
+          "classification": "known_lz_image_data",
+          "origin": {
+            "start": 19448032,
+            "end": 19449747,
+            "classification": "known_lz_image_data",
+            "sha256": "27aa96c759c22f7e50b77a5e7fb93c81e51437c313e88d1d244fbfdff78e9556",
+            "owners": [
+              [
+                "front_sprite",
+                381,
+                15865352
+              ]
+            ]
+          }
+        }
+      ],
+      "owners": [
+        [
+          34,
+          66,
+          11361908,
+          11363996,
+          27,
+          38,
+          11361944
+        ]
+      ],
+      "blob_offset": 13308,
+      "payload_bytes": 1476
+    },
+    {
+      "start": 11419224,
+      "end": 11421080,
+      "sha256": "e1599d8b1f7d70d455f77f05966ca72c71215f2035c70ee795f20278216c97e6",
+      "width": 32,
+      "height": 29,
+      "free_start": 11420508,
+      "free_bytes": 572,
+      "references": [
+        {
+          "site": 11421092,
+          "value": 145636952,
+          "mirror": 134217728,
+          "delta": 0,
+          "classification": "native_layout_data_pointer"
+        },
+        {
+          "site": 19191706,
+          "value": 145638374,
+          "mirror": 134217728,
+          "delta": 1422,
+          "classification": "known_lz_image_data",
+          "origin": {
+            "start": 19190428,
+            "end": 19191974,
+            "classification": "known_lz_image_data",
+            "sha256": "9a93fe4cd9dfc8e836e8c73191254c87b3a20f3b5b2584f5f9a936fc356d7940",
+            "owners": [
+              [
+                "front_sprite",
+                288,
+                15864608
+              ]
+            ]
+          }
+        },
+        {
+          "site": 19275028,
+          "value": 145638401,
+          "mirror": 134217728,
+          "delta": 1449,
+          "classification": "known_lz_image_data",
+          "origin": {
+            "start": 19274216,
+            "end": 19275317,
+            "classification": "known_lz_image_data",
+            "sha256": "80e6acc17ee7ec5eafae64f5250c054dace0ac2cec56b2963ff666f114a43885",
+            "owners": [
+              [
+                "front_sprite",
+                309,
+                15864776
+              ]
+            ]
+          }
+        },
+        {
+          "site": 21882057,
+          "value": 212745822,
+          "mirror": 201326592,
+          "delta": 6,
+          "classification": "known_lz_image_data",
+          "origin": {
+            "start": 21882048,
+            "end": 21882088,
+            "classification": "known_lz_image_data",
+            "sha256": "d686057417731a7c4c7d7f27ca9d1bb10b7c5ece0b44317506de526948dbc50a",
+            "owners": [
+              [
+                "shiny_palette",
+                808,
+                15897568
+              ]
+            ]
+          }
+        }
+      ],
+      "owners": [
+        [
+          36,
+          81,
+          11419188,
+          11421080,
+          32,
+          29,
+          11419224
+        ]
+      ],
+      "blob_offset": 14784,
+      "payload_bytes": 1284
+    },
+    {
+      "start": 11357344,
+      "end": 11358632,
+      "sha256": "37ae3e54acc2376e5ca95497caaabc2a01e9a39e944d4740291763fb4174b34c",
+      "width": 28,
+      "height": 23,
+      "free_start": 11358100,
+      "free_bytes": 532,
+      "references": [
+        {
+          "site": 11358644,
+          "value": 145575072,
+          "mirror": 134217728,
+          "delta": 0,
+          "classification": "native_layout_data_pointer"
+        }
+      ],
+      "owners": [
+        [
+          36,
+          58,
+          11357308,
+          11358632,
+          28,
+          23,
+          11357344
+        ]
+      ],
+      "blob_offset": 16068,
+      "payload_bytes": 756
+    },
+    {
+      "start": 11449988,
+      "end": 11451388,
+      "sha256": "96c6e17d035ed37ff2a90ebf5718a657e5e520a81f3b6a3d67d67244dbe04068",
+      "width": 25,
+      "height": 28,
+      "free_start": 11450880,
+      "free_bytes": 508,
+      "references": [
+        {
+          "site": 699819,
+          "value": 179222784,
+          "mirror": 167772160,
+          "delta": 636,
+          "classification": "cross_native_code_pointer_word",
+          "origin": {
+            "start": 699816,
+            "end": 699824,
+            "sha256": "3a0eca258287268ad2dade2e7526020a6a4bd073cce55dba9d5e93b2dff4d667",
+            "actual_pointer_words": [
+              {
+                "pointer_cell": 699820,
+                "value": 134917817
+              }
+            ]
+          }
+        },
+        {
+          "site": 11451400,
+          "value": 145667716,
+          "mirror": 134217728,
+          "delta": 0,
+          "classification": "native_layout_data_pointer"
+        }
+      ],
+      "owners": [
+        [
+          35,
+          76,
+          11449952,
+          11451388,
+          25,
+          28,
+          11449988
+        ]
+      ],
+      "blob_offset": 16824,
+      "payload_bytes": 892
+    },
+    {
+      "start": 10942908,
+      "end": 10944168,
+      "sha256": "b8e9fd736f7ff541af9355a3125af6a78889be7983c7abfbb96ffe755b55368f",
+      "width": 30,
+      "height": 21,
+      "free_start": 10943680,
+      "free_bytes": 488,
+      "references": [
+        {
+          "site": 10944180,
+          "value": 145160636,
+          "mirror": 134217728,
+          "delta": 0,
+          "classification": "native_layout_data_pointer"
+        }
+      ],
+      "owners": [
+        [
+          35,
+          35,
+          10929508,
+          10944168,
+          30,
+          21,
+          10942908
+        ]
+      ],
+      "blob_offset": 17716,
+      "payload_bytes": 772
+    },
+    {
+      "start": 4584688,
+      "end": 4585984,
+      "sha256": "2304dad9ceef6a364eb2ebc883c042216be1e7590ad979064330c4076372e466",
+      "width": 27,
+      "height": 24,
+      "free_start": 4585512,
+      "free_bytes": 472,
+      "references": [
+        {
+          "site": 4585996,
+          "value": 138802416,
+          "mirror": 134217728,
+          "delta": 0,
+          "classification": "native_layout_data_pointer"
+        },
+        {
+          "site": 8105262,
+          "value": 172357288,
+          "mirror": 167772160,
+          "delta": 440,
+          "classification": "native_audio_sample_bytes",
+          "origin": {
+            "start": 8104604,
+            "end": 8109798,
+            "classification": "native_audio_sample_bytes",
+            "sha256": "3a30df39c3529eca2d533d3d86b76767a5b03029a3386d3d3fbfc804c6f30c1f",
+            "wave_start": 8104588,
+            "wave_header_hex": "010000000040a4000000000057270000",
+            "wave_category": "native_cry_with_prior_nominal_bounds"
+          }
+        },
+        {
+          "site": 8582697,
+          "value": 172357074,
+          "mirror": 167772160,
+          "delta": 226,
+          "classification": "native_audio_sample_bytes",
+          "origin": {
+            "start": 8581148,
+            "end": 8585280,
+            "classification": "native_audio_sample_bytes",
+            "sha256": "c99b470f5bba52fb0be7586a3846e243ec3809a4ae65ca4630db82ba2788832a",
+            "wave_start": 8581132,
+            "wave_header_hex": "010000000040a400000000004b1f0000",
+            "wave_category": "native_cry_with_prior_nominal_bounds"
+          }
+        },
+        {
+          "site": 18977345,
+          "value": 138802951,
+          "mirror": 134217728,
+          "delta": 535,
+          "classification": "known_lz_image_data",
+          "origin": {
+            "start": 18976488,
+            "end": 18977444,
+            "classification": "known_lz_image_data",
+            "sha256": "d21faa1265cfc7e93f7172f684cab05a4b4bd85ecc523e0f6a3b2594af0978c9",
+            "owners": [
+              [
+                "front_sprite",
+                173,
+                15863688
+              ]
+            ]
+          }
+        },
+        {
+          "site": 19988661,
+          "value": 205911815,
+          "mirror": 201326592,
+          "delta": 535,
+          "classification": "known_lz_image_data",
+          "origin": {
+            "start": 19986420,
+            "end": 19988714,
+            "classification": "known_lz_image_data",
+            "sha256": "c7931122190478be6d401c7b926735728115931837b38e41d61c02f1e83ac676",
+            "owners": [
+              [
+                "front_sprite",
+                149,
+                15863496
+              ]
+            ]
+          }
+        }
+      ],
+      "owners": [
+        [
+          24,
+          85,
+          4737036,
+          4585984,
+          27,
+          24,
+          4584688
+        ]
+      ],
+      "blob_offset": 18488,
+      "payload_bytes": 824
+    },
+    {
+      "start": 4376164,
+      "end": 4378036,
+      "sha256": "8777e413f40010afbcc391ac5d9abb91c7ef8ea0a5c4ccf571e63d68f988cca6",
+      "width": 26,
+      "height": 36,
+      "free_start": 4377572,
+      "free_bytes": 464,
+      "references": [
+        {
+          "site": 4378048,
+          "value": 138593892,
+          "mirror": 134217728,
+          "delta": 0,
+          "classification": "native_layout_data_pointer"
+        },
+        {
+          "site": 7676150,
+          "value": 138594088,
+          "mirror": 134217728,
+          "delta": 196,
+          "classification": "known_bdpcm_sample_data_within_native_S_logical_bound",
+          "origin": {
+            "start": 7675492,
+            "end": 7678042,
+            "classification": "known_bdpcm_sample_data_within_native_S_logical_bound",
+            "wave_start": 7675476,
+            "header_hex": "010000000040a400000000004f130000",
+            "native_S": 4943,
+            "sha256": "cc4e90d70b2e729ac4cfcf4a467a04472890a4dbf63bdf4f9288e3cdd02fb95a",
+            "owners": [
+              {
+                "table": 16024800,
+                "reverse": false,
+                "cry_id": 11,
+                "pointer_at": 16024936
+              },
+              {
+                "table": 16039200,
+                "reverse": true,
+                "cry_id": 11,
+                "pointer_at": 16039336
+              }
+            ],
+            "note": "This bounds only byte-origin classification, not exclusive audio ownership or recycling; full driver blocks can read farther."
+          }
+        },
+        {
+          "site": 8212765,
+          "value": 138594040,
+          "mirror": 134217728,
+          "delta": 148,
+          "classification": "known_bdpcm_sample_data_within_native_S_logical_bound",
+          "origin": {
+            "start": 8210688,
+            "end": 8214466,
+            "classification": "known_bdpcm_sample_data_within_native_S_logical_bound",
+            "wave_start": 8210672,
+            "header_hex": "010000000040a400000000009d1c0000",
+            "native_S": 7325,
+            "sha256": "b561140c0ec3ade650ca23207cebb91068ebbf4814f72fef0ee1a3b94ba4ea9e",
+            "owners": [
+              {
+                "table": 16024800,
+                "reverse": false,
+                "cry_id": 130,
+                "pointer_at": 16026364
+              },
+              {
+                "table": 16039200,
+                "reverse": true,
+                "cry_id": 130,
+                "pointer_at": 16040764
+              }
+            ],
+            "note": "This bounds only byte-origin classification, not exclusive audio ownership or recycling; full driver blocks can read farther."
+          }
+        },
+        {
+          "site": 18683421,
+          "value": 138595331,
+          "mirror": 134217728,
+          "delta": 1439,
+          "classification": "known_lz_image_data",
+          "origin": {
+            "start": 18681528,
+            "end": 18683518,
+            "classification": "known_lz_image_data",
+            "sha256": "4ac00c23ba41e24fcd69364731b06dbb85cbb2bafa7ca4acb9ff266bdc16da0d",
+            "owners": [
+              [
+                "front_sprite",
+                80,
+                15862944
+              ]
+            ]
+          }
+        },
+        {
+          "site": 19275129,
+          "value": 138595543,
+          "mirror": 134217728,
+          "delta": 1651,
+          "classification": "known_lz_image_data",
+          "origin": {
+            "start": 19274216,
+            "end": 19275317,
+            "classification": "known_lz_image_data",
+            "sha256": "80e6acc17ee7ec5eafae64f5250c054dace0ac2cec56b2963ff666f114a43885",
+            "owners": [
+              [
+                "front_sprite",
+                309,
+                15864776
+              ]
+            ]
+          }
+        }
+      ],
+      "owners": [
+        [
+          14,
+          0,
+          4733116,
+          4378036,
+          26,
+          36,
+          4376164
+        ]
+      ],
+      "blob_offset": 19312,
+      "payload_bytes": 1408
+    },
+    {
+      "start": 11421540,
+      "end": 11423204,
+      "sha256": "b27ec294085c2701d96165d5ec9dac77aa6f4f9ba2cfd98f7916a93df03e3008",
+      "width": 32,
+      "height": 26,
+      "free_start": 11422756,
+      "free_bytes": 448,
+      "references": [
+        {
+          "site": 11423216,
+          "value": 145639268,
+          "mirror": 134217728,
+          "delta": 0,
+          "classification": "native_layout_data_pointer"
+        }
+      ],
+      "owners": [
+        [
+          35,
+          61,
+          11421504,
+          11423204,
+          32,
+          26,
+          11421540
+        ]
+      ],
+      "blob_offset": 20720,
+      "payload_bytes": 1216
+    },
+    {
+      "start": 11561800,
+      "end": 11563480,
+      "sha256": "e3f3431bed284b90cdf4be59048bd1423df5c70698528eefaf8e583697e37592",
+      "width": 28,
+      "height": 30,
+      "free_start": 11563032,
+      "free_bytes": 448,
+      "references": [
+        {
+          "site": 11563492,
+          "value": 145779528,
+          "mirror": 134217728,
+          "delta": 0,
+          "classification": "native_layout_data_pointer"
+        },
+        {
+          "site": 19699485,
+          "value": 145779576,
+          "mirror": 134217728,
+          "delta": 48,
+          "classification": "known_lz_image_data",
+          "origin": {
+            "start": 19698172,
+            "end": 19699900,
+            "classification": "known_lz_image_data",
+            "sha256": "32300a554e14cd2fb6155dc90ebc1e8faa3cb4a6d0e7280add77027e83d9c3d9",
+            "owners": [
+              [
+                "front_sprite",
+                508,
+                15866368
+              ]
+            ]
+          }
+        }
+      ],
+      "owners": [
+        [
+          37,
+          92,
+          11561764,
+          11563480,
+          28,
+          30,
+          11561800
+        ]
+      ],
+      "blob_offset": 21936,
+      "payload_bytes": 1232
+    },
+    {
+      "start": 10719244,
+      "end": 10720504,
+      "sha256": "3ed4602c05236bf3310c37de01dc7268810f84b288f0f711f56a036adbd1df48",
+      "width": 21,
+      "height": 30,
+      "free_start": 10720068,
+      "free_bytes": 436,
+      "references": [
+        {
+          "site": 10720516,
+          "value": 144936972,
+          "mirror": 134217728,
+          "delta": 0,
+          "classification": "native_layout_data_pointer"
+        }
+      ],
+      "owners": [
+        [
+          34,
+          37,
+          10719208,
+          10720504,
+          21,
+          30,
+          10719244
+        ]
+      ],
+      "blob_offset": 23168,
+      "payload_bytes": 824
+    },
+    {
+      "start": 11443416,
+      "end": 11445080,
+      "sha256": "eafa89caabe90741782ae850b4aff83be1937a508fb9a061e831e5dd7bab09f5",
+      "width": 32,
+      "height": 26,
+      "free_start": 11444656,
+      "free_bytes": 424,
+      "references": [
+        {
+          "site": 11445092,
+          "value": 145661144,
+          "mirror": 134217728,
+          "delta": 0,
+          "classification": "native_layout_data_pointer"
+        }
+      ],
+      "owners": [
+        [
+          35,
+          66,
+          11443380,
+          11445080,
+          32,
+          26,
+          11443416
+        ]
+      ],
+      "blob_offset": 23992,
+      "payload_bytes": 1240
+    },
+    {
+      "start": 4586832,
+      "end": 4587504,
+      "sha256": "c88b5cf9bc48aafcc709ae646b7b93bdca158d810d8901198620920f5c8b2541",
+      "width": 48,
+      "height": 7,
+      "free_start": 4587100,
+      "free_bytes": 404,
+      "references": [
+        {
+          "site": 4587516,
+          "value": 138804560,
+          "mirror": 134217728,
+          "delta": 0,
+          "classification": "native_layout_data_pointer"
+        },
+        {
+          "site": 9246306,
+          "value": 172358997,
+          "mirror": 167772160,
+          "delta": 5,
+          "classification": "native_audio_sample_bytes",
+          "origin": {
+            "start": 9242568,
+            "end": 9248177,
+            "classification": "native_audio_sample_bytes",
+            "sha256": "1de94233522c6ee1cd518fcc30bd2eda1eff1cccb523311e01f40083220e740e",
+            "wave_start": 9242552,
+            "wave_header_hex": "010000000040a400000000007c2a0000",
+            "wave_category": "native_cry_with_prior_nominal_bounds"
+          }
+        }
+      ],
+      "owners": [
+        [
+          26,
+          19,
+          4739920,
+          4587504,
+          48,
+          7,
+          4586832
+        ]
+      ],
+      "blob_offset": 25232,
+      "payload_bytes": 268
+    },
+    {
+      "start": 10578052,
+      "end": 10579972,
+      "sha256": "dfdd5f0910fec00ecc6b05692b95b05dbc0fa1dd6d378be2dae21cdfc463282f",
+      "width": 32,
+      "height": 30,
+      "free_start": 10579568,
+      "free_bytes": 404,
+      "references": [
+        {
+          "site": 10579984,
+          "value": 144795780,
+          "mirror": 134217728,
+          "delta": 0,
+          "classification": "native_layout_data_pointer"
+        }
+      ],
+      "owners": [
+        [
+          34,
+          28,
+          10578016,
+          10579972,
+          32,
+          30,
+          10578052
+        ]
+      ],
+      "blob_offset": 25500,
+      "payload_bytes": 1516
+    },
+    {
+      "start": 11586168,
+      "end": 11587260,
+      "sha256": "857b54082b77dd2ed4dbaac4d69e60ead221cbf10a146ff7ae92964af8fc52f5",
+      "width": 26,
+      "height": 21,
+      "free_start": 11586884,
+      "free_bytes": 376,
+      "references": [
+        {
+          "site": 11587272,
+          "value": 145803896,
+          "mirror": 134217728,
+          "delta": 0,
+          "classification": "native_layout_data_pointer"
+        },
+        {
+          "site": 21062703,
+          "value": 212912795,
+          "mirror": 201326592,
+          "delta": 35,
+          "classification": "known_species_image",
+          "origin": {
+            "start": 21062144,
+            "end": 21063072,
+            "classification": "known_species_image",
+            "sha256": "e96bbc585199c0755df0b8328434bb1f83b4b804dc31fd911921a0f4bfbc0122",
+            "table": "front_sprite",
+            "species": 811,
+            "pointer_cell": 15868792
+          }
+        }
+      ],
+      "owners": [
+        [
+          34,
+          81,
+          11586132,
+          11587260,
+          26,
+          21,
+          11586168
+        ]
+      ],
+      "blob_offset": 27016,
+      "payload_bytes": 716
+    },
+    {
+      "start": 11594284,
+      "end": 11595364,
+      "sha256": "d0172b0f7def1fd09a30eb6a9f8fa6880b90ff5b7c60934c7d90999c40d8a78b",
+      "width": 27,
+      "height": 20,
+      "free_start": 11594992,
+      "free_bytes": 372,
+      "references": [
+        {
+          "site": 11595376,
+          "value": 145812012,
+          "mirror": 134217728,
+          "delta": 0,
+          "classification": "native_layout_data_pointer"
+        }
+      ],
+      "owners": [
+        [
+          34,
+          82,
+          11594248,
+          11595364,
+          27,
+          20,
+          11594284
+        ]
+      ],
+      "blob_offset": 27732,
+      "payload_bytes": 708
+    },
+    {
+      "start": 11545996,
+      "end": 11547652,
+      "sha256": "5e644f5cfe967cbf102f851f3a34db2c6b8bd8fed8d245626d3b454cd75aff47",
+      "width": 18,
+      "height": 46,
+      "free_start": 11547292,
+      "free_bytes": 360,
+      "references": [
+        {
+          "site": 11547664,
+          "value": 145763724,
+          "mirror": 134217728,
+          "delta": 0,
+          "classification": "native_layout_data_pointer"
+        },
+        {
+          "site": 19699652,
+          "value": 145765168,
+          "mirror": 134217728,
+          "delta": 1444,
+          "classification": "known_lz_image_data",
+          "origin": {
+            "start": 19698172,
+            "end": 19699900,
+            "classification": "known_lz_image_data",
+            "sha256": "32300a554e14cd2fb6155dc90ebc1e8faa3cb4a6d0e7280add77027e83d9c3d9",
+            "owners": [
+              [
+                "front_sprite",
+                508,
+                15866368
+              ]
+            ]
+          }
+        }
+      ],
+      "owners": [
+        [
+          37,
+          78,
+          11545960,
+          11547652,
+          18,
+          46,
+          11545996
+        ]
+      ],
+      "blob_offset": 28440,
+      "payload_bytes": 1296
+    },
+    {
+      "start": 4596372,
+      "end": 4597716,
+      "sha256": "580960a1909466c1d85c91bdb8ebe261542d6fdb2d242d25be8e9619ef6229c0",
+      "width": 28,
+      "height": 24,
+      "free_start": 4597368,
+      "free_bytes": 348,
+      "references": [
+        {
+          "site": 4597728,
+          "value": 138814100,
+          "mirror": 134217728,
+          "delta": 0,
+          "classification": "native_layout_data_pointer"
+        },
+        {
+          "site": 7637797,
+          "value": 138815410,
+          "mirror": 134217728,
+          "delta": 1310,
+          "classification": "known_bdpcm_sample_data_within_native_S_logical_bound",
+          "origin": {
+            "start": 7637040,
+            "end": 7641973,
+            "classification": "known_bdpcm_sample_data_within_native_S_logical_bound",
+            "wave_start": 7637024,
+            "header_hex": "010000000040a400000000005e250000",
+            "native_S": 9566,
+            "sha256": "918d771e3f3bb086de90373e4508fff7576cc4880e662ed5a7fddf166c6539d4",
+            "owners": [
+              {
+                "table": 16024800,
+                "reverse": false,
+                "cry_id": 2,
+                "pointer_at": 16024828
+              },
+              {
+                "table": 16039200,
+                "reverse": true,
+                "cry_id": 2,
+                "pointer_at": 16039228
+              }
+            ],
+            "note": "This bounds only byte-origin classification, not exclusive audio ownership or recycling; full driver blocks can read farther."
+          }
+        },
+        {
+          "site": 7795885,
+          "value": 172368562,
+          "mirror": 167772160,
+          "delta": 30,
+          "classification": "known_bdpcm_sample_data_within_native_S_logical_bound",
+          "origin": {
+            "start": 7792920,
+            "end": 7796641,
+            "classification": "known_bdpcm_sample_data_within_native_S_logical_bound",
+            "wave_start": 7792904,
+            "header_hex": "010000000040a400000000002f1c0000",
+            "native_S": 7215,
+            "sha256": "ca90b6df19196d93f71f7ad9a7f91820676ea6cc28853c936fc18c2678b7c9e7",
+            "owners": [
+              {
+                "table": 16024800,
+                "reverse": false,
+                "cry_id": 42,
+                "pointer_at": 16025308
+              },
+              {
+                "table": 16039200,
+                "reverse": true,
+                "cry_id": 42,
+                "pointer_at": 16039708
+              }
+            ],
+            "note": "This bounds only byte-origin classification, not exclusive audio ownership or recycling; full driver blocks can read farther."
+          }
+        },
+        {
+          "site": 8141160,
+          "value": 138814498,
+          "mirror": 134217728,
+          "delta": 398,
+          "classification": "known_bdpcm_sample_data_within_native_S_logical_bound",
+          "origin": {
+            "start": 8140436,
+            "end": 8142574,
+            "classification": "known_bdpcm_sample_data_within_native_S_logical_bound",
+            "wave_start": 8140420,
+            "header_hex": "010000000040a4000000000031100000",
+            "native_S": 4145,
+            "sha256": "5cd0a9507a6e76935705cd0666de145f29bb0a18caae4ecebb1b7e76d991853a",
+            "owners": [
+              {
+                "table": 16024800,
+                "reverse": false,
+                "cry_id": 116,
+                "pointer_at": 16026196
+              },
+              {
+                "table": 16039200,
+                "reverse": true,
+                "cry_id": 116,
+                "pointer_at": 16040596
+              }
+            ],
+            "note": "This bounds only byte-origin classification, not exclusive audio ownership or recycling; full driver blocks can read farther."
+          }
+        },
+        {
+          "site": 8483419,
+          "value": 172369589,
+          "mirror": 167772160,
+          "delta": 1057,
+          "classification": "known_bdpcm_sample_data_within_native_S_logical_bound",
+          "origin": {
+            "start": 8482728,
+            "end": 8486474,
+            "classification": "known_bdpcm_sample_data_within_native_S_logical_bound",
+            "wave_start": 8482712,
+            "header_hex": "010000000040a40000000000601c0000",
+            "native_S": 7264,
+            "sha256": "899e2f6dcf0d0dd93a5d55ba36b6d04fd04a38c2cfeef4cd3b2f89dd15eda634",
+            "owners": [
+              {
+                "table": 16024800,
+                "reverse": false,
+                "cry_id": 202,
+                "pointer_at": 16027228
+              },
+              {
+                "table": 16039200,
+                "reverse": true,
+                "cry_id": 202,
+                "pointer_at": 16041628
+              }
+            ],
+            "note": "This bounds only byte-origin classification, not exclusive audio ownership or recycling; full driver blocks can read farther."
+          }
+        },
+        {
+          "site": 19356667,
+          "value": 138814987,
+          "mirror": 134217728,
+          "delta": 887,
+          "classification": "known_lz_image_data",
+          "origin": {
+            "start": 19354628,
+            "end": 19356766,
+            "classification": "known_lz_image_data",
+            "sha256": "078dcf6600fb6a6952f8fc70d43c151d9e58d97e1edddf452f3778723dceef5f",
+            "owners": [
+              [
+                "front_sprite",
+                343,
+                15865048
+              ]
+            ]
+          }
+        },
+        {
+          "site": 23213057,
+          "value": 138814276,
+          "mirror": 134217728,
+          "delta": 176,
+          "classification": "known_lz_image_data",
+          "origin": {
+            "start": 23211700,
+            "end": 23213116,
+            "classification": "known_lz_image_data",
+            "sha256": "708355f69fd2c2ecd6a7b4fed6704fd5cd2dc4161ee560a0fcfbb3b5f5020c5c",
+            "owners": [
+              [
+                "front_sprite",
+                543,
+                15866648
+              ]
+            ]
+          }
+        }
+      ],
+      "owners": [
+        [
+          24,
+          89,
+          4737148,
+          4597716,
+          28,
+          24,
+          4596372
+        ]
+      ],
+      "blob_offset": 29736,
+      "payload_bytes": 996
+    },
+    {
+      "start": 4710084,
+      "end": 4711428,
+      "sha256": "0fd3db39bec1df84dc1725c559904952a91c7cc5479233c7508a4f262d75f1e6",
+      "width": 21,
+      "height": 32,
+      "free_start": 4711108,
+      "free_bytes": 320,
+      "references": [
+        {
+          "site": 4711440,
+          "value": 138927812,
+          "mirror": 134217728,
+          "delta": 0,
+          "classification": "native_layout_data_pointer"
+        }
+      ],
+      "owners": [
+        [
+          26,
+          68,
+          4741292,
+          4711428,
+          21,
+          32,
+          4710084
+        ]
+      ],
+      "blob_offset": 30732,
+      "payload_bytes": 1024
+    },
+    {
+      "start": 11360504,
+      "end": 11361638,
+      "sha256": "2b536be8ef57d4b15919e6f6452850baf67300f12a0d1888b4f81b080ef7c51f",
+      "width": 21,
+      "height": 27,
+      "free_start": 11361328,
+      "free_bytes": 310,
+      "references": [
+        {
+          "site": 7187266,
+          "value": 212687291,
+          "mirror": 201326592,
+          "delta": 195,
+          "classification": "native_audio_sample_bytes",
+          "origin": {
+            "start": 7187108,
+            "end": 7190791,
+            "classification": "native_audio_sample_bytes",
+            "sha256": "c05df8be56bd0aa9347943cb8ad4bf2be87572cd2e03460731820ab8ad128c83",
+            "wave_start": 7187092,
+            "wave_header_hex": "00000000000cd10000000000620e0000",
+            "wave_category": "probable_native_pcm"
+          }
+        },
+        {
+          "site": 11361652,
+          "value": 145578232,
+          "mirror": 134217728,
+          "delta": 0,
+          "classification": "native_layout_data_pointer"
+        }
+      ],
+      "owners": [
+        [
+          36,
+          89,
+          11360468,
+          11361640,
+          21,
+          27,
+          11360504
+        ]
+      ],
+      "blob_offset": 31756,
+      "payload_bytes": 824
+    },
+    {
+      "start": 4532912,
+      "end": 4533878,
+      "sha256": "2b82bdf48ec5a3a9f63f470986dde09a1c9eae7a711fd754d1452950b458e519",
+      "width": 21,
+      "height": 23,
+      "free_start": 4533584,
+      "free_bytes": 294,
+      "references": [
+        {
+          "site": 4533892,
+          "value": 138750640,
+          "mirror": 134217728,
+          "delta": 0,
+          "classification": "native_layout_data_pointer"
+        },
+        {
+          "site": 7958513,
+          "value": 205860221,
+          "mirror": 201326592,
+          "delta": 717,
+          "classification": "native_audio_sample_bytes",
+          "origin": {
+            "start": 7956516,
+            "end": 7959939,
+            "classification": "native_audio_sample_bytes",
+            "sha256": "a56ed4b7fb3af5ea00aa55f5228858d8c46670955eda87e977dac037f6f3448d",
+            "wave_start": 7956500,
+            "wave_header_hex": "010000000040a40000000000ed190000",
+            "wave_category": "native_cry_with_prior_nominal_bounds"
+          }
+        },
+        {
+          "site": 8466802,
+          "value": 172305710,
+          "mirror": 167772160,
+          "delta": 638,
+          "classification": "known_bdpcm_sample_data_within_native_S_logical_bound",
+          "origin": {
+            "start": 8464992,
+            "end": 8471090,
+            "classification": "known_bdpcm_sample_data_within_native_S_logical_bound",
+            "wave_start": 8464976,
+            "header_hex": "010000000040a40000000000312e0000",
+            "native_S": 11825,
+            "sha256": "58efd979ea62aa790664b2a91b7ee61b52937ad8963d8fea23d06ec70a9d3c5c",
+            "owners": [
+              {
+                "table": 16024800,
+                "reverse": false,
+                "cry_id": 198,
+                "pointer_at": 16027180
+              },
+              {
+                "table": 16039200,
+                "reverse": true,
+                "cry_id": 198,
+                "pointer_at": 16041580
+              }
+            ],
+            "note": "This bounds only byte-origin classification, not exclusive audio ownership or recycling; full driver blocks can read farther."
+          }
+        },
+        {
+          "site": 18770135,
+          "value": 172305177,
+          "mirror": 167772160,
+          "delta": 105,
+          "classification": "known_lz_image_data",
+          "origin": {
+            "start": 18768844,
+            "end": 18770431,
+            "classification": "known_lz_image_data",
+            "sha256": "c63f8d2766dc090c0d8b97a53b116d75982f5cd1a4ab010e89953a6cbe637ab7",
+            "owners": [
+              [
+                "front_sprite",
+                114,
+                15863216
+              ]
+            ]
+          }
+        },
+        {
+          "site": 21491198,
+          "value": 172305664,
+          "mirror": 167772160,
+          "delta": 592,
+          "classification": "known_lz_image_data",
+          "origin": {
+            "start": 21491176,
+            "end": 21491216,
+            "classification": "known_lz_image_data",
+            "sha256": "145b2555dc4b00e53d5bcaa593f09c051d6fdb2f4fca5a9ab6a0ae10a41d253e",
+            "owners": [
+              [
+                "shiny_palette",
+                531,
+                15895352
+              ]
+            ]
+          }
+        }
+      ],
+      "owners": [
+        [
+          24,
+          71,
+          4736644,
+          4533880,
+          21,
+          23,
+          4532912
+        ]
+      ],
+      "blob_offset": 32580,
+      "payload_bytes": 672
+    },
+    {
+      "start": 10756400,
+      "end": 10757540,
+      "sha256": "a85cf54e7669f8a63fa86342757cd93f663c5e94852fbe2fed1108a7b00bc738",
+      "width": 19,
+      "height": 30,
+      "free_start": 10757248,
+      "free_bytes": 292,
+      "references": [
+        {
+          "site": 10757552,
+          "value": 144974128,
+          "mirror": 134217728,
+          "delta": 0,
+          "classification": "native_layout_data_pointer"
+        },
+        {
+          "site": 18551218,
+          "value": 144974871,
+          "mirror": 134217728,
+          "delta": 743,
+          "classification": "known_lz_image_data",
+          "origin": {
+            "start": 18550020,
+            "end": 18551812,
+            "classification": "known_lz_image_data",
+            "sha256": "53efa2a3e4af7059b7ae2622f33d379fcf4babfc9da3f5c537529763cd1f6512",
+            "owners": [
+              [
+                "front_sprite",
+                26,
+                15862512
+              ]
+            ]
+          }
+        },
+        {
+          "site": 19249464,
+          "value": 144974370,
+          "mirror": 134217728,
+          "delta": 242,
+          "classification": "known_lz_image_data",
+          "origin": {
+            "start": 19247940,
+            "end": 19250272,
+            "classification": "known_lz_image_data",
+            "sha256": "916626bec3eb4005e215308c35a01a93a137b2ba62791d778b089cdcec4f5d38",
+            "owners": [
+              [
+                "front_sprite",
+                297,
+                15864680
+              ]
+            ]
+          }
+        },
+        {
+          "site": 19492301,
+          "value": 144974372,
+          "mirror": 134217728,
+          "delta": 244,
+          "classification": "known_lz_image_data",
+          "origin": {
+            "start": 19491040,
+            "end": 19492692,
+            "classification": "known_lz_image_data",
+            "sha256": "49f9d6318258313cc80b03ebf08bfdeae0d74203b3928d5be15d5b04dd32c340",
+            "owners": [
+              [
+                "front_sprite",
+                399,
+                15865496
+              ]
+            ]
+          }
+        },
+        {
+          "site": 30686119,
+          "value": 178528838,
+          "mirror": 167772160,
+          "delta": 278,
+          "classification": "cross_native_code_pointer_word",
+          "origin": {
+            "start": 30686116,
+            "end": 30686124,
+            "sha256": "d22a16d916ad9b7a0f501868adfc988dd33034f0e17f734a159d2a4845402fa3",
+            "actual_pointer_words": [
+              {
+                "pointer_cell": 30686120,
+                "value": 134915106
+              }
+            ]
+          }
+        }
+      ],
+      "owners": [
+        [
+          34,
+          51,
+          10756364,
+          10757540,
+          19,
+          30,
+          10756400
+        ]
+      ],
+      "blob_offset": 33252,
+      "payload_bytes": 848
+    }
+  ],
+  "hooks": [
+    {
+      "offset": 556656,
+      "old_hex": "f0b54f464646c0b4",
+      "new_hex": "004b18479176b208"
+    },
+    {
+      "offset": 953520,
+      "old_hex": "f0b557464e464546",
+      "new_hex": "004b1847f976b208"
+    },
+    {
+      "offset": 1218680,
+      "old_hex": "89180988c0239b01",
+      "new_hex": "004b18479177b208"
+    }
+  ],
+  "free_bytes": 17442,
+  "generic_code_bytes": 416,
+  "code_start": 11695636
+}

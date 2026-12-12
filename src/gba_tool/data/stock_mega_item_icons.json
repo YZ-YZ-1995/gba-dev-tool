@@ -1,0 +1,715 @@
+{
+  "format": "ue56-stock-mega-item-icons-1",
+  "repository": "https://github.com/rh-hideout/pokeemerald-expansion",
+  "commit": "201cbf9668b92cf66eabff8ba31aeef5314f6a1a",
+  "verified_working_sha256": "f46e34748a34d4d4edc7a3bbebfe732772505ee2ad75c5f70a44dc3f69974bf9",
+  "source_files": {
+    "graphics/items/icon_palettes/barbaracite.pal": {
+      "sha256": "0f5778e5a9665ed8e24f9676c616fb378a4db8d33795533727322f184fd52248",
+      "git_blob": "c7c82cb2935689c3af13d4840b1712cdd8eb01e4"
+    },
+    "graphics/items/icon_palettes/chandelurite.pal": {
+      "sha256": "51db0ebdf82e1b0181482b78e9b6032a90eb11b42b394ab2bed5b29170699b96",
+      "git_blob": "f1c3758848259b90e47bb3b21dc508b6ea43c811"
+    },
+    "graphics/items/icon_palettes/chimechite.pal": {
+      "sha256": "4b69fd620ef235cf59ccac6ba5704edb3baa280540de0063425e6590d0511daa",
+      "git_blob": "d6bc0f72259ad125e56c3a83ae8bf56b45d4e536"
+    },
+    "graphics/items/icon_palettes/clefablite.pal": {
+      "sha256": "b3cdb081534a970cc59869602674ef8c48868e4196bf8b34809118ade0337678",
+      "git_blob": "12cd86ae0236b8804c6fefa28c88565d72856991"
+    },
+    "graphics/items/icon_palettes/crabominite.pal": {
+      "sha256": "a5682ebcad614206eca2362aa32fe47c2476c1bdd8474759a98b7d45700a4bb4",
+      "git_blob": "bd2cd2582ddf05c79e709371f28caf78dddbde6d"
+    },
+    "graphics/items/icon_palettes/dragalgite.pal": {
+      "sha256": "07ebb5fecb88ac3e14333ab7f45a5f7b5d9c399ab597bc5918eb3b5cc5906735",
+      "git_blob": "b13cf07ba93382d7849a7e266cd5ed7572c2baec"
+    },
+    "graphics/items/icon_palettes/drampanite.pal": {
+      "sha256": "df7cf391167d1a23ee49265d2d87a1b08ba27abc964779c142ae73994d3db90e",
+      "git_blob": "0766fd6693b8302d53c6c7b65aff737b80e5e7dc"
+    },
+    "graphics/items/icon_palettes/eelektrossite.pal": {
+      "sha256": "30fe3977ab1e5df8af8bd1f73788968b7adc2a96a67d7b9136d14fd99ca09605",
+      "git_blob": "0e31757924da826e9f1ae41c58e789d657f9408a"
+    },
+    "graphics/items/icon_palettes/emboarite.pal": {
+      "sha256": "a3d54bccbb59333be5730c1276c07a07205005c6b7c8624115efe2ad5c772123",
+      "git_blob": "78baba790fbfdc083329c7c640166908b4e72773"
+    },
+    "graphics/items/icon_palettes/excadrite.pal": {
+      "sha256": "9d066db93b033135f6b299b3a68d6ec85d26c1018f08e151f7adbedd039a53e8",
+      "git_blob": "b9028ea3e8b4785f3d0f6598f4410106778603f6"
+    },
+    "graphics/items/icon_palettes/falinksite.pal": {
+      "sha256": "ae00cc0118d02cd65a738d892dd617cbe735215ac6dd20e1c14a14d943cb70a8",
+      "git_blob": "5b345bba253facc4d2f7592b879626ffbccaae6a"
+    },
+    "graphics/items/icon_palettes/froslassite.pal": {
+      "sha256": "b1577ab52a7843b73f30e4fe71c46a75092f2fadbd92982ed07cc2529a9a77d6",
+      "git_blob": "55faaf1315c6b9436b15ad9e21bcf0b755adb90c"
+    },
+    "graphics/items/icon_palettes/glimmoranite.pal": {
+      "sha256": "6c793131558f21dfe1441f228c25bf02ee6372c6ee97ea8dc3fb8e65ab6900e1",
+      "git_blob": "66ac65fcc35a332c23e155bea1dac098a9429c4f"
+    },
+    "graphics/items/icon_palettes/golurkite.pal": {
+      "sha256": "b35c5a88a43bb418e8cc36c68c02af2fbd3d4c75a226cf1d7b31fe3f441aba7c",
+      "git_blob": "4fee50f39ff2a460516129e542005e2beb79a948"
+    },
+    "graphics/items/icon_palettes/hawluchanite.pal": {
+      "sha256": "317bb0e21f0b98a104ef64090e6365b9d269d1c48815f60dad2bef5ad570f411",
+      "git_blob": "711e0bc7722ed36eececee2214e541feb6c899df"
+    },
+    "graphics/items/icon_palettes/malamarite.pal": {
+      "sha256": "abf7c350e33d87ee8a45448ac5d11f3cfc52ee02f57b9c0dfc5f662af23f31a8",
+      "git_blob": "87f8174044ac801e44fce5aef7038efe9afc2f0a"
+    },
+    "graphics/items/icon_palettes/meganiumite.pal": {
+      "sha256": "9b3ec15db63af8b25c73e95d1a8e8998dd1dab60f5f158f4d255f6207c096e0b",
+      "git_blob": "958381daef458e562ddc8fc9781e08158ccb1e47"
+    },
+    "graphics/items/icon_palettes/meowsticite.pal": {
+      "sha256": "f57a2e8fe5f213ee8ee472e70c4055d6e4e37c3cd4b411b3db86d7d24d856c01",
+      "git_blob": "d283182930297e4496d42501196df0fe1396d6fe"
+    },
+    "graphics/items/icon_palettes/pyroarite.pal": {
+      "sha256": "89cf1c9b2490d1fae7413ef3831fe527110ca51addc2203d98cf47c7c41387fd",
+      "git_blob": "a4af89367980d58ddf24f3a46644aa5446b1b975"
+    },
+    "graphics/items/icon_palettes/scolipite.pal": {
+      "sha256": "abee81a7ee4b91a648a373ab823ddd2e31b51f51a991da53d347d867f9b5cc64",
+      "git_blob": "655a9e914dffc25d711bc1a41f71befd21fe3a13"
+    },
+    "graphics/items/icon_palettes/scovillainite.pal": {
+      "sha256": "26bd9a9367973091fbefd7937a09755ce7732197ebca2349a40a7339a82f57e3",
+      "git_blob": "e16c9393c85e102ea7dce199c0a733abe4f3581c"
+    },
+    "graphics/items/icon_palettes/scraftinite.pal": {
+      "sha256": "520cc02c67f9d0f6f644c37eb258bc013e3ab44ec8dd68fc047874b41e274471",
+      "git_blob": "25147242b54e6c0e988d33f0d201ed407660beb0"
+    },
+    "graphics/items/icon_palettes/skarmorite.pal": {
+      "sha256": "c45ba70ce93ae25ef68fb1fb5cec45ab91c44d206d1aed68787096bf7ca62385",
+      "git_blob": "a282eb6a841dcad903c8ed8ab159d24694355752"
+    },
+    "graphics/items/icon_palettes/staraptite.pal": {
+      "sha256": "0f3860f6fe8b3b44c4a7269daa0ec93c95759f08941eb48d338629c875900ee2",
+      "git_blob": "f3a11b99d9598b1b853b79d580cd97c51f589af8"
+    },
+    "graphics/items/icon_palettes/starminite.pal": {
+      "sha256": "8074bcad5bdfe8b2eb894561c262203654ef821771495f8fa2a3ebc8f53d5f0a",
+      "git_blob": "7fc8260792d090764038370532ba6c9130db073b"
+    },
+    "graphics/items/icon_palettes/tatsugirinite.pal": {
+      "sha256": "3f7959863040b73b37834e73663bb8b2605f522b32396ad211497c376f6f3f4e",
+      "git_blob": "7ace4bfa0fc8a86a16fa1bf34ccc5529aeca62ef"
+    },
+    "graphics/items/icon_palettes/victreebelite.pal": {
+      "sha256": "06382fcf86a627aa6401e52392c45e2a20ed7d12b8b12be7dda8c3acf2408c9f",
+      "git_blob": "581b7182c3c03593190bbd2bfe94629fca18d326"
+    },
+    "graphics/items/icons/barbaracite.png": {
+      "sha256": "7c97abec29bd359efe7a59b47906d354e819f1d3a0ddae8054166cfc268471b8",
+      "git_blob": "8390dd2fbed75fb6bcaeaf73195eeabf76587e6d"
+    },
+    "graphics/items/icons/chandelurite.png": {
+      "sha256": "b338d2359178cdd0c46f81745272e46d13d6700def4fa55261824265caac9e0d",
+      "git_blob": "a1803e51a29a382bfea684feb97f082445f051d4"
+    },
+    "graphics/items/icons/chimechite.png": {
+      "sha256": "d2849c82e5da46fd9eb553989550097278a217a8a0c938162ef97a7600611df3",
+      "git_blob": "5332faaa2e7a4cc7b43b5ae6e859acb4c7c55662"
+    },
+    "graphics/items/icons/clefablite.png": {
+      "sha256": "04dc04cf0183a5148bfb5780b00f6c5c97c09ebcfb57ea60c78cb087833cc2b9",
+      "git_blob": "8579d8b7d4836ab3f53c4cfc6ee87d065f37b6a7"
+    },
+    "graphics/items/icons/crabominite.png": {
+      "sha256": "7f519564062f246b51d46ca2eb9f20d628d07258cf915e5661b9206cd1ee283f",
+      "git_blob": "801257485d9f37903a2340cf5ab5dbce576649b8"
+    },
+    "graphics/items/icons/dragalgite.png": {
+      "sha256": "a602f71bcf4034a21beaa6d597c1717e105f861246c2def2430c82f0c0858e55",
+      "git_blob": "1b0fcba0de06a4783a087757e8b996c55305b89b"
+    },
+    "graphics/items/icons/drampanite.png": {
+      "sha256": "fa119bf7e8a84a73892b5b5508a50b1b3e1e92ef2a78e44c0945afba3b0bbdfa",
+      "git_blob": "5a735ec1f00c25db28d8250d02859633c7ed3582"
+    },
+    "graphics/items/icons/eelektrossite.png": {
+      "sha256": "0076963ab2eb9f1cd96cec351e1da610581c156e69c43b30aca2ae08bbd4f7f4",
+      "git_blob": "170c4a188af1f35acdff854b90b0ea5dba170cae"
+    },
+    "graphics/items/icons/emboarite.png": {
+      "sha256": "6c40b951dc0972973ac1332910fd70baae46a4560660e193aaf7d6efbd392d10",
+      "git_blob": "d90d7eb5f30dd987d33d85c9853279f750233519"
+    },
+    "graphics/items/icons/excadrite.png": {
+      "sha256": "c0a834f114a6df930de9f67510a8926b53dec15ed14fb1be8ba396a24e9ad089",
+      "git_blob": "4c2c1c840ed3e54574c0b3e9e53bdddd5080b794"
+    },
+    "graphics/items/icons/falinksite.png": {
+      "sha256": "9ece1b851f05d1bb61281e58d7a90081ae096b25ee24e8f18a62f38915fe4085",
+      "git_blob": "3553cf5b781adddfb19692ad62955b193e781754"
+    },
+    "graphics/items/icons/froslassite.png": {
+      "sha256": "4c3034056ad6fec64609d522518f994790506db0dae50c8f06469de126090739",
+      "git_blob": "57e99c2e92c430d239b8727b993ba806f676d990"
+    },
+    "graphics/items/icons/glimmoranite.png": {
+      "sha256": "895dd312b74e9da44bf86a157b8d8dacd32239f0f4d6ac64e9fe3afdf41cc341",
+      "git_blob": "5cd9c4434158d33e106a885a8fee19b12b8f7df9"
+    },
+    "graphics/items/icons/golurkite.png": {
+      "sha256": "4450f0c7dc359369b9dc1c4764a0df116887cf073419106769d8f11082ddb87b",
+      "git_blob": "a2d7144a5baae2849dec248676eef7be5791f364"
+    },
+    "graphics/items/icons/hawluchanite.png": {
+      "sha256": "3466fb86c41914a024e156350c7f9ed6264c723d6c871e44c7ad688e02943a86",
+      "git_blob": "aee4eadd700b2e7210e48b386752c463b3b3732a"
+    },
+    "graphics/items/icons/malamarite.png": {
+      "sha256": "97f2ce5be60e57ac55bed9d087bcc6e63dc412efb47d13749b0359aa293962d8",
+      "git_blob": "545d66f8e6d582257424306c77db5011a9cf26ab"
+    },
+    "graphics/items/icons/meganiumite.png": {
+      "sha256": "5700d0153575f5e96f2a0d3b44d406e0011d03cb1a9a9216bbd2d764a38b7749",
+      "git_blob": "9081146a5f2bf6693c66762f6ce70d9f8c311d4d"
+    },
+    "graphics/items/icons/meowsticite.png": {
+      "sha256": "dd32bf1da69890bfc7ba948bf6c90cae8b7c8506ef7aa542cb493c1a7da55755",
+      "git_blob": "bf52f4c6add850cc23f37ff6e8821c8b1b317aa7"
+    },
+    "graphics/items/icons/pyroarite.png": {
+      "sha256": "80f7be8003dea45c9de94d1dd24b47c0b2d3f261a24f79a06dad20ef51cb9fd9",
+      "git_blob": "1aa121a0ac7db88aae658dd12423610373a6dcf8"
+    },
+    "graphics/items/icons/scolipite.png": {
+      "sha256": "cedb50add3c589302bc3f7d0d6bfc347b85653f693a4dd75c6c98b1fd2a2c479",
+      "git_blob": "58d7c717e1fc1436c8a0815dc3eea9d3d731244b"
+    },
+    "graphics/items/icons/scovillainite.png": {
+      "sha256": "c01cdedc266a47a662ced773d4c8cf18a0d0c9550f71ad5e38b474e6d785fefa",
+      "git_blob": "6f746c1f5c0f5d0c7b925ae71d8ced6c485f6244"
+    },
+    "graphics/items/icons/scraftinite.png": {
+      "sha256": "0cc75eeb614d1894bb07d0e8280ea4f9a1c93190163492af42a571086f97acd8",
+      "git_blob": "0979b5660d80432da407f37adb52f392b56572dc"
+    },
+    "graphics/items/icons/skarmorite.png": {
+      "sha256": "8bf3cde9a4f6b437785b676c0bad9b3b5a3ee25f72eea04f3d50c6c215d8cc6a",
+      "git_blob": "edafe7fba5f9ff185f2a7f8622aacad785ecb8bb"
+    },
+    "graphics/items/icons/staraptite.png": {
+      "sha256": "aede5f436cb387d6b1f6dcad43b30176789ef7a9f2f5bfa2d7449222b37d89d2",
+      "git_blob": "229f8aad6c82da512f31993ae2b18a071e9b60cb"
+    },
+    "graphics/items/icons/starminite.png": {
+      "sha256": "2539be3bd59b32efcfe2bcc6658cb7fec9012aa7b816b87e06fd0c8d14516023",
+      "git_blob": "1474a0f5cdc34ecea0a3373ed0773af4fef36920"
+    },
+    "graphics/items/icons/tatsugirinite.png": {
+      "sha256": "2782c879dea6d6c9fc02064e8eaa4c3e9af1a3cec4f9bff8ef170fe8f2d78078",
+      "git_blob": "442f67aef6c15a2df85082781b6af2fa291268d4"
+    },
+    "graphics/items/icons/victreebelite.png": {
+      "sha256": "adc1def6acccd13a8df6c133fffef5916e972b7e6ca88fafd90f9bad82882fa4",
+      "git_blob": "01d7871fb39bb4294aa2cbc17dc6bdd4d3ef0d30"
+    },
+    "src/data/graphics/items.h": {
+      "sha256": "d9edf41984f2430205f661d8c7bcac7dd13e193d1f711f079af683df1a0d674b",
+      "git_blob": "6261255e817bcb3e860605aec629948a27e04de8"
+    },
+    "src/data/items.h": {
+      "sha256": "107f1b78a457f3a9c48749f325d674b62fe559b0ebfc365db13e82b00b19ecd3",
+      "git_blob": "c51a5acf9af4a1fb218126f9069489265102a2ed"
+    }
+  },
+  "items": [
+    {
+      "item": 772,
+      "name": "米立龙进化石",
+      "key": "tatsugirinite",
+      "source_symbol": "ITEM_TATSUGIRINITE",
+      "pic": "graphics/items/icons/tatsugirinite.png",
+      "palette": "graphics/items/icon_palettes/tatsugirinite.pal",
+      "assets": [
+        "e6530766fb9ed76fbf999494d6d1126d58daca7c69015418b23c219dae0ebe14",
+        "f60c20da77f46b8f152c566d2202e8ed3f25a268e37a5bc70c1d06ee5e46be84"
+      ]
+    },
+    {
+      "item": 773,
+      "name": "超能妙喵石",
+      "key": "meowsticite",
+      "source_symbol": "ITEM_MEOWSTICITE",
+      "pic": "graphics/items/icons/meowsticite.png",
+      "palette": "graphics/items/icon_palettes/meowsticite.pal",
+      "assets": [
+        "e6530766fb9ed76fbf999494d6d1126d58daca7c69015418b23c219dae0ebe14",
+        "80b6c8f7995dcd05533baf6618cb7ab87f2ef9b9fb941d3a4e4dae4ca5aa8539"
+      ]
+    },
+    {
+      "item": 774,
+      "name": "头巾混混石",
+      "key": "scraftinite",
+      "source_symbol": "ITEM_SCRAFTINITE",
+      "pic": "graphics/items/icons/scraftinite.png",
+      "palette": "graphics/items/icon_palettes/scraftinite.pal",
+      "assets": [
+        "e6530766fb9ed76fbf999494d6d1126d58daca7c69015418b23c219dae0ebe14",
+        "babb0c66e9f48de5360c6de2f752fa6601dec3384a22af30d0a210185acd19e4"
+      ]
+    },
+    {
+      "item": 775,
+      "name": "雪妖女石",
+      "key": "froslassite",
+      "source_symbol": "ITEM_FROSLASSITE",
+      "pic": "graphics/items/icons/froslassite.png",
+      "palette": "graphics/items/icon_palettes/froslassite.pal",
+      "assets": [
+        "e6530766fb9ed76fbf999494d6d1126d58daca7c69015418b23c219dae0ebe14",
+        "43bb783469420f485e1b2087daaf7d1c942b532e3d7751a94a9a089c21e8292e"
+      ]
+    },
+    {
+      "item": 776,
+      "name": "大食花石",
+      "key": "victreebelite",
+      "source_symbol": "ITEM_VICTREEBELITE",
+      "pic": "graphics/items/icons/victreebelite.png",
+      "palette": "graphics/items/icon_palettes/victreebelite.pal",
+      "assets": [
+        "a4e5b2c81260920a06e2eb765502e24ee6628a708a71585a2f317068db25dc89",
+        "dc9b91a6f44b8f6b2d6edca8057ca42128b08924093dfcb36b23b6d684fb6419"
+      ]
+    },
+    {
+      "item": 777,
+      "name": "皮可西石",
+      "key": "clefablite",
+      "source_symbol": "ITEM_CLEFABLITE",
+      "pic": "graphics/items/icons/clefablite.png",
+      "palette": "graphics/items/icon_palettes/clefablite.pal",
+      "assets": [
+        "f60bf32b9eb4f79d99f930cc43ceeeacaf4252fa5881350bf948757ccecf977c",
+        "30bcaf4fa3fd751561c61a5b469c7f532430d56368a2f5308955ce0bf2368121"
+      ]
+    },
+    {
+      "item": 778,
+      "name": "狠辣椒石",
+      "key": "scovillainite",
+      "source_symbol": "ITEM_SCOVILLAINITE",
+      "pic": "graphics/items/icons/scovillainite.png",
+      "palette": "graphics/items/icon_palettes/scovillainite.pal",
+      "assets": [
+        "f0bd89079c00be4e8b0a853cba7fbf82be9183fd1824822bb2d884f336906bcb",
+        "8e135914f4aea897cf4185a55ac37982ec29154917c42de1a056c37f538f3745"
+      ]
+    },
+    {
+      "item": 780,
+      "name": "火炎狮石",
+      "key": "pyroarite",
+      "source_symbol": "ITEM_PYROARITE",
+      "pic": "graphics/items/icons/pyroarite.png",
+      "palette": "graphics/items/icon_palettes/pyroarite.pal",
+      "assets": [
+        "e6530766fb9ed76fbf999494d6d1126d58daca7c69015418b23c219dae0ebe14",
+        "9ddcd680a6586e9e8abdf45f7a8f3e684fa9409db2de304622cbf328b6a84ebe"
+      ]
+    },
+    {
+      "item": 781,
+      "name": "晶光花石",
+      "key": "glimmoranite",
+      "source_symbol": "ITEM_GLIMMORANITE",
+      "pic": "graphics/items/icons/glimmoranite.png",
+      "palette": "graphics/items/icon_palettes/glimmoranite.pal",
+      "assets": [
+        "e6530766fb9ed76fbf999494d6d1126d58daca7c69015418b23c219dae0ebe14",
+        "1f0b6a9e69565674075f7b2280132e682176803acf61fbe9cba379cd61ad2b04"
+      ]
+    },
+    {
+      "item": 782,
+      "name": "毒藻龙石",
+      "key": "dragalgite",
+      "source_symbol": "ITEM_DRAGALGITE",
+      "pic": "graphics/items/icons/dragalgite.png",
+      "palette": "graphics/items/icon_palettes/dragalgite.pal",
+      "assets": [
+        "e6530766fb9ed76fbf999494d6d1126d58daca7c69015418b23c219dae0ebe14",
+        "108512fbeee78b906232050d21dece2671df793fccfe0943241653455b6c6e97"
+      ]
+    },
+    {
+      "item": 783,
+      "name": "列阵兵石",
+      "key": "falinksite",
+      "source_symbol": "ITEM_FALINKSITE",
+      "pic": "graphics/items/icons/falinksite.png",
+      "palette": "graphics/items/icon_palettes/falinksite.pal",
+      "assets": [
+        "e6530766fb9ed76fbf999494d6d1126d58daca7c69015418b23c219dae0ebe14",
+        "2c0777633b8a0ba8e22960b380a801d4b6630917cea1a2a76df66276a8296db0"
+      ]
+    },
+    {
+      "item": 784,
+      "name": "老翁龙石",
+      "key": "drampanite",
+      "source_symbol": "ITEM_DRAMPANITE",
+      "pic": "graphics/items/icons/drampanite.png",
+      "palette": "graphics/items/icon_palettes/drampanite.pal",
+      "assets": [
+        "e6530766fb9ed76fbf999494d6d1126d58daca7c69015418b23c219dae0ebe14",
+        "6aa6a8c4349c83fa6231d5cd05860213e87e877d4865d4b4cb753ec2f4ad0ef0"
+      ]
+    },
+    {
+      "item": 785,
+      "name": "好胜毛蟹石",
+      "key": "crabominite",
+      "source_symbol": "ITEM_CRABOMINITE",
+      "pic": "graphics/items/icons/crabominite.png",
+      "palette": "graphics/items/icon_palettes/crabominite.pal",
+      "assets": [
+        "e6530766fb9ed76fbf999494d6d1126d58daca7c69015418b23c219dae0ebe14",
+        "76be344005de7743e9fd4f35acc055660b6fcc3bf4df8af6815c33dbe2e949a4"
+      ]
+    },
+    {
+      "item": 786,
+      "name": "摔角鹰人石",
+      "key": "hawluchanite",
+      "source_symbol": "ITEM_HAWLUCHANITE",
+      "pic": "graphics/items/icons/hawluchanite.png",
+      "palette": "graphics/items/icon_palettes/hawluchanite.pal",
+      "assets": [
+        "e6530766fb9ed76fbf999494d6d1126d58daca7c69015418b23c219dae0ebe14",
+        "b4522aee5adb976400c74c39c120f966660452a6ef01a9e640b6be479e3390da"
+      ]
+    },
+    {
+      "item": 787,
+      "name": "风铃铃石",
+      "key": "chimechite",
+      "source_symbol": "ITEM_CHIMECHITE",
+      "pic": "graphics/items/icons/chimechite.png",
+      "palette": "graphics/items/icon_palettes/chimechite.pal",
+      "assets": [
+        "e6530766fb9ed76fbf999494d6d1126d58daca7c69015418b23c219dae0ebe14",
+        "590ef79a43ec0fd10a7b5a254b46699f0ac50bdbe8d3df8a1b8bcbf679462178"
+      ]
+    },
+    {
+      "item": 788,
+      "name": "泥偶巨人石",
+      "key": "golurkite",
+      "source_symbol": "ITEM_GOLURKITE",
+      "pic": "graphics/items/icons/golurkite.png",
+      "palette": "graphics/items/icon_palettes/golurkite.pal",
+      "assets": [
+        "e6530766fb9ed76fbf999494d6d1126d58daca7c69015418b23c219dae0ebe14",
+        "5ecec1109cee49d928a85c0533ec9d59c646deaa2b099255551209369373ec59"
+      ]
+    },
+    {
+      "item": 789,
+      "name": "龟足巨铠石",
+      "key": "barbaracite",
+      "source_symbol": "ITEM_BARBARACITE",
+      "pic": "graphics/items/icons/barbaracite.png",
+      "palette": "graphics/items/icon_palettes/barbaracite.pal",
+      "assets": [
+        "e6530766fb9ed76fbf999494d6d1126d58daca7c69015418b23c219dae0ebe14",
+        "b1cb826d53b8c941505e78447854082d47438d94644d9a0178b44b855f8aa862"
+      ]
+    },
+    {
+      "item": 790,
+      "name": "宝石海星石",
+      "key": "starminite",
+      "source_symbol": "ITEM_STARMINITE",
+      "pic": "graphics/items/icons/starminite.png",
+      "palette": "graphics/items/icon_palettes/starminite.pal",
+      "assets": [
+        "f60bf32b9eb4f79d99f930cc43ceeeacaf4252fa5881350bf948757ccecf977c",
+        "a1e2c0299f67115d51f118b298ee8c1478084417b11006143274c2bef9621e07"
+      ]
+    },
+    {
+      "item": 791,
+      "name": "盔甲鸟石",
+      "key": "skarmorite",
+      "source_symbol": "ITEM_SKARMORITE",
+      "pic": "graphics/items/icons/skarmorite.png",
+      "palette": "graphics/items/icon_palettes/skarmorite.pal",
+      "assets": [
+        "e6530766fb9ed76fbf999494d6d1126d58daca7c69015418b23c219dae0ebe14",
+        "99a2c4c7a9190f884eacb2a09b5b2c170baa8a561c937d65c903d647662e9506"
+      ]
+    },
+    {
+      "item": 792,
+      "name": "姆克鹰石",
+      "key": "staraptite",
+      "source_symbol": "ITEM_STARAPTITE",
+      "pic": "graphics/items/icons/staraptite.png",
+      "palette": "graphics/items/icon_palettes/staraptite.pal",
+      "assets": [
+        "e6530766fb9ed76fbf999494d6d1126d58daca7c69015418b23c219dae0ebe14",
+        "55400e6b10228ef95627151c9f0c7d56794d9670da722ae3ba0e93b329386402"
+      ]
+    },
+    {
+      "item": 793,
+      "name": "乌贼王石",
+      "key": "malamarite",
+      "source_symbol": "ITEM_MALAMARITE",
+      "pic": "graphics/items/icons/malamarite.png",
+      "palette": "graphics/items/icon_palettes/malamarite.pal",
+      "assets": [
+        "e6530766fb9ed76fbf999494d6d1126d58daca7c69015418b23c219dae0ebe14",
+        "0cedcfbd374f214f6b3d8dfd1aefe74c249cb6eb7342d9ee5029192c61124c1a"
+      ]
+    },
+    {
+      "item": 794,
+      "name": "蜈蚣王石",
+      "key": "scolipite",
+      "source_symbol": "ITEM_SCOLIPITE",
+      "pic": "graphics/items/icons/scolipite.png",
+      "palette": "graphics/items/icon_palettes/scolipite.pal",
+      "assets": [
+        "e6530766fb9ed76fbf999494d6d1126d58daca7c69015418b23c219dae0ebe14",
+        "ec3311832870a6cf64f51a2073c740dbf84d77d5b94f9c79c9714818410c87b9"
+      ]
+    },
+    {
+      "item": 795,
+      "name": "水晶灯火灵石",
+      "key": "chandelurite",
+      "source_symbol": "ITEM_CHANDELURITE",
+      "pic": "graphics/items/icons/chandelurite.png",
+      "palette": "graphics/items/icon_palettes/chandelurite.pal",
+      "assets": [
+        "e6530766fb9ed76fbf999494d6d1126d58daca7c69015418b23c219dae0ebe14",
+        "8776c7807a79f10c1fc158b082afb8150769f64ee3965738a41661f947ae41be"
+      ]
+    },
+    {
+      "item": 796,
+      "name": "麻麻鳗鱼王石",
+      "key": "eelektrossite",
+      "source_symbol": "ITEM_EELEKTROSSITE",
+      "pic": "graphics/items/icons/eelektrossite.png",
+      "palette": "graphics/items/icon_palettes/eelektrossite.pal",
+      "assets": [
+        "e6530766fb9ed76fbf999494d6d1126d58daca7c69015418b23c219dae0ebe14",
+        "92e728defa123655a3f2fdbef40a09b16eea1c57f80d3bb1f56f514be92dfcfa"
+      ]
+    },
+    {
+      "item": 797,
+      "name": "炎武王石",
+      "key": "emboarite",
+      "source_symbol": "ITEM_EMBOARITE",
+      "pic": "graphics/items/icons/emboarite.png",
+      "palette": "graphics/items/icon_palettes/emboarite.pal",
+      "assets": [
+        "e6530766fb9ed76fbf999494d6d1126d58daca7c69015418b23c219dae0ebe14",
+        "ec71709af817dfbfc338afe1d6e1e3c76ca79be0d2592f35d3dd48d984839997"
+      ]
+    },
+    {
+      "item": 798,
+      "name": "龙头地鼠石",
+      "key": "excadrite",
+      "source_symbol": "ITEM_EXCADRITE",
+      "pic": "graphics/items/icons/excadrite.png",
+      "palette": "graphics/items/icon_palettes/excadrite.pal",
+      "assets": [
+        "e6530766fb9ed76fbf999494d6d1126d58daca7c69015418b23c219dae0ebe14",
+        "bcfd40c5ae31b5efdc1e3375d01cee3d40d5d741fb56c96f9bf1e1a2347a7c21"
+      ]
+    },
+    {
+      "item": 799,
+      "name": "大竺葵石",
+      "key": "meganiumite",
+      "source_symbol": "ITEM_MEGANIUMITE",
+      "pic": "graphics/items/icons/meganiumite.png",
+      "palette": "graphics/items/icon_palettes/meganiumite.pal",
+      "assets": [
+        "f60bf32b9eb4f79d99f930cc43ceeeacaf4252fa5881350bf948757ccecf977c",
+        "2a63d2323df223b735822622b7cefc0af38f3b4c5a4b9b646ed9f32bdf238c37"
+      ]
+    }
+  ],
+  "assets": {
+    "e6530766fb9ed76fbf999494d6d1126d58daca7c69015418b23c219dae0ebe14": {
+      "data": "102001006c00f0009000d0f0120000dddd0000dd2143dd5426476a44f01c70000d30064d3003d0d0002b60034a4017ad856879004485689347592532007999292293979922003274992932449799032c447499c1d4002410036a44004c1003470003ab0003dbb00013daf0a3e000aa4419a117dd1a1100b0ddf01c70a3f0008040000000",
+      "decoded_size": 288,
+      "decoded_sha256": "0d202805aa56c4e52214aa96a63990943e2689ba31b1a1934e2d9cc1a7bbceef"
+    },
+    "f60c20da77f46b8f152c566d2202e8ed3f25a268e37a5bc70c1d06ee5e46be84": {
+      "data": "10200000001f40da063f3dbf150060339f333c4a6a2300ff7f7f03ae53ca2a043b2dc61800000000",
+      "decoded_size": 32,
+      "decoded_sha256": "71c9ae19e8f79879b9c546608b4a7700ed04559e3c80f8ca7148cd981154ce24"
+    },
+    "80b6c8f7995dcd05533baf6618cb7ab87f2ef9b9fb941d3a4e4dae4ca5aa8539": {
+      "data": "10200000001f40f75e9f2bcf7b008759de7b3b3b2e6200ff7fde7b926a2e4a04b812c61800000000",
+      "decoded_size": 32,
+      "decoded_sha256": "998febc7b25f13adad576a0a5c0b104550877212170ebf9647dc5fff985534c6"
+    },
+    "babb0c66e9f48de5360c6de2f752fa6601dec3384a22af30d0a210185acd19e4": {
+      "data": "10200000001f40d625572d8c31003967fd4a5a4afa5200ff7f5b2e9c73985604b218c61800000000",
+      "decoded_size": 32,
+      "decoded_sha256": "2cccbed9043b3c528c2567809f984d3063c50bfb18c63d762e26db13bb4c9359"
+    },
+    "43bb783469420f485e1b2087daaf7d1c942b532e3d7751a94a9a089c21e8292e": {
+      "data": "10200000001f40715e5051b81000ce6a7b735562f16a00ff7f386f56734e62040c3dc61800000000",
+      "decoded_size": 32,
+      "decoded_sha256": "312e3652336a01df49624a44ea513c7a1835845c19aaf4a1f82c6ed7e5a50309"
+    },
+    "a4e5b2c81260920a06e2eb765502e24ee6628a708a71585a2f317068db25dc89": {
+      "data": "102001006c00f0009000c0f0120000cccc0000cc2132cc4325366a33f01c70000c30063c3003c0d0002b60033940179c74576800337457823648242200688828228286882220226300083386882b330d6388b1c30024100333004caa10033600039a0003ca0013c9c0f0a3e00099331891cc195e1100b0ccf01c70a3f0004000",
+      "decoded_size": 288,
+      "decoded_sha256": "43ca473ea49511100f25128eb157defe8c1230b5f1a3c15ac69ef4cbe6f25e56"
+    },
+    "dc9b91a6f44b8f6b2d6edca8057ca42128b08924093dfcb36b23b6d684fb6419": {
+      "data": "10200000001f408b3e3d2a5d37007657de4a3937ff7f00113fbf77fd32b83510c618002000000000",
+      "decoded_size": 32,
+      "decoded_sha256": "c2132350a5122c08d30c1fa5c83bb34e82d8f482f66bac67cacbd9de1e47c3e3"
+    },
+    "f60bf32b9eb4f79d99f930cc43ceeeacaf4252fa5881350bf948757ccecf977c": {
+      "data": "102001006c00f0009000d0f0120000dddd0000dd2143dd5436476a44f01c70000d30064d3003d0d0002b60034a4017ad856879004485689347592532007999292293979922003274992932449799032c447499c1d4002410036a44004c1003470003ab0003dbb00013daf0a3e000aa4419a117dd1a1100b0ddf01c70a3f0008040000000",
+      "decoded_size": 288,
+      "decoded_sha256": "5f3983fea9e05db058b62a16cc501afcab58caa97f0febc22d6bc565d2abdb90"
+    },
+    "30bcaf4fa3fd751561c61a5b469c7f532430d56368a2f5308955ce0bf2368121": {
+      "data": "10200000001f4073399b313e67001f5bbc627c4ebd5600ff7ffa51bf779966043525c61800000000",
+      "decoded_size": 32,
+      "decoded_sha256": "04f62d0502ececd667a9a5cffa31b0aa8a1da9d1a88c97f196ca4a38822879fb"
+    },
+    "f0bd89079c00be4e8b0a853cba7fbf82be9183fd1824822bb2d884f336906bcb": {
+      "data": "102001006c00f0009000c0f0120000cccc0000cc213ccc4325366a33f01c70000c30063c3003c0d0002b60033940179c745768003374578c364824c200688828228c86882200c2638828c2338688032b336388b1c3002410036a33004c10033600039a0003cab00013c9f0a3e0009933189117cc191100b0ccf01c70a3f0008040000000",
+      "decoded_size": 288,
+      "decoded_sha256": "6ddd0b41ee675db06032fb6eea055f1c3c41e505e7f0e2a9666291b6b28fc341"
+    },
+    "8e135914f4aea897cf4185a55ac37982ec29154917c42de1a056c37f538f3745": {
+      "data": "10200000001f4047215d19ad3e00914a5e3e4b36ff7f00a929b34e3232d41010c618002000000000",
+      "decoded_size": 32,
+      "decoded_sha256": "49daf81d8a4b21db941689a9b9d0bdcd6e2713520acfc4b8fe2ac636c12150c8"
+    },
+    "9ddcd680a6586e9e8abdf45f7a8f3e684fa9409db2de304622cbf328b6a84ebe": {
+      "data": "10200000001f4057126c2dac4a007b257e4b734afc2500ff7f1e2b9d4e7729040821c61800000000",
+      "decoded_size": 32,
+      "decoded_sha256": "d646148f03db5f13211521b72ab02022c9d5d96d2d4cd2991221132a738c1624"
+    },
+    "1f0b6a9e69565674075f7b2280132e682176803acf61fbe9cba379cd61ad2b04": {
+      "data": "10200000001f404846a5344e6d004669b363ee51e86100ff7f6b577172486904a41cc61800000000",
+      "decoded_size": 32,
+      "decoded_sha256": "dd020fb8ae5937dde4ef1590a723e4d7aedc68984af6fac835c59117bb87d633"
+    },
+    "108512fbeee78b906232050d21dece2671df793fccfe0943241653455b6c6e97": {
+      "data": "10200000001f400b195b31b53200504533425c4e2f3900ff7f2c1d775e543d041629c61800000000",
+      "decoded_size": 32,
+      "decoded_sha256": "fbe1dd87ffa822154c28a33e5df99070a3c22bca1f8900a7c4f17dadb8789a73"
+    },
+    "2c0777633b8a0ba8e22960b380a801d4b6630917cea1a2a76df66276a8296db0": {
+      "data": "10200000001f4017212925075e003f1b5e4a31469e2200ff7f5d299f4b981e04c618c61800000000",
+      "decoded_size": 32,
+      "decoded_sha256": "f55c87319bc1091ffc5cb61e2c4eb14ec0430480748c467bc4b3fc78842a1e87"
+    },
+    "6aa6a8c4349c83fa6231d5cd05860213e87e877d4865d4b4cb753ec2f4ad0ef0": {
+      "data": "10200000001f4008218b525a6b00aa45524a12638a3900ff7f4a29b45eeb49040942c61800000000",
+      "decoded_size": 32,
+      "decoded_sha256": "c625a2ab4260c1d41b63c8fe1a1b0a19bd930cf38c1405c03edbf29fade23e9a"
+    },
+    "76be344005de7743e9fd4f35acc055660b6fcc3bf4df8af6815c33dbe2e949a4": {
+      "data": "10200000001f40665e6a3ddf5b00de7b72775256987700ff7f2a73ff7f186704e72cc61800000000",
+      "decoded_size": 32,
+      "decoded_sha256": "ed4e5afa74ac4bf03393e188ea956a552e8e0a7053294d28c4a91d684f2abf47"
+    },
+    "b4522aee5adb976400c74c39c120f966660452a6ef01a9e640b6be479e3390da": {
+      "data": "10200000001f406d469d328c31005a3176671e4fd73d00ff7f115b7c56bb31041726c61800000000",
+      "decoded_size": 32,
+      "decoded_sha256": "438ced38546e7599095f760f9e512981f4f99087097ce203cee5fbfa64d38ff5"
+    },
+    "590ef79a43ec0fd10a7b5a254b46699f0ac50bdbe8d3df8a1b8bcbf679462178": {
+      "data": "10200000001f40162d987f2835005f2f5e56bb7f5f2f00ff7f5e3d9f537d47044d5ac61800000000",
+      "decoded_size": 32,
+      "decoded_sha256": "14e30860a981ba229d8cfdd0313b3775e14888b469c3c15068c0c01068411f5d"
+    },
+    "5ecec1109cee49d928a85c0533ec9d59c646deaa2b099255551209369373ec59": {
+      "data": "10200000001f403b4bd259e545001067df639766355f00ff7fbf537773b162048f51c61800000000",
+      "decoded_size": 32,
+      "decoded_sha256": "6a530f3453bfbaf46201e58f4e27f914d81efc74382ee7e4dba177d2172d5079"
+    },
+    "b1cb826d53b8c941505e78447854082d47438d94644d9a0178b44b855f8aa862": {
+      "data": "10200000001f40514e9b2d9b57004a297a737c4eee3d00ff7f186b94526f2d041321c61800000000",
+      "decoded_size": 32,
+      "decoded_sha256": "efe5e740c89cbe01340df24c6df0429b2dd3ccd998517d98260a44c3b79a65f9"
+    },
+    "a1e2c0299f67115d51f118b298ee8c1478084417b11006143274c2bef9621e07": {
+      "data": "10200000001f40d221992c4b4d00d15d7e47db49354a00ff7f1d275b73734d045128c61800000000",
+      "decoded_size": 32,
+      "decoded_sha256": "cf9087af6602a0c69f9a3f3680e4c9dec462e6b90efbc304585384258a5a1279"
+    },
+    "99a2c4c7a9190f884eacb2a09b5b2c170baa8a561c937d65c903d647662e9506": {
+      "data": "10200000001f4006317d318945001d0f505a5e4e971e00ff7f68417e439d1a041525c61800000000",
+      "decoded_size": 32,
+      "decoded_sha256": "38064880373f4806cb2bb134addbb580744ab57993029ae9b955696384f231a1"
+    },
+    "55400e6b10228ef95627151c9f0c7d56794d9670da722ae3ba0e93b329386402": {
+      "data": "10200000001f405a194b25bf0200f85e7f4252467a4a00ff7f9e1d7b6f744a04c810c61800000000",
+      "decoded_size": 32,
+      "decoded_sha256": "87117336ef596f627d5463699f3740a12d03bf574eb849ec6a3a9c6e036d3ed3"
+    },
+    "0cedcfbd374f214f6b3d8dfd1aefe74c249cb6eb7342d9ee5029192c61124c1a": {
+      "data": "10200000001f4077454f73bf5b00704d9e669577944d00ff7fdd559762105604ac5ac61800000000",
+      "decoded_size": 32,
+      "decoded_sha256": "8b3e07d7870dd8d2bb1c32c6b85d9f321182a02ccc0702921c24bb852c472d3a"
+    },
+    "ec3311832870a6cf64f51a2073c740dbf84d77d5b94f9c79c9714818410c87b9": {
+      "data": "10200000001f400f418a3deb6600f259375a7256b25500ff7f3349d86ad051042831c61800000000",
+      "decoded_size": 32,
+      "decoded_sha256": "e48e7f2f5ade0a6c398cea309fc31a82590028847eb2b376227797729dd7a201"
+    },
+    "8776c7807a79f10c1fc158b082afb8150769f64ee3965738a41661f947ae41be": {
+      "data": "10200000001f402925586bbf4b00b071524a9b738e5900ff7f6b2db776336e049352c61800000000",
+      "decoded_size": 32,
+      "decoded_sha256": "ad86f7f6e623d1baad80a097721023aef8c113689420c728d6aa5b89d9216c47"
+    },
+    "92e728defa123655a3f2fdbef40a09b16eea1c57f80d3bb1f56f514be92dfcfa": {
+      "data": "10200000001f4084397c47db29005a6bb15a9d5bf55e00ff7f09469c735b5f04b72ec61800000000",
+      "decoded_size": 32,
+      "decoded_sha256": "8be1429f06abc745d3397de93b5c9164f0bf9da07c4300ef6934fc1d1ce3846b"
+    },
+    "ec71709af817dfbfc338afe1d6e1e3c76ca79be0d2592f35d3dd48d984839997": {
+      "data": "10200000001f402925fd06dc1d009b2d524a5e33762d00ff7f4a299d52fb21045706c61800000000",
+      "decoded_size": 32,
+      "decoded_sha256": "58d8a05e6287c13f1c860b32c0bc5de8c8b647a627bab1158cdf8fb1600a2aa9"
+    },
+    "bcfd40c5ae31b5efdc1e3375d01cee3d40d5d741fb56c96f9bf1e1a2347a7c21": {
+      "data": "10200000001f402b21772d1d3e009452744a5a4a324600ff7f6e2939673546041321c61800000000",
+      "decoded_size": 32,
+      "decoded_sha256": "df24bf65084e482fac49687d0bca7e6840a81e35ae56e9b9cae8b2e18d3b9ca4"
+    },
+    "2a63d2323df223b735822622b7cefc0af38f3b4c5a4b9b646ed9f32bdf238c37": {
+      "data": "10200000001f4055319e5e9f770013371f4a1e6b773600ff7fff2c7857f64604f949c61800000000",
+      "decoded_size": 32,
+      "decoded_sha256": "c1fea1c851de5a99e6924b8c732d0a0c2a008968798fcba081066c7d7976558f"
+    }
+  }
+}

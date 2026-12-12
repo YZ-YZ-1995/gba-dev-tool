@@ -1,0 +1,129 @@
+{
+  "format": "native-map-event-padding-1",
+  "source_sha256": "54fcca2edaeb359867d7bd3fc5bd88687e84ea069488be1b0a011bb3eefae6cc",
+  "verified_working_sha256": "2fd09a7bb2ca1162aa1ffe77c9523fe54426d61aea15da55346eb2cf9933f5dc",
+  "range": [
+    10966284,
+    10966508
+  ],
+  "padding": [
+    10959560,
+    10977284
+  ],
+  "retained_source_sha256": "6eb69e26de2a26eda48af77d4cec893aa0cf4748a64cbefcfe11a22c1e680ad9",
+  "references": [],
+  "dependencies": [
+    {
+      "start": 542864,
+      "end": 542992,
+      "sha256": "2a68bf1c1a49c8e43da03a08ccc706abcb67520c0313bf3834cf6665a27b0a50",
+      "source_sha256": "2a68bf1c1a49c8e43da03a08ccc706abcb67520c0313bf3834cf6665a27b0a50"
+    },
+    {
+      "start": 543580,
+      "end": 543704,
+      "sha256": "cde586887f6cec1fad99b2a6dc7ec6f256a06d6a300b55735d1fdb09231e43e6",
+      "source_sha256": "cde586887f6cec1fad99b2a6dc7ec6f256a06d6a300b55735d1fdb09231e43e6"
+    },
+    {
+      "start": 643076,
+      "end": 643148,
+      "sha256": "bf9f0bc5ba13085af1ecd3266214a699fb10dd6b45663999571c63326114ab53",
+      "source_sha256": "bf9f0bc5ba13085af1ecd3266214a699fb10dd6b45663999571c63326114ab53"
+    },
+    {
+      "start": 643212,
+      "end": 643316,
+      "sha256": "a2831bbfd361d9d5c14cf5c86daa03b9eed385de60db0bf96ede42044c51d7aa",
+      "source_sha256": "a2831bbfd361d9d5c14cf5c86daa03b9eed385de60db0bf96ede42044c51d7aa"
+    },
+    {
+      "start": 643356,
+      "end": 643436,
+      "sha256": "4b4073d59e6310afe776afa45c21a9a4b140ccc98df515802bb1f66d20788753",
+      "source_sha256": "4b4073d59e6310afe776afa45c21a9a4b140ccc98df515802bb1f66d20788753"
+    },
+    {
+      "start": 10831656,
+      "end": 10831660,
+      "sha256": "7356cf649acefdcaf806277ac6ec212904665706cffc08223b06a874e4e7aabd",
+      "source_sha256": "7356cf649acefdcaf806277ac6ec212904665706cffc08223b06a874e4e7aabd"
+    },
+    {
+      "start": 10831660,
+      "end": 10831664,
+      "sha256": "c5624bfda2513e9657190103fc2441c2321941ff07dc61bd832a98a4dfaf5c1b",
+      "source_sha256": "c5624bfda2513e9657190103fc2441c2321941ff07dc61bd832a98a4dfaf5c1b"
+    },
+    {
+      "start": 10957592,
+      "end": 10959128,
+      "sha256": "2d79186532fc1caba1a5aee7f55575d3eeb103f5572a390d540fa81ff089ae08",
+      "source_sha256": "94948f1bb19df4f29be95539d15a3c9df41da7f3808efab062a9299fd4e69d1d"
+    },
+    {
+      "start": 10966276,
+      "end": 10966284,
+      "sha256": "af5570f5a1810b7af78caf4bc70a660f0df51e42baf91d4de5b2328de0e83dfc",
+      "source_sha256": "af5570f5a1810b7af78caf4bc70a660f0df51e42baf91d4de5b2328de0e83dfc"
+    },
+    {
+      "start": 10966508,
+      "end": 10966516,
+      "sha256": "af5570f5a1810b7af78caf4bc70a660f0df51e42baf91d4de5b2328de0e83dfc",
+      "source_sha256": "af5570f5a1810b7af78caf4bc70a660f0df51e42baf91d4de5b2328de0e83dfc"
+    },
+    {
+      "start": 10977288,
+      "end": 10977292,
+      "sha256": "f1d8f86eeeae065087003dad83833067b976cfc8111d1507c8206149558f387a",
+      "source_sha256": "f1d8f86eeeae065087003dad83833067b976cfc8111d1507c8206149558f387a"
+    },
+    {
+      "start": 10978424,
+      "end": 10979960,
+      "sha256": "71a7acac975902114b64f7f993bffe241a0003b1a21d1607d190d9ea045e8ae0",
+      "source_sha256": "71a7acac975902114b64f7f993bffe241a0003b1a21d1607d190d9ea045e8ae0"
+    },
+    {
+      "start": 11521596,
+      "end": 11521600,
+      "sha256": "ff6d59bab986040c63e76e4307dd1a1dee731578b15687089da2c9088641c761",
+      "source_sha256": "ff6d59bab986040c63e76e4307dd1a1dee731578b15687089da2c9088641c761"
+    },
+    {
+      "start": 11584940,
+      "end": 11584944,
+      "sha256": "4e28df694488b482654dd46c434578e992aedee47218a814fb4777791189ba0e",
+      "source_sha256": "4e28df694488b482654dd46c434578e992aedee47218a814fb4777791189ba0e"
+    },
+    {
+      "start": 11596604,
+      "end": 11596608,
+      "sha256": "01a223fd8817eae3953e063f62bb068422388543ce83c736b0b12ea60835a01a",
+      "source_sha256": "01a223fd8817eae3953e063f62bb068422388543ce83c736b0b12ea60835a01a"
+    },
+    {
+      "start": 10957736,
+      "end": 10959536,
+      "sha256": "7cbc81ff7809b17c6c326f226330eea89262eb71db8fbce33a17421e182ce61a",
+      "source_sha256": "cf60bd3a8cd9c2afba9b3b0b3668a6a3231a0501ac655f6990bfda0ce363ed87"
+    },
+    {
+      "start": 10977312,
+      "end": 10977320,
+      "sha256": "04c4e4214034e98d7a001debad917ce11f862d7e58037d4e249eb195cd7bc7d1",
+      "source_sha256": "04c4e4214034e98d7a001debad917ce11f862d7e58037d4e249eb195cd7bc7d1"
+    }
+  ],
+  "maps": [
+    [
+      37,
+      98
+    ],
+    [
+      36,
+      49
+    ]
+  ]
+}

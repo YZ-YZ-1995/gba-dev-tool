@@ -1,0 +1,288 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>究极绿宝石开发工具</title>
+<link rel="icon" href="./web_icons.svg" type="image/svg+xml">
+<link rel="stylesheet" href="./web_editor.css">
+<link rel="stylesheet" href="./web_record.css">
+<link rel="stylesheet" href="./web_learnsets.css">
+<link rel="stylesheet" href="./web_map.css">
+<script defer src="./web_icons.js"></script>
+<script defer src="./web_learnsets.js"></script>
+<script defer src="./web_record.js"></script>
+<script defer src="./web_map.js"></script>
+<script defer src="./web_editor.js"></script>
+</head>
+<body data-loading-project>
+<a class="skip button" id="skip-view" href="#editor">跳到记录详情</a>
+<header class="topbar">
+    <div class="wordmark">
+        <span class="wordmark-mark"><svg class="icon" aria-hidden="true"><use href="./web_icons.svg#gamepad-2"/></svg></span>
+        <div class="wordmark-text"><strong>究极绿宝石</strong><small>开发工具</small></div>
+    </div>
+    <div class="project">
+        <strong class="project-name" id="project-name">正在读取工程…</strong>
+        <span class="project-path" id="project-path"></span>
+    </div>
+    <div class="top-actions" aria-label="打开工程">
+        <button type="button" data-action="latest" aria-label="打开最新版" title="打开最新版">
+            <svg class="icon" aria-hidden="true"><use href="./web_icons.svg#refresh-cw"/></svg>
+            <span class="top-action-label">打开最新版</span>
+        </button>
+        <button type="button" data-action="open" aria-label="打开本机工程或 ROM" title="打开本机工程或 ROM">
+            <svg class="icon" aria-hidden="true"><use href="./web_icons.svg#folder-open"/></svg>
+            <span class="top-action-label">打开工程…</span>
+        </button>
+    </div>
+</header>
+<main class="project-loading" id="project-loading" aria-labelledby="project-loading-title">
+    <div class="project-loading-layout">
+        <div class="loading-cartridge" aria-hidden="true">
+            <svg class="icon" viewBox="0 0 24 24"><use href="./web_icons.svg#gamepad-2"/></svg>
+        </div>
+        <div class="project-loading-content">
+            <h1 id="project-loading-title">正在读取工程</h1>
+            <p id="project-loading-phase" role="status">正在连接本机修改器…</p>
+            <div class="project-loading-track" aria-hidden="true"></div>
+        </div>
+    </div>
+</main>
+<div class="workbench-bar">
+    <nav class="workbench-nav" aria-label="工作台视图">
+        <a class="button" id="editor-view-link" href="./?view=editor" aria-current="page">
+            <svg class="icon" aria-hidden="true"><use href="./web_icons.svg#table-2"/></svg>资料编辑
+        </a>
+        <a class="button" id="rom-map-link" href="./?view=rom" hidden>
+            <svg class="icon" aria-hidden="true"><use href="./web_icons.svg#map"/></svg>ROM 地址图
+        </a>
+        <span id="edit-state" class="edit-state" role="status" hidden></span>
+    </nav>
+    <nav id="editor-tools" class="tools" aria-label="工程操作">
+        <div class="tool-group">
+            <button class="primary" type="button" data-action="save" disabled>
+                <svg class="icon" aria-hidden="true"><use id="save-icon" href="./web_icons.svg#save"/></svg>
+                <span id="save-label">保存工程</span>
+            </button>
+            <button type="button" data-action="build" aria-label="构建 ROM" title="构建 ROM" disabled>
+                <svg class="icon" aria-hidden="true"><use href="./web_icons.svg#package"/></svg>
+                <span class="build-label">构建 ROM…</span>
+            </button>
+        </div>
+        <div class="tool-group">
+            <button class="quiet icon-button" type="button" data-action="undo" aria-label="撤销" title="撤销" disabled>
+                <svg class="icon" aria-hidden="true"><use href="./web_icons.svg#undo-2"/></svg>
+            </button>
+            <button class="quiet icon-button" type="button" data-action="redo" aria-label="重做" title="重做" disabled>
+                <svg class="icon" aria-hidden="true"><use href="./web_icons.svg#redo-2"/></svg>
+            </button>
+            <button class="quiet icon-button" type="button" data-action="validate" aria-label="校验" title="校验工程" disabled>
+                <svg class="icon" aria-hidden="true"><use href="./web_icons.svg#clipboard-check"/></svg>
+            </button>
+        </div>
+        <details class="menu" id="more">
+            <summary class="icon-button" aria-label="更多工程操作" title="更多工程操作">
+                <svg class="icon" aria-hidden="true"><use href="./web_icons.svg#ellipsis"/></svg>
+            </summary>
+            <div class="menu-items">
+                <button type="button" data-action="copy" disabled><svg class="icon" aria-hidden="true"><use href="./web_icons.svg#copy"/></svg>复制到现有条目…</button>
+                <button type="button" data-action="import" disabled><svg class="icon" aria-hidden="true"><use href="./web_icons.svg#upload"/></svg>从文件导入表格…</button>
+                <a class="button" id="export-json" aria-disabled="true" download><svg class="icon" aria-hidden="true"><use href="./web_icons.svg#download"/></svg>导出 JSON 表格</a>
+                <a class="button" id="export-csv" aria-disabled="true" download><svg class="icon" aria-hidden="true"><use href="./web_icons.svg#download"/></svg>导出 CSV 表格</a>
+                <button type="button" data-action="patch_create" disabled><svg class="icon" aria-hidden="true"><use href="./web_icons.svg#package"/></svg>生成 BPS 补丁…</button>
+                <button type="button" data-action="patch_apply" disabled><svg class="icon" aria-hidden="true"><use href="./web_icons.svg#upload"/></svg>导入 BPS 补丁…</button>
+            </div>
+        </details>
+    </nav>
+</div>
+<main class="workspace" id="editor-view">
+    <div class="rom-link-notice" id="rom-link-notice" hidden>
+        <p id="rom-link-message" role="status"></p>
+        <button type="button" data-action="open-map-project" id="open-map-project" hidden>打开标准 next108 工程并定位</button>
+    </div>
+    <aside class="catalog" aria-labelledby="catalog-heading">
+        <div class="catalog-heading">
+            <h2 id="catalog-heading">资料目录</h2>
+            <span id="count" role="status" aria-atomic="true">0 条</span>
+            <button type="button" id="toggle-catalog" aria-expanded="false" aria-controls="catalog-body">
+                <svg class="icon" aria-hidden="true"><use href="./web_icons.svg#search"/></svg><span>查找条目</span>
+            </button>
+        </div>
+        <div id="catalog-body">
+            <div class="catalog-controls">
+                <div class="catalog-filter">
+                    <label for="table"><span class="catalog-title">资料表</span><select id="table" disabled></select></label>
+                    <label id="filter-type" for="type" hidden><span class="catalog-title">属性</span><select id="type"></select></label>
+                </div>
+                <label class="catalog-search" for="search">
+                    <span class="sr-only">查找条目</span>
+                    <svg class="icon search-icon" aria-hidden="true"><use href="./web_icons.svg#search"/></svg>
+                    <input type="search" id="search" placeholder="名称、编号或图鉴号" autocomplete="off" spellcheck="false" enterkeyhint="search" aria-controls="rows" aria-keyshortcuts="Control+F Meta+F" disabled>
+                    <kbd aria-hidden="true">Ctrl F</kbd>
+                </label>
+            </div>
+            <div class="list-head" aria-hidden="true"><span id="column-id">编号</span><span>名称</span><span id="column-detail"></span></div>
+            <ul class="catalog-list" id="rows" aria-label="搜索结果"></ul>
+        </div>
+    </aside>
+    <section class="editor" id="editor" aria-label="记录详情" tabindex="-1"></section>
+</main>
+<section id="rom-view" class="rom-view" role="main" aria-labelledby="rom-title" tabindex="-1" hidden>
+  <div class="rom-frame">
+    <header class="rom-header">
+      <div>
+        <p class="rom-edition">next108 标准版对照</p>
+        <h1 id="rom-title">ROM 地址图</h1>
+      </div>
+      <div class="rom-header-actions">
+        <nav class="rom-toc" aria-label="报告章节">
+          <a href="#rom-map" data-rom-icon="map">总图</a>
+          <a href="#rom-records">索引</a>
+          <a href="#rom-space">空段</a>
+          <a href="#rom-proof">来源</a>
+        </nav>
+        <a class="button" id="rom-open-editor" href="./?view=editor">返回修改器</a>
+      </div>
+    </header>
+    <p id="rom-load-state" class="muted" role="status">正在读取 ROM 报告…</p>
+    <div id="rom-content" hidden>
+      <p id="rom-hit-copy-status" class="sr-only" role="status"></p>
+      <dl class="headline-metrics">
+        <div><dt>ROM 大小</dt><dd class="numeric" id="rom-size"></dd></div>
+        <div><dt>待核验区段</dt><dd class="numeric" id="rom-unverified-count"></dd></div>
+        <div><dt>最大空段</dt><dd class="numeric" id="rom-free-largest"></dd></div>
+      </dl>
+      <div id="rom-breakdown" aria-label="按核验结果筛选" role="group" hidden></div>
+      <div class="rom-query" id="rom-query">
+        <form class="toolbar" id="rom-query-form" role="search" aria-label="查找 ROM 地址">
+          <div class="rom-query-main">
+            <label class="search-control"><span>地址、名称或汉字</span><input type="search" id="rom-search" autocomplete="off" spellcheck="false" enterkeyhint="search" placeholder="如 0x01FBC8AC、未白镇、啊" aria-describedby="rom-search-help" aria-errormessage="rom-query-error" aria-keyshortcuts="Control+F Meta+F"></label>
+            <button type="submit" class="primary" data-rom-icon="search">查找</button>
+          </div>
+          <details class="rom-query-filters" id="rom-query-filters" open>
+            <summary>筛选<span id="rom-query-scope" class="fine"></span></summary>
+            <div class="rom-query-fields">
+              <label>分类<select id="rom-kind"><option value="">全部区段</option><option value="annotated">已标注</option><option value="known">已确认用途</option><option value="format">仅识别格式</option></select></label>
+              <label id="rom-editor-filter" hidden>资料表<select id="rom-editor-table"><option value="">全部资料表</option></select></label>
+              <label>索引地址格式<select id="rom-coordinate"><option value="file">文件偏移</option><option value="gba">GBA 地址</option></select></label>
+            </div>
+          </details>
+          <button type="button" id="rom-reset" data-rom-icon="rotate-ccw" aria-label="清空查询和筛选">清空</button>
+        </form>
+        <p id="rom-query-error" class="field-error" hidden></p>
+        <div class="rom-tips"><p class="fine" id="rom-search-help">十六进制以 0x 开头。用「至」连接两个地址，区间不含终点。</p>
+          <div class="editor-examples" id="rom-editor-examples" hidden aria-label="示例查询"></div>
+        </div>
+      </div>
+      <div class="rom-matches">
+        <section class="rom-hit" id="rom-hit" aria-labelledby="rom-hit-title" hidden>
+          <h2 id="rom-hit-title" tabindex="-1"></h2>
+          <p id="rom-hit-meta" class="fine"></p>
+          <p id="rom-hit-note" hidden></p>
+          <dl id="rom-hit-addresses" class="rom-hit-addresses"></dl>
+          <div class="rom-hit-evidence" id="rom-hit-evidence" hidden></div>
+          <div class="rom-neighbors fine" id="rom-neighbors" hidden></div>
+          <div class="rom-filter-conflict" id="rom-filter-conflict" hidden>
+            <p id="rom-filter-conflict-text"></p>
+            <button type="button" id="rom-clear-filters">显示全部命中</button>
+          </div>
+        </section>
+        <aside class="editor-context" id="rom-editor-context" aria-label="修改器对应" hidden>
+          <p class="fine" id="rom-editor-context-label"></p>
+          <div class="editor-links" id="rom-editor-context-links"></div>
+        </aside>
+      </div>
+      <section id="rom-map" class="section" aria-labelledby="rom-map-title">
+        <header class="section-head rom-atlas-heading">
+          <div class="rom-record-heading"><h2 id="rom-map-title" tabindex="-1">ROM 方块图</h2><span class="fine">每格 64 KiB</span></div>
+          <button type="button" id="rom-largest-block" data-rom-icon="focus" hidden>定位最大空段</button>
+        </header>
+        <div class="rom-atlas">
+          <p class="sr-only" id="rom-atlas-help">方块按文件偏移逐行排列。点选方块，或用方向键移动后按 Enter 查询。</p>
+          <p id="rom-map-readout" class="readout fine" role="status"></p>
+          <div class="rom-grid">
+            <div id="rom-axis" aria-hidden="true"></div>
+            <div id="rom-block-atlas" class="rom-block-atlas" tabindex="0" role="group" aria-label="ROM 方块图" aria-describedby="rom-atlas-help rom-map-readout">
+              <canvas id="rom-block-canvas" aria-hidden="true"></canvas>
+            </div>
+          </div>
+          <ul class="legend" id="rom-legend"></ul>
+          <p class="fine">左侧为每行起始偏移。色块高度表示已标注比例，颜色取占比最大的类别。点选或拖选可查区间。</p>
+        </div>
+      </section>
+      <section id="rom-records" class="section" aria-labelledby="rom-records-title">
+        <header class="section-head rom-record-heading"><h2 id="rom-records-title" tabindex="-1">地址索引</h2><p role="status" class="status" id="rom-result-status"></p>
+          <div class="rom-record-tools"><label class="rom-sort">排序<select id="rom-sort"><option value="address">地址从小到大</option><option value="size">长度从大到小</option></select></label>
+          <button type="button" class="link-button" id="rom-back-search">返回查找</button></div>
+        </header>
+        <div class="tablescroll" tabindex="0" role="region" aria-label="地址索引表">
+          <table id="rom-record-table"><thead><tr><th scope="col">类型</th><th scope="col" id="rom-address-heading">文件偏移</th><th scope="col">用途与依据</th><th scope="col" class="number">长度</th></tr></thead><tbody></tbody></table>
+        </div>
+        <div class="pagination" id="rom-pagination" hidden>
+          <button type="button" id="rom-previous" data-rom-icon="chevron-left">上一页</button><span class="fine" id="rom-page-count"></span><button type="button" id="rom-next" data-rom-icon="chevron-right">下一页</button>
+        </div>
+      </section>
+      <details id="rom-space" class="rom-disclosure">
+        <summary>可分配空间</summary>
+        <p class="fine" id="rom-space-summary"></p>
+        <form class="rom-fit" id="rom-fit-form" novalidate>
+          <label>资源大小（B）<input type="number" id="rom-fit-size" min="1" step="1" inputmode="numeric" placeholder="例如 4096"></label>
+          <label>起点对齐（B）<input type="number" id="rom-fit-alignment" min="1" step="1" inputmode="numeric" value="4"></label>
+          <button type="submit" class="primary" data-rom-icon="search">查找可用空段</button>
+          <button type="button" id="rom-fit-reset">重置</button>
+        </form>
+        <p class="status rom-fit-status" id="rom-fit-status" role="status"></p>
+        <div class="tablescroll free-list" tabindex="0" role="region" aria-label="工程已核准的空段，按容量从大到小排列">
+          <table id="rom-free-table"><thead><tr><th scope="col">文件偏移</th><th scope="col">GBA 地址</th><th scope="col" class="number">可用容量</th><th scope="col">分配池与依据</th></tr></thead><tbody></tbody></table>
+        </div>
+        <button type="button" class="link-button" id="rom-fit-more" hidden>显示更多空段</button>
+        <div class="candidate-note">
+          <p class="fine" id="rom-candidate-summary"></p>
+          <button type="button" id="rom-show-candidates" class="link-button">查看 FF 候选</button>
+        </div>
+      </details>
+      <details id="rom-proof" class="rom-disclosure">
+        <summary>地址规则与来源</summary>
+        <p class="formula"><code id="rom-mapping">规范 GBA 地址 ＝ 0x08000000 ＋ 文件偏移</code><span class="fine">支持卡带镜像地址。区间不含终点。</span></p>
+        <div class="evidence">
+          <dl class="identity">
+            <div><dt>标准版文件</dt><dd><code id="rom-path"></code></dd></div>
+            <div><dt>SHA-256</dt><dd><code id="rom-sha"></code></dd></div>
+          </dl>
+          <ul class="sources" id="rom-notes"></ul>
+          <ol class="sources" id="rom-sources"></ol>
+        </div>
+      </details>
+    </div>
+  </div>
+</section>
+<footer class="statusbar" id="statusbar" data-tone="normal">
+    <span class="status-dot" aria-hidden="true"></span>
+    <p id="status" role="status" aria-live="polite">正在连接…</p>
+</footer>
+<dialog id="dialog" aria-labelledby="dialog-title" aria-describedby="dialog-note">
+    <form class="dialog-body" method="dialog">
+        <h2 id="dialog-title"></h2>
+        <p class="muted" id="dialog-note" hidden></p>
+        <div class="dialog-fields" id="dialog-fields"></div>
+        <div class="dialog-actions">
+            <button type="button" id="dialog-cancel">取消</button>
+            <button type="submit" value="confirm" id="dialog-confirm">确认</button>
+            <button type="button" class="primary" id="dialog-apply" hidden></button>
+        </div>
+    </form>
+</dialog>
+<dialog id="engine-drawer" aria-labelledby="engine-drawer-title">
+    <div class="engine-drawer-header">
+        <h2 id="engine-drawer-title">引擎资料</h2>
+        <form method="dialog">
+            <button type="submit" class="icon-button" id="engine-drawer-close" aria-label="关闭" title="关闭引擎资料">
+                <svg class="icon" aria-hidden="true"><use href="./web_icons.svg#x"/></svg>
+            </button>
+        </form>
+    </div>
+    <div class="engine-drawer-content" id="engine-drawer-content"></div>
+</dialog>
+</body>
+</html>

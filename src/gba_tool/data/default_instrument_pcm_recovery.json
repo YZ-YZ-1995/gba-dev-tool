@@ -1,0 +1,400 @@
+{
+  "format": "ue56-default-instrument-pcm-recovery-1",
+  "source_sha256": "54fcca2edaeb359867d7bd3fc5bd88687e84ea069488be1b0a011bb3eefae6cc",
+  "baseline_candidate_sha256": "4193ee5d72989e1b594de25b3ea7949fd0f1642688dc59cda68119603e1e26c9",
+  "native_traversal_report_sha256": "e1c6c9cbf909e64177838ad4427a7f4c85e1e4c2df2b23048eceb4a8a1dad9e4",
+  "incoming_audit_sha256": "e9057e4756e8af80388896d661832119a3ec0ceac1b98a0633ed69a20b018c13",
+  "recovered_bytes": 19332,
+  "rows": [
+    {
+      "wave_header": 7112540,
+      "payload_end": 7116169,
+      "source_wave_sha256": "a90bd20db7d9363fd74867f3a6fbfede1226671a73df84576427704173127ca3",
+      "retire_start": 7112588,
+      "retire_end": 7116136,
+      "recovered_bytes": 3548,
+      "donor_wave": 7562408,
+      "donor_payload_end": 7564402,
+      "donor_sha256": "b2ab15861d4b48314dd6b932d22c59ffffef3a6b312bacfdb275106e4d25403b",
+      "compatibility_kind_flags_frequency": [
+        0,
+        16384,
+        13700096
+      ],
+      "tones": [
+        {
+          "offset": 6775316,
+          "source_hex": "083c00cf5c876c08fff28d00"
+        }
+      ],
+      "affected_songs": [
+        357,
+        380,
+        404,
+        406,
+        409,
+        410,
+        412,
+        416,
+        522
+      ],
+      "affected_voicebanks": [
+        6774020,
+        6798752,
+        6825680,
+        6828104,
+        6832712,
+        6834248,
+        6837320,
+        6842996,
+        7003448
+      ]
+    },
+    {
+      "wave_header": 7442656,
+      "payload_end": 7448354,
+      "source_wave_sha256": "ae7e368d4dd6a3e34c70ddb7681ecfcc2b06ba845a53747680687f02ce732c01",
+      "retire_start": 7442704,
+      "retire_end": 7448320,
+      "recovered_bytes": 5616,
+      "donor_wave": 7562408,
+      "donor_payload_end": 7564402,
+      "donor_sha256": "b2ab15861d4b48314dd6b932d22c59ffffef3a6b312bacfdb275106e4d25403b",
+      "compatibility_kind_flags_frequency": [
+        0,
+        16384,
+        13700096
+      ],
+      "tones": [
+        {
+          "offset": 6916304,
+          "source_hex": "003c0000e090710880a580cc"
+        }
+      ],
+      "affected_songs": [
+        468
+      ],
+      "affected_voicebanks": [
+        6915668
+      ]
+    },
+    {
+      "wave_header": 9290272,
+      "payload_end": 9291523,
+      "source_wave_sha256": "18bb6e1fed58e5ffd80078f4400c8001aed62b0efa440a72e383e9b68c114d30",
+      "retire_start": 9290320,
+      "retire_end": 9291488,
+      "recovered_bytes": 1168,
+      "donor_wave": 9296580,
+      "donor_payload_end": 9297378,
+      "donor_sha256": "926cb4267b6ae33905b7007383d079b4635df9cee607c332e6e32550527d1325",
+      "compatibility_kind_flags_frequency": [
+        0,
+        16384,
+        8073216
+      ],
+      "tones": [
+        {
+          "offset": 6948704,
+          "source_hex": "003c000020c28d08ff00ff00"
+        }
+      ],
+      "affected_songs": [
+        560
+      ],
+      "affected_voicebanks": [
+        6948692
+      ]
+    },
+    {
+      "wave_header": 9315348,
+      "payload_end": 9315927,
+      "source_wave_sha256": "7137cf47760b03906fd7317befd9f45c4c2de343264aef168fe4e9f53a153a87",
+      "retire_start": 9315396,
+      "retire_end": 9315892,
+      "recovered_bytes": 496,
+      "donor_wave": 9296580,
+      "donor_payload_end": 9297378,
+      "donor_sha256": "926cb4267b6ae33905b7007383d079b4635df9cee607c332e6e32550527d1325",
+      "compatibility_kind_flags_frequency": [
+        0,
+        16384,
+        8073216
+      ],
+      "tones": [
+        {
+          "offset": 6948848,
+          "source_hex": "003c000014248e08ff00ff00"
+        }
+      ],
+      "affected_songs": [
+        572
+      ],
+      "affected_voicebanks": [
+        6948692
+      ]
+    },
+    {
+      "wave_header": 9333376,
+      "payload_end": 9333876,
+      "source_wave_sha256": "2ca869a2b6458adaade72178f72e6caea73d76653a6894f7bfe39b0d08f38a95",
+      "retire_start": 9333424,
+      "retire_end": 9333844,
+      "recovered_bytes": 420,
+      "donor_wave": 9296580,
+      "donor_payload_end": 9297378,
+      "donor_sha256": "926cb4267b6ae33905b7007383d079b4635df9cee607c332e6e32550527d1325",
+      "compatibility_kind_flags_frequency": [
+        0,
+        16384,
+        8073216
+      ],
+      "tones": [
+        {
+          "offset": 6948956,
+          "source_hex": "003c0000806a8e08ff00ff00"
+        }
+      ],
+      "affected_songs": [
+        581
+      ],
+      "affected_voicebanks": [
+        6948692
+      ]
+    },
+    {
+      "wave_header": 9333880,
+      "payload_end": 9336280,
+      "source_wave_sha256": "ffea5c7566ba7f74151ef219fbbd95b27690d8b4af41aa3f7ee6809d3c3aaf10",
+      "retire_start": 9333928,
+      "retire_end": 9336248,
+      "recovered_bytes": 2320,
+      "donor_wave": 9331836,
+      "donor_payload_end": 9333374,
+      "donor_sha256": "b9a7682d7b7a94ca9ae960b4b39441572311791628149d2dd5cb6d4950d3e99e",
+      "compatibility_kind_flags_frequency": [
+        0,
+        0,
+        8073216
+      ],
+      "tones": [
+        {
+          "offset": 6948968,
+          "source_hex": "003c0000786c8e08ff00ff00"
+        }
+      ],
+      "affected_songs": [
+        582
+      ],
+      "affected_voicebanks": [
+        6948692
+      ]
+    },
+    {
+      "wave_header": 9336284,
+      "payload_end": 9340260,
+      "source_wave_sha256": "ff94e2bbb5b0559a23fc8c0197112e9555a9e3a2b56187321e3057eb06631310",
+      "retire_start": 9336332,
+      "retire_end": 9340228,
+      "recovered_bytes": 3896,
+      "donor_wave": 9331836,
+      "donor_payload_end": 9333374,
+      "donor_sha256": "b9a7682d7b7a94ca9ae960b4b39441572311791628149d2dd5cb6d4950d3e99e",
+      "compatibility_kind_flags_frequency": [
+        0,
+        0,
+        8073216
+      ],
+      "tones": [
+        {
+          "offset": 6948980,
+          "source_hex": "003c0000dc758e08ff00ff00"
+        }
+      ],
+      "affected_songs": [
+        583
+      ],
+      "affected_voicebanks": [
+        6948692
+      ]
+    },
+    {
+      "wave_header": 9382664,
+      "payload_end": 9383810,
+      "source_wave_sha256": "293532c2ec83b5161f09b48bd9a1c4dbcd3cf77a3cb1fead9cc8358bf7e438de",
+      "retire_start": 9382712,
+      "retire_end": 9383776,
+      "recovered_bytes": 1064,
+      "donor_wave": 9331836,
+      "donor_payload_end": 9333374,
+      "donor_sha256": "b9a7682d7b7a94ca9ae960b4b39441572311791628149d2dd5cb6d4950d3e99e",
+      "compatibility_kind_flags_frequency": [
+        0,
+        0,
+        8073216
+      ],
+      "tones": [
+        {
+          "offset": 6949196,
+          "source_hex": "003c0000082b8f08ff00ff00"
+        }
+      ],
+      "affected_songs": [
+        601
+      ],
+      "affected_voicebanks": [
+        6948692
+      ]
+    },
+    {
+      "wave_header": 9390132,
+      "payload_end": 9391017,
+      "source_wave_sha256": "e79c7df9b11c25c518d968af4b0d616942efa6924810cc74c5624cf32828f31a",
+      "retire_start": 9390180,
+      "retire_end": 9390984,
+      "recovered_bytes": 804,
+      "donor_wave": 9296580,
+      "donor_payload_end": 9297378,
+      "donor_sha256": "926cb4267b6ae33905b7007383d079b4635df9cee607c332e6e32550527d1325",
+      "compatibility_kind_flags_frequency": [
+        0,
+        16384,
+        8073216
+      ],
+      "tones": [
+        {
+          "offset": 6949244,
+          "source_hex": "003c000034488f08ff00ff00"
+        }
+      ],
+      "affected_songs": [
+        605
+      ],
+      "affected_voicebanks": [
+        6948692
+      ]
+    }
+  ],
+  "reference_data": [
+    {
+      "start": 692340,
+      "end": 692378,
+      "sha256": "d4a046d0a0696e13d301053144196bb72d10a370109e9c377a9a2e3a54dacad4"
+    },
+    {
+      "start": 3702656,
+      "end": 3707469,
+      "sha256": "ebc55c41af77999ba30f8b966f26db72db3f186853a3de25b975e4dd9b7a7402"
+    },
+    {
+      "start": 7637040,
+      "end": 7641957,
+      "sha256": "309e6396e676c6129d55a2ae7a079a4ce40fbfebeb6f5cd58ef9fd5b11f77c89"
+    },
+    {
+      "start": 8805508,
+      "end": 8808709,
+      "sha256": "13fee980737f2146588fb9edb6e05303cae708b1844ac3ba8fd7e8dea36a034a"
+    },
+    {
+      "start": 10134820,
+      "end": 10225944,
+      "sha256": "c66e4e0b5a735ab50163158b2a831a17552e692619a144324f138b02fcc849c8"
+    },
+    {
+      "start": 14625392,
+      "end": 14629799,
+      "sha256": "5f43d917830177d36539a04158cdfe89ecfc70cd4e5d7303c1cd87eae0a2ceac"
+    },
+    {
+      "start": 15828704,
+      "end": 15862304,
+      "sha256": "98f350b6705cf28f263bcfb0cf7d8d3dea043a186fe717b2917feda10d51aef9"
+    },
+    {
+      "start": 16408272,
+      "end": 16441266,
+      "sha256": "8a0beb94628a33066cf55b0eaf35b6d8947f9fd622df917d79162640d7942854"
+    },
+    {
+      "start": 16441760,
+      "end": 16474827,
+      "sha256": "858310e3d86fcca8b8088fb1df4145eb10d21d2a86a9d08b376a6dd39e6bd63e"
+    },
+    {
+      "start": 18995820,
+      "end": 18995861,
+      "sha256": "01038b79d15dac0aa006d2306d0243e2064b1af2d4f74f3f33c3344b75132fe2"
+    },
+    {
+      "start": 19618920,
+      "end": 19621133,
+      "sha256": "f90f2317437dde94f0279abddbfb384ee9779b2a0530cbf349f87a62b7d27093"
+    },
+    {
+      "start": 19745180,
+      "end": 19747388,
+      "sha256": "74df389742562ebb6093195b2b93179b90115f62657cbe95f1b8bc4f4c1f86f2"
+    },
+    {
+      "start": 20093276,
+      "end": 20094847,
+      "sha256": "e1b3eb5a4d2ec264e5d11c823f9df88e31b23e9bd9ebc7c11361dfd0596b118f"
+    },
+    {
+      "start": 20227760,
+      "end": 20228609,
+      "sha256": "923efc33ade574d24c2259ac400d3c0c2121042266ade550baa7732387af6d44"
+    },
+    {
+      "start": 30882416,
+      "end": 30882596,
+      "sha256": "4be544875ec81318de1f28528f86f92e542bc4fe03f9dcdea2f2912226699996"
+    }
+  ],
+  "current_scalar_data": [
+    {
+      "start": 17894400,
+      "end": 17931360,
+      "sha256": "b6f85deabfd15cf2a7add439ed051ceadc60902fe6d551971e8432e123bc42a3",
+      "native_root": 444,
+      "native_delta": 0,
+      "rows": 1320,
+      "stride": 28
+    }
+  ],
+  "affected_songs": [
+    357,
+    380,
+    404,
+    406,
+    409,
+    410,
+    412,
+    416,
+    468,
+    522,
+    560,
+    572,
+    581,
+    582,
+    583,
+    601,
+    605
+  ],
+  "affected_voicebanks": [
+    6774020,
+    6798752,
+    6825680,
+    6828104,
+    6832712,
+    6834248,
+    6837320,
+    6842996,
+    6915668,
+    6948692,
+    7003448
+  ],
+  "impact": "Nine exact native PCM instrument/SFX tones share three existing compatible defaults. Only the listed +4 WaveData pointer fields change; kind, loop policy, sample frequency, note/key, pan and ADSR fields are preserved. Listed songs may sound different.",
+  "boundary_policy": "Keep the original 16-byte WaveData header and at least32 PCM bytes at both ends; retire only four-byte-aligned interior. No cry ToneData/table or cry sample edit."
+}

@@ -1,0 +1,86 @@
+{
+  "format": "ue56-default-instrument-pcm-recovery-3",
+  "source_sha256": "54fcca2edaeb359867d7bd3fc5bd88687e84ea069488be1b0a011bb3eefae6cc",
+  "baseline_candidate_sha256": "74dde343d47646f6e1159d168e38322bfdd2fef2dc49b8cd129846ec277b3596",
+  "native_traversal_report_sha256": "e1c6c9cbf909e64177838ad4427a7f4c85e1e4c2df2b23048eceb4a8a1dad9e4",
+  "incoming_audit_sha256": "cd1ed9311ecbd091c8460812e7caf4f7e92be6781d3ae83e42532857399db686",
+  "native_resource_report_sha256": "c2f3f31e1b81f6ec018df59fcc7b3f76e0e4a85a2b773119c2c079297abbbdc7",
+  "recovered_bytes": 1908,
+  "rows": [
+    {
+      "wave_header": 9385072,
+      "payload_end": 9387060,
+      "source_wave_sha256": "7603b512a942b97bb4a87e7792743d2806b2c4b4f945fd371cb2a68e1d1305de",
+      "retire_start": 9385120,
+      "retire_end": 9387028,
+      "recovered_bytes": 1908,
+      "donor_wave": 9331836,
+      "donor_payload_end": 9333374,
+      "donor_sha256": "b9a7682d7b7a94ca9ae960b4b39441572311791628149d2dd5cb6d4950d3e99e",
+      "compatibility_kind_flags_frequency": [
+        0,
+        0,
+        8073216
+      ],
+      "tones": [
+        {
+          "offset": 6949220,
+          "source_hex": "003c000070348f08ff00ff00"
+        }
+      ],
+      "affected_songs": [
+        603
+      ],
+      "affected_voicebanks": [
+        6948692
+      ]
+    }
+  ],
+  "reference_words": [],
+  "current_scalar_data": [],
+  "reference_data": [
+    {
+      "start": 6174804,
+      "end": 6177704,
+      "sha256": "dc47e1862705f206a2010772ecb3ba2af3b84f4a470aeda77751179d5b8df965"
+    },
+    {
+      "start": 8589336,
+      "end": 8595441,
+      "sha256": "4e70c27765e3f31bec48ef3dfb0e1b5ed2d33fe7017be05af77b1540f8554185"
+    },
+    {
+      "start": 19575460,
+      "end": 19576583,
+      "sha256": "32a9ee325a1b86eed63be74e1e2caefb32b075feaa4644ec9dbc9363d1e0d431"
+    }
+  ],
+  "reference_provenance": [
+    {
+      "start": 6174804,
+      "end": 6177704,
+      "kind": "Native fixed-literal SWI12 complete LZ stream",
+      "report": "pcm3-native-resource-proof.json",
+      "report_sha256": "c2f3f31e1b81f6ec018df59fcc7b3f76e0e4a85a2b773119c2c079297abbbdc7"
+    },
+    {
+      "start": 8589336,
+      "end": 8595441,
+      "kind": "Existing strict native BDPCM nonpointer payload proof",
+      "helper": "audio_icon_reference_proof.source_intervals"
+    },
+    {
+      "start": 19575460,
+      "end": 19576583,
+      "kind": "Existing ResourceManager exact native source image interval"
+    }
+  ],
+  "affected_songs": [
+    603
+  ],
+  "affected_voicebanks": [
+    6948692
+  ],
+  "impact": "One native sound effect PCM wave shares a compatible unchanged native donor through its exact observed ToneData+4 field. All other ToneData bytes remain unchanged; song603 may sound different.",
+  "boundary_policy": "Keep the original16-byte WaveData header and at least32 PCM bytes at each end; retire only aligned interior. No cry descriptors, cry samples, source/current images, allocations or previously retired owners are edited."
+}

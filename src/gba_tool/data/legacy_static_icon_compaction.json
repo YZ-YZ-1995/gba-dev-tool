@@ -1,0 +1,484 @@
+{
+  "format": 1,
+  "source_sha256": "54fcca2edaeb359867d7bd3fc5bd88687e84ea069488be1b0a011bb3eefae6cc",
+  "baseline_candidate_sha256": "2d351802e9654f5f30b80bd53d250e89d6eef2a12d6055dd042344529addc7ec",
+  "source_icon_table": 15900704,
+  "baseline_icon_table": 24772608,
+  "animation_change": "Only original first icon frame is retained; second-frame animation is removed.",
+  "rows": [
+    {
+      "offset": 13929452,
+      "species": [
+        421
+      ],
+      "live_species": [
+        421
+      ],
+      "source_sha256": "d2a6398103987a9dd6f071cfdefc70ad3b7fc9de595922220dec2f170a653179",
+      "packed_size": 160,
+      "packed_sha256": "56704cd08b3c43948170003a719910c23adec28b843a3134a7b1934278a25ac6"
+    },
+    {
+      "offset": 13957980,
+      "species": [
+        435
+      ],
+      "live_species": [
+        435
+      ],
+      "source_sha256": "c47ef6a6e9c59916c052ec4fb95c3558695b012037248ff6491e51c8b71b3d97",
+      "packed_size": 176,
+      "packed_sha256": "eca1c36fd2592479bbc28fc0b8b3db4ce2deb88aaffe687787e1c2f58bb0c25b"
+    },
+    {
+      "offset": 17996800,
+      "species": [
+        607
+      ],
+      "live_species": [
+        607
+      ],
+      "source_sha256": "50453875c2ba6e00a47ba9d5a26ecb653a6bd4037c9f0dfb4b5705ee4c9730d2",
+      "packed_size": 176,
+      "packed_sha256": "2adc8147b6fe33d792a6c78058ae03dcbf08ade362f6a32688d36193cb07ba5d"
+    },
+    {
+      "offset": 13951932,
+      "species": [
+        432
+      ],
+      "live_species": [
+        432
+      ],
+      "source_sha256": "6b724689dd9d6be3ac5293785033f051cab8ed234be0379e8359a689e5e96be5",
+      "packed_size": 180,
+      "packed_sha256": "0e9e740d6fd821a7916dbacec51ebd26edf6e562f59af16d3f721ac01e7e5662"
+    },
+    {
+      "offset": 18189312,
+      "species": [
+        795
+      ],
+      "live_species": [
+        795
+      ],
+      "source_sha256": "4f63d8b46e7e1bd0c39a63c4bf4e920e8426c31c87160b2912a7e39ef9418880",
+      "packed_size": 192,
+      "packed_sha256": "a83353bc5608808271eb6b0d12d857f7fed97f7ebefa12b3b185c702d6558e72"
+    },
+    {
+      "offset": 18204672,
+      "species": [
+        810
+      ],
+      "live_species": [
+        810
+      ],
+      "source_sha256": "02aa3dc8a31bfc8b731ee150ebdc0bad0bc994b61b001b6c6133e026942b7af4",
+      "packed_size": 200,
+      "packed_sha256": "e69a07acefdd4acf745a63bd1a951d63b5ff969801f55ad14d126b7c6b73212e"
+    },
+    {
+      "offset": 13925632,
+      "species": [
+        419
+      ],
+      "live_species": [
+        419
+      ],
+      "source_sha256": "5247d9b14e3f9e01c6a63501e3cdf1b081541f68e2651e885bf7630d0520402e",
+      "packed_size": 204,
+      "packed_sha256": "23fb0606789a4f969b109bc3b207d57c607426e97a3c1307936e59a333c15e6d"
+    },
+    {
+      "offset": 18200576,
+      "species": [
+        806
+      ],
+      "live_species": [
+        806
+      ],
+      "source_sha256": "9823322eed65b531a6d40ca6f88a44ad55dd6834c3a7f482f787d02f3b820536",
+      "packed_size": 208,
+      "packed_sha256": "53ba967a73d1af563a6397236fcb1597d79acbc222fabf15068bc1048bd52adf"
+    },
+    {
+      "offset": 13802784,
+      "species": [
+        386
+      ],
+      "live_species": [
+        386
+      ],
+      "source_sha256": "57c591282b5d9b9b9dbffc4e431b8ff0ac6d08238ce495e64a959aed32fd1941",
+      "packed_size": 216,
+      "packed_sha256": "b38ea387858de0e7caf08556f58929cbaf5f7567fb0898d909e09d7c21a9259f"
+    },
+    {
+      "offset": 13822816,
+      "species": [
+        393
+      ],
+      "live_species": [
+        393
+      ],
+      "source_sha256": "d52910157608d6e1243527eb4fd5f4b62d229cdd3f929b1290684339bd6d96cb",
+      "packed_size": 224,
+      "packed_sha256": "01ce2ddad6c96eb14a047b7a7f1aaa8c164b754547327f3119d9ecbe5460d59f"
+    },
+    {
+      "offset": 13871420,
+      "species": [
+        409
+      ],
+      "live_species": [
+        409
+      ],
+      "source_sha256": "ecaf1759f5c98b7b8f8c30bbeb17151824ef4478a08ea09c248691d98ee169ca",
+      "packed_size": 228,
+      "packed_sha256": "9c4fb34a81d3150f7310a6b0fde9b0ef4b8d8c370be2ffb48285fc4700d7bbfb"
+    },
+    {
+      "offset": 10496772,
+      "species": [
+        1071
+      ],
+      "live_species": [
+        1071
+      ],
+      "source_sha256": "7e8c718de10423f9317e70a0e469b642caf1f5dac2b74f5711051fa673ee931e",
+      "packed_size": 256,
+      "packed_sha256": "1538f8200faebddbf7c202ff20768b3ff77ff31700e4781f0147053f8df06d49"
+    },
+    {
+      "offset": 10500884,
+      "species": [
+        1075
+      ],
+      "live_species": [
+        1075
+      ],
+      "source_sha256": "89200c9f0493e8e32d069f01b2145155adf892e6da72d33ccde4f4943d58f8b2",
+      "packed_size": 256,
+      "packed_sha256": "2ad2a0e5190a730e6942dc4297dd7ba54aabb86d2a156f704ac4d400af869a69"
+    },
+    {
+      "offset": 12532020,
+      "species": [
+        1031
+      ],
+      "live_species": [
+        1031
+      ],
+      "source_sha256": "e6d5d4f9a94d34eac0e90fa4ae62e8771519dd99f28d645fde7fef54fe3b9b27",
+      "packed_size": 260,
+      "packed_sha256": "15c95899bd3ed38ac8a46afd027a5a54d22fb29b6358dc26ca4b05c165dc0ec7"
+    },
+    {
+      "offset": 13825664,
+      "species": [
+        394
+      ],
+      "live_species": [
+        394
+      ],
+      "source_sha256": "e481fa45c35c4c4a236ab264ce2b8c27caa186ec66d795133da945a5bc633f9d",
+      "packed_size": 260,
+      "packed_sha256": "ecd423ad9d7e8df0dc59ae6933c68e8bd5009271e4e5fc11f76166a0898de2af"
+    },
+    {
+      "offset": 13865468,
+      "species": [
+        407
+      ],
+      "live_species": [
+        407
+      ],
+      "source_sha256": "465810a4c957c250b0f4f9e7e99fbf12eada5a00721b704a19e13005f37706db",
+      "packed_size": 260,
+      "packed_sha256": "6a0ca882e107133de773b01180d80a69e6384ef63eb663e8e16a77c64e3d8bf8"
+    },
+    {
+      "offset": 18203648,
+      "species": [
+        809
+      ],
+      "live_species": [
+        809
+      ],
+      "source_sha256": "ce6c5bdbeb8e0287c290f33417eb4fa317b3a2d824eae4fc0469e0723b86ec6e",
+      "packed_size": 260,
+      "packed_sha256": "ae02f3c4d28c2f179c1ae2afe9a630b961c19a278a41a0ed5ff00e0529123bdf"
+    },
+    {
+      "offset": 18315264,
+      "species": [
+        942
+      ],
+      "live_species": [
+        942
+      ],
+      "source_sha256": "629f6856333f9f0072169b4af18325e8e1798e3bb45f7d882b52365c1c53f1af",
+      "packed_size": 260,
+      "packed_sha256": "59fb166a4e8494e055bc140ef5cd01d724077e646c9d615c1f796a0ccf6b357e"
+    },
+    {
+      "offset": 13817764,
+      "species": [
+        391
+      ],
+      "live_species": [
+        391
+      ],
+      "source_sha256": "60b07b6267ddbe0f1033fbc99fba881fe46eb59f744d65cf8cef2ea8e3c628c8",
+      "packed_size": 268,
+      "packed_sha256": "0e9ae460e2113ce172e0a7e7ab802dc9e6ba9090d9c36cfeda4e14a6336e91c0"
+    },
+    {
+      "offset": 13851924,
+      "species": [
+        403
+      ],
+      "live_species": [
+        403
+      ],
+      "source_sha256": "329115a1de202ec30e6efcc16ca780c51afd0a21e018b2660b52703206af8edb",
+      "packed_size": 268,
+      "packed_sha256": "8597e097a1cfb55d98a04dfb3aed4670156ad2e6c1be8f99be1be56059ae3d8a"
+    },
+    {
+      "offset": 12501180,
+      "species": [
+        1000
+      ],
+      "live_species": [
+        1000
+      ],
+      "source_sha256": "d0e8435ae1a43d2489379c2326240ead2db5681ae7c11312895eec3fef035f5d",
+      "packed_size": 272,
+      "packed_sha256": "db39f36b1ee0d2db7a3067b80746d7ae6fad8352150101b41903539da27e9487"
+    },
+    {
+      "offset": 13868576,
+      "species": [
+        408
+      ],
+      "live_species": [
+        408
+      ],
+      "source_sha256": "a2839c89b955d9bcb62575de39119eec58f1d189c6321a36559176c3fea872f0",
+      "packed_size": 272,
+      "packed_sha256": "f507ff1e6ac7489f00b9b598a94bc7991414190d7a66056209431429c814f63d"
+    },
+    {
+      "offset": 18325504,
+      "species": [
+        952
+      ],
+      "live_species": [
+        952
+      ],
+      "source_sha256": "f2bc964cd801ec00edbcf7222335cbfa882b4dc246f9f960bbd767dbd0bb1545",
+      "packed_size": 276,
+      "packed_sha256": "cc889d683ae452e37c810180879a7f3d0f225adbb02c457172d0ef5c52bcc8f4"
+    },
+    {
+      "offset": 16082704,
+      "species": [
+        959
+      ],
+      "live_species": [
+        959
+      ],
+      "source_sha256": "07a39efdaa4f2072bd1dd9981ef64969a372ce896949bdfebb6a42a100e492e5",
+      "packed_size": 280,
+      "packed_sha256": "8da6dcd7a0e9883e76d9e970c823fffce1a65bac1560d53d4605db2951f7c5ef"
+    },
+    {
+      "offset": 13854828,
+      "species": [
+        404
+      ],
+      "live_species": [
+        404
+      ],
+      "source_sha256": "a2750e941bcc463006fafc881c229bb735512e57854a9cc4fd0cbfb7997d22ca",
+      "packed_size": 292,
+      "packed_sha256": "3bc52f35c467d7cbce9980ce581c4b2bf964c5837d3bda55174bc5621ea17b31"
+    },
+    {
+      "offset": 18308096,
+      "species": [
+        934
+      ],
+      "live_species": [
+        934
+      ],
+      "source_sha256": "9a0eb56b45726d7edee3d6254baa1f60d8eac4784afaed34d8a4bc66d39cd705",
+      "packed_size": 300,
+      "packed_sha256": "739903e6670c09289d67769fb333f6cd6f9254bd4d3ab4f7618df365ac55d97c"
+    },
+    {
+      "offset": 12509404,
+      "species": [
+        1008
+      ],
+      "live_species": [
+        1008
+      ],
+      "source_sha256": "91aa6823330bd145978ac4e651c31b14511a2be00e5900b25bdd1c303418b095",
+      "packed_size": 308,
+      "packed_sha256": "c93b11036922e6b05d32d15fa21257a5e25a5a505c39750907c85c6104d21eb6"
+    },
+    {
+      "offset": 16083744,
+      "species": [
+        874
+      ],
+      "live_species": [
+        546,
+        874,
+        875,
+        876,
+        877,
+        878,
+        879,
+        880,
+        881,
+        882,
+        883,
+        884,
+        885,
+        886,
+        887,
+        888,
+        889,
+        890
+      ],
+      "source_sha256": "cb7fc7c853037712619e582d80cc490d8b078fe3c36a69a732f03c59968363df",
+      "packed_size": 312,
+      "packed_sha256": "99fb354aa87856edd38ef4ffe736a8cae625ee8abf1e9e6be0d13d01687cf348"
+    },
+    {
+      "offset": 13842372,
+      "species": [
+        400
+      ],
+      "live_species": [
+        400
+      ],
+      "source_sha256": "2e0cbb4259e0fcbbf9b4d532587d7b1a96c2c34ed14e6a03614f0ecf322cb56f",
+      "packed_size": 316,
+      "packed_sha256": "03a53fb02ff080f997a1e29274486da9b613c6ce86eb810abfc879469a64ba92"
+    },
+    {
+      "offset": 12556692,
+      "species": [
+        1055
+      ],
+      "live_species": [
+        1055
+      ],
+      "source_sha256": "2913a9aaad9b8cd0625aedfa32bf367d0d3f05a2e1aeffa887d6409b10346b82",
+      "packed_size": 324,
+      "packed_sha256": "16735ac6d4b447e27c195fd575af048b9bd0568668731335348ff076f42ebfdf"
+    },
+    {
+      "offset": 12557720,
+      "species": [
+        1056
+      ],
+      "live_species": [
+        1056
+      ],
+      "source_sha256": "0a627de33e252ccd1508cf2624506105e1abd2981f2fd829575dc5702d3eef8c",
+      "packed_size": 328,
+      "packed_sha256": "0cd59570e09c39edd97b2d898840f00b1621f07b7bb597b00dd9e2921152fec1"
+    },
+    {
+      "offset": 12543328,
+      "species": [
+        1042
+      ],
+      "live_species": [
+        1042
+      ],
+      "source_sha256": "4b8902207842e332facf67307955787c2b9879cf5a8b74020ceb891cdf483404",
+      "packed_size": 332,
+      "packed_sha256": "c2ba814d70b0c9f8e9621e7e4fa25476d1c4a001f7c98506687879cc2ec03b73"
+    },
+    {
+      "offset": 12544356,
+      "species": [
+        1043
+      ],
+      "live_species": [
+        1043
+      ],
+      "source_sha256": "5a370845b8ce6302d866477e8c7c5da94919407cd96a3681f56dc3134cce9db7",
+      "packed_size": 332,
+      "packed_sha256": "39a96a87ef38a1ed460c3c128071eb73e4cd255a06cc395a86f733a89facd2a4"
+    },
+    {
+      "offset": 13862508,
+      "species": [
+        406
+      ],
+      "live_species": [
+        406
+      ],
+      "source_sha256": "6e684ddbf1cb44e515952133a7e6a741aae746567db1d1fa0bf42f45235f93aa",
+      "packed_size": 332,
+      "packed_sha256": "0646fb2c865a05d8dfb392af4565a70b57589d1658a6985fa29a8b80e36d38a0"
+    },
+    {
+      "offset": 12133244,
+      "species": [
+        990
+      ],
+      "live_species": [
+        990
+      ],
+      "source_sha256": "87be178808f72ae2a7e54bc827d50292e92c4d5aeb361f32c1f39e3c1c7aad9e",
+      "packed_size": 340,
+      "packed_sha256": "4db1a9e3c71ca8447aa6fe8f76217c54cd04fa0ab087bf5b43992beb641c1962"
+    },
+    {
+      "offset": 21607136,
+      "species": [
+        1069
+      ],
+      "live_species": [
+        1069
+      ],
+      "source_sha256": "c152ebea442f378f7df713ecf014089411e93bbd8ac6ef950a7f1cda813e4120",
+      "packed_size": 344,
+      "packed_sha256": "db532247bc2a9e0aed0e2f9600dc70225d5f4dec0067c54230add4043f981e22"
+    },
+    {
+      "offset": 18321408,
+      "species": [
+        948
+      ],
+      "live_species": [
+        948
+      ],
+      "source_sha256": "6cf5d55d534f4f0e0aa5637314e7ad2e2cb48833def02f85b1391f9ca4747e49",
+      "packed_size": 352,
+      "packed_sha256": "6e9b624b179fc5db8bafcc76ca20d80dc52245392c518e2e20b952327978e605"
+    },
+    {
+      "offset": 12507348,
+      "species": [
+        1006
+      ],
+      "live_species": [
+        1006
+      ],
+      "source_sha256": "4b6664641b1584ad38412610fd6c0a1880faa1820220814d1c6e490617a4b803",
+      "packed_size": 360,
+      "packed_sha256": "5dc97bbcdf99d3b02b0e36257d71f2bf9d003fd86eb7df23d31e33b3dc61e813"
+    }
+  ],
+  "recovered_bytes": 28728
+}

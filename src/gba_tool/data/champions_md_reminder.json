@@ -1,0 +1,23 @@
+[
+  {"native_id":317,"national":352,"name":"变隐龙","slug":"kecleon","source_line":5790,"pairs":[[25,"百万吨重踢"],[34,"泰山压顶"],[91,"挖洞"],[203,"挺住"],[282,"拍落"],[332,"燕返"],[438,"强力鞭打"],[451,"充电光束"],[623,"迎头一击"],[876,"鳞射"]]},
+  {"native_id":334,"national":330,"name":"沙漠蜻蜓","slug":"flygon","source_line":5369,"pairs":[[38,"舍身冲撞"],[314,"空气利刃"],[332,"燕返"],[355,"羽栖"],[366,"顺风"],[410,"真空波"],[522,"虫之抵抗"]]},
+  {"native_id":352,"national":326,"name":"噗噗猪","slug":"grumpig","source_line":5282,"pairs":[[95,"催眠术"]]},
+  {"native_id":379,"national":336,"name":"饭匙蛇","slug":"seviper","source_line":5603,"pairs":[[438,"强力鞭打"],[876,"鳞射"]]},
+  {"native_id":380,"national":335,"name":"猫鼬斩","slug":"zangoose","source_line":5521,"pairs":[[252,"击掌奇袭"],[415,"掉包"],[644,"嚣张"]]},
+  {"native_id":401,"national":377,"name":"雷吉洛克","slug":"regirock","source_line":6265,"pairs":[[68,"双倍奉还"],[244,"自我暗示"]]},
+  {"native_id":402,"national":378,"name":"雷吉艾斯","slug":"regice","source_line":6328,"pairs":[[243,"镜面反射"],[244,"自我暗示"]]},
+  {"native_id":403,"national":379,"name":"雷吉斯奇鲁","slug":"registeel","source_line":6384,"pairs":[[244,"自我暗示"],[368,"金属爆炸"]]},
+  {"native_id":407,"national":380,"name":"拉帝亚斯","slug":"latias","source_line":6446,"pairs":[[38,"舍身冲撞"],[46,"吼叫"],[244,"自我暗示"],[314,"空气利刃"],[332,"燕返"],[352,"水之波动"],[451,"充电光束"]]},
+  {"native_id":408,"national":381,"name":"拉帝欧斯","slug":"latios","source_line":6531,"pairs":[[38,"舍身冲撞"],[46,"吼叫"],[244,"自我暗示"],[273,"祈愿"],[314,"空气利刃"],[332,"燕返"],[352,"水之波动"],[451,"充电光束"]]},
+  {"native_id":527,"national":474,"name":"多边兽Z","slug":"porygonz","source_line":8114,"pairs":[[109,"奇异之光"],[120,"自爆"],[319,"金属音"],[521,"伏特替换"]]},
+  {"native_id":539,"national":486,"name":"雷吉奇卡斯","slug":"regigigas","source_line":8704,"pairs":[[244,"自我暗示"]]},
+  {"native_id":668,"national":615,"name":"几何雪花","slug":"cryogonal","source_line":10519,"pairs":[[153,"大爆炸"],[524,"冰息"],[657,"极光幕"]]},
+  {"native_id":692,"national":639,"name":"代拉基翁","slug":"terrakion","source_line":10963,"pairs":[[457,"双刃头锤"]]},
+  {"native_id":693,"national":640,"name":"毕力吉翁","slug":"virizion","source_line":11020,"pairs":[[235,"光合作用"],[532,"木角"]]},
+  {"native_id":1011,"national":658,"name":"甲贺忍蛙","slug":"greninja","source_line":11247,"pairs":[[14,"剑舞"],[68,"双倍奉还"],[91,"挖洞"],[189,"掷泥"],[203,"挺住"],[270,"帮助"],[280,"劈瓦"],[311,"气象球"],[332,"燕返"],[341,"泥巴射击"],[415,"掉包"],[479,"击落"],[482,"污泥波"],[490,"下盘踢"],[664,"水流裂破"],[883,"爬击"],[889,"快速折返"],[970,"雪景"],[972,"起草"],[973,"泼冷水"],[1005,"快手还击"]]},
+  {"native_id":1038,"national":894,"name":"雷吉艾勒奇","slug":"regieleki","source_line":16113,"pairs":[[219,"神秘守护"]]},
+  {"native_id":1039,"national":895,"name":"雷吉铎拉戈","slug":"regidrago","source_line":16160,"pairs":[[219,"神秘守护"]]},
+  {"native_id":1239,"national":945,"name":"涂标客","slug":"grafaiai","source_line":17077,"pairs":[[44,"咬住"],[390,"毒菱"]]},
+  {"native_id":1271,"national":977,"name":"吃吼霸","slug":"dondozo","source_line":17863,"pairs":[[231,"铁尾"]]},
+  {"native_id":1272,"national":978,"name":"米立龙","slug":"tatsugiri","source_line":17907,"pairs":[[890,"三旋击"]]}
+]

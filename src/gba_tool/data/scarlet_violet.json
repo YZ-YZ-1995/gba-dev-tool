@@ -1,0 +1,1711 @@
+{
+  "format": "gba-reference-pack-1",
+  "generation": 9,
+  "source": {
+    "repository": "https://github.com/rh-hideout/pokeemerald-expansion",
+    "commit": "201cbf9668b92cf66eabff8ba31aeef5314f6a1a",
+    "retrieved": "2026-11-15",
+    "species_path": "src/data/pokemon/species_info/gen_9_families.h",
+    "moves_path": "src/data/moves_info.h",
+    "abilities_path": "src/data/abilities.h",
+    "items_path": "src/data/items.h",
+    "items_constants_path": "include/constants/items.h"
+  },
+  "notes": [
+    "本包是固定提交的只读事实资料，不是可执行脚本、ROM 布局或写入授权。",
+    "全国图鉴号、源码枚举号都只是参考编号，绝不能当作本 ROM 的内部物种/技能/特性/道具编号。",
+    "新叶喵、水波刀、土食、锋锐、洁净之盐及御三家使用通行中文名；其余部分中文名为资料译文，不代表官方译名或本 ROM 现有文本。",
+    "上游新版类型枚举从 TYPE_NONE=0 起；本 ROM 的类型编号按真实 ROM 物种记录复核后另行映射。",
+    "本引擎每类只开放一个经原生路径核实的新编号：物种1200、技能938、特性342、道具800；资料包可以登记多只宝可梦/多条进化链，但同一项目一次只能写入其中一个新物种。",
+    "未标明 supported 的效果、特性和道具携带效果都不具备目标引擎原生实现，名称与描述不构成效果实现。",
+    "固定来源未登记商店、掉落、剧情赠送等获取方式，本包不猜测；目标引擎唯一已核实的写入路径是野生宝可梦携带道具字段。"
+  ],
+  "species": [
+    {
+      "key": "sprigatito",
+      "name": "新叶喵",
+      "english_name": "Sprigatito",
+      "national_dex": 906,
+      "source_symbol": "SPECIES_SPRIGATITO",
+      "fields": {
+        "stats": [
+          40,
+          61,
+          54,
+          65,
+          45,
+          45
+        ],
+        "catch_rate": 45,
+        "exp_yield": 62,
+        "ev_yield": 64,
+        "gender_ratio": 31,
+        "egg_cycles": 20,
+        "friendship": 50,
+        "growth": 3,
+        "egg_groups": [
+          5,
+          7
+        ]
+      },
+      "type_names": [
+        "GRASS",
+        "GRASS"
+      ],
+      "ability_names": [
+        "茂盛",
+        null,
+        "变幻自如"
+      ],
+      "evolution_reference": {
+        "method": "EVO_LEVEL",
+        "level": 16,
+        "target_key": "floragato",
+        "target_symbol": "SPECIES_FLORAGATO",
+        "target_national_dex": 907
+      },
+      "notes": [
+        "全国图鉴编号906是参考编号，不能直接用作本ROM内部种族编号。",
+        "第二普通特性为空时，在本ROM三特性表中重复第一特性。",
+        "本包不含精灵图、图标、叫声或图鉴原文；新增时先继承模板资源和已存在的图鉴关联。",
+        "进化目标蒂蕾喵若尚未在同一项目中建立，不自动写入进化表。",
+        "新增后的进化、升级招式和机器/教学兼容表清空；本包没有提供朱紫学习表。",
+        "复用本ROM变幻自如不保证其触发次数已符合第九世代规则。"
+      ]
+    },
+    {
+      "key": "floragato",
+      "name": "蒂蕾喵",
+      "english_name": "Floragato",
+      "national_dex": 907,
+      "source_symbol": "SPECIES_FLORAGATO",
+      "fields": {
+        "stats": [
+          61,
+          80,
+          63,
+          83,
+          60,
+          63
+        ],
+        "catch_rate": 45,
+        "exp_yield": 144,
+        "ev_yield": 128,
+        "gender_ratio": 31,
+        "egg_cycles": 20,
+        "friendship": 50,
+        "growth": 3,
+        "egg_groups": [
+          5,
+          7
+        ]
+      },
+      "type_names": [
+        "GRASS",
+        "GRASS"
+      ],
+      "ability_names": [
+        "茂盛",
+        null,
+        "变幻自如"
+      ],
+      "evolution_reference": {
+        "method": "EVO_LEVEL",
+        "level": 36,
+        "target_key": "meowscarada",
+        "target_symbol": "SPECIES_MEOWSCARADA",
+        "target_national_dex": 908
+      },
+      "notes": [
+        "evYield_Speed=2 对应本 ROM ev_yield 的速度位 128。",
+        "进化目标魔幻假面喵未建立时不会写入进化表。"
+      ]
+    },
+    {
+      "key": "meowscarada",
+      "name": "魔幻假面喵",
+      "english_name": "Meowscarada",
+      "national_dex": 908,
+      "source_symbol": "SPECIES_MEOWSCARADA",
+      "fields": {
+        "stats": [
+          76,
+          110,
+          70,
+          123,
+          81,
+          70
+        ],
+        "catch_rate": 45,
+        "exp_yield": 255,
+        "ev_yield": 192,
+        "gender_ratio": 31,
+        "egg_cycles": 20,
+        "friendship": 50,
+        "growth": 3,
+        "egg_groups": [
+          5,
+          7
+        ]
+      },
+      "type_names": [
+        "GRASS",
+        "DARK"
+      ],
+      "ability_names": [
+        "茂盛",
+        null,
+        "变幻自如"
+      ],
+      "source_exp_yield": 265,
+      "evolution_reference": null,
+      "notes": [
+        "最终进化形态，没有后续进化条件。",
+        "第二属性恶对应本 ROM 类型 17。",
+        "源数据 expYield=265 超过本 ROM 单字节字段上限 255；fields.exp_yield 按上限记录，source_exp_yield 保留原值。"
+      ]
+    },
+    {
+      "key": "fuecoco",
+      "name": "呆火鳄",
+      "english_name": "Fuecoco",
+      "national_dex": 909,
+      "source_symbol": "SPECIES_FUECOCO",
+      "fields": {
+        "stats": [
+          67,
+          45,
+          59,
+          36,
+          63,
+          40
+        ],
+        "catch_rate": 45,
+        "exp_yield": 62,
+        "ev_yield": 1,
+        "gender_ratio": 31,
+        "egg_cycles": 20,
+        "friendship": 50,
+        "growth": 3,
+        "egg_groups": [
+          5,
+          5
+        ]
+      },
+      "type_names": [
+        "FIRE",
+        "FIRE"
+      ],
+      "ability_names": [
+        "猛火",
+        null,
+        "纯朴"
+      ],
+      "evolution_reference": {
+        "method": "EVO_LEVEL",
+        "level": 16,
+        "target_key": "crocalor",
+        "target_symbol": "SPECIES_CROCALOR",
+        "target_national_dex": 910
+      },
+      "notes": [
+        "上游 eggGroups 只有 EGG_GROUP_FIELD，本 ROM 双蛋群字段按 [5,5] 重复。",
+        "evYield_HP=1 对应本 ROM ev_yield 的 HP 位 1。"
+      ]
+    },
+    {
+      "key": "crocalor",
+      "name": "炙烫鳄",
+      "english_name": "Crocalor",
+      "national_dex": 910,
+      "source_symbol": "SPECIES_CROCALOR",
+      "fields": {
+        "stats": [
+          81,
+          55,
+          78,
+          49,
+          90,
+          58
+        ],
+        "catch_rate": 45,
+        "exp_yield": 144,
+        "ev_yield": 512,
+        "gender_ratio": 31,
+        "egg_cycles": 20,
+        "friendship": 50,
+        "growth": 3,
+        "egg_groups": [
+          5,
+          5
+        ]
+      },
+      "type_names": [
+        "FIRE",
+        "FIRE"
+      ],
+      "ability_names": [
+        "猛火",
+        null,
+        "纯朴"
+      ],
+      "evolution_reference": {
+        "method": "EVO_LEVEL",
+        "level": 36,
+        "target_key": "skeledirge",
+        "target_symbol": "SPECIES_SKELEDIRGE",
+        "target_national_dex": 911
+      },
+      "notes": [
+        "evYield_SpAttack=2 对应本 ROM ev_yield 的特攻位 512。"
+      ]
+    },
+    {
+      "key": "skeledirge",
+      "name": "骨纹巨声鳄",
+      "english_name": "Skeledirge",
+      "national_dex": 911,
+      "source_symbol": "SPECIES_SKELEDIRGE",
+      "fields": {
+        "stats": [
+          104,
+          75,
+          100,
+          66,
+          110,
+          75
+        ],
+        "catch_rate": 45,
+        "exp_yield": 255,
+        "ev_yield": 768,
+        "gender_ratio": 31,
+        "egg_cycles": 20,
+        "friendship": 50,
+        "growth": 3,
+        "egg_groups": [
+          5,
+          5
+        ]
+      },
+      "type_names": [
+        "FIRE",
+        "GHOST"
+      ],
+      "ability_names": [
+        "猛火",
+        null,
+        "纯朴"
+      ],
+      "source_exp_yield": 265,
+      "evolution_reference": null,
+      "notes": [
+        "最终进化形态。",
+        "第二属性幽灵对应本 ROM 类型 7。",
+        "源数据 expYield=265 超过本 ROM 单字节字段上限 255；fields.exp_yield 按上限记录，source_exp_yield 保留原值。"
+      ]
+    },
+    {
+      "key": "quaxly",
+      "name": "润水鸭",
+      "english_name": "Quaxly",
+      "national_dex": 912,
+      "source_symbol": "SPECIES_QUAXLY",
+      "fields": {
+        "stats": [
+          55,
+          65,
+          45,
+          50,
+          50,
+          45
+        ],
+        "catch_rate": 45,
+        "exp_yield": 62,
+        "ev_yield": 4,
+        "gender_ratio": 31,
+        "egg_cycles": 20,
+        "friendship": 50,
+        "growth": 3,
+        "egg_groups": [
+          4,
+          2
+        ]
+      },
+      "type_names": [
+        "WATER",
+        "WATER"
+      ],
+      "ability_names": [
+        "激流",
+        null,
+        "自信过度"
+      ],
+      "evolution_reference": {
+        "method": "EVO_LEVEL",
+        "level": 16,
+        "target_key": "quaxwell",
+        "target_symbol": "SPECIES_QUAXWELL",
+        "target_national_dex": 913
+      },
+      "notes": [
+        "蛋群 EGG_GROUP_FLYING/EGG_GROUP_WATER_1 对应本 ROM [4,2]。",
+        "evYield_Attack=1 对应本 ROM ev_yield 的攻击位 4。"
+      ]
+    },
+    {
+      "key": "quaxwell",
+      "name": "涌跃鸭",
+      "english_name": "Quaxwell",
+      "national_dex": 913,
+      "source_symbol": "SPECIES_QUAXWELL",
+      "fields": {
+        "stats": [
+          70,
+          85,
+          65,
+          65,
+          65,
+          60
+        ],
+        "catch_rate": 45,
+        "exp_yield": 144,
+        "ev_yield": 8,
+        "gender_ratio": 31,
+        "egg_cycles": 20,
+        "friendship": 50,
+        "growth": 3,
+        "egg_groups": [
+          4,
+          2
+        ]
+      },
+      "type_names": [
+        "WATER",
+        "WATER"
+      ],
+      "ability_names": [
+        "激流",
+        null,
+        "自信过度"
+      ],
+      "evolution_reference": {
+        "method": "EVO_LEVEL",
+        "level": 36,
+        "target_key": "quaquaval",
+        "target_symbol": "SPECIES_QUAQUAVAL",
+        "target_national_dex": 914
+      },
+      "notes": [
+        "evYield_Attack=2 对应本 ROM ev_yield 的攻击位 8。"
+      ]
+    },
+    {
+      "key": "quaquaval",
+      "name": "狂欢浪舞鸭",
+      "english_name": "Quaquaval",
+      "national_dex": 914,
+      "source_symbol": "SPECIES_QUAQUAVAL",
+      "fields": {
+        "stats": [
+          85,
+          120,
+          80,
+          85,
+          85,
+          75
+        ],
+        "catch_rate": 45,
+        "exp_yield": 255,
+        "ev_yield": 12,
+        "gender_ratio": 31,
+        "egg_cycles": 20,
+        "friendship": 50,
+        "growth": 3,
+        "egg_groups": [
+          4,
+          2
+        ]
+      },
+      "type_names": [
+        "WATER",
+        "FIGHTING"
+      ],
+      "ability_names": [
+        "激流",
+        null,
+        "自信过度"
+      ],
+      "source_exp_yield": 265,
+      "evolution_reference": null,
+      "notes": [
+        "最终进化形态。",
+        "第二属性格斗对应本 ROM 类型 1。",
+        "源数据 expYield=265 超过本 ROM 单字节字段上限 255；fields.exp_yield 按上限记录，source_exp_yield 保留原值。"
+      ]
+    },
+    {
+      "key": "pawmi",
+      "name": "布拨",
+      "english_name": "Pawmi",
+      "national_dex": 921,
+      "source_symbol": "SPECIES_PAWMI",
+      "fields": {
+        "stats": [
+          45,
+          50,
+          20,
+          60,
+          40,
+          25
+        ],
+        "catch_rate": 190,
+        "exp_yield": 48,
+        "ev_yield": 64,
+        "gender_ratio": 127,
+        "egg_cycles": 15,
+        "friendship": 50,
+        "growth": 0,
+        "egg_groups": [
+          5,
+          5
+        ]
+      },
+      "source_friendship": "STANDARD_FRIENDSHIP",
+      "type_names": [
+        "ELECTRIC",
+        "ELECTRIC"
+      ],
+      "ability_names": [
+        "静电",
+        "自然回复",
+        "铁拳"
+      ],
+      "evolution_reference": {
+        "method": "EVO_LEVEL",
+        "target_symbol": "SPECIES_PAWMO",
+        "target_national_dex": 922,
+        "level": 18,
+        "target_key": "pawmo"
+      },
+      "notes": [
+        "全国图鉴编号921是参考编号，不能直接用作本ROM内部种族编号。",
+        "特性按中文名称在本 ROM 特性目录解析，不使用上游枚举编号。",
+        "本包不含精灵图、图标、叫声或图鉴原文；新增时先继承模板资源和已存在的图鉴关联。",
+        "新增后的升级招式和机器/教学兼容表清空；本包没有提供朱紫学习表。"
+      ]
+    },
+    {
+      "key": "pawmo",
+      "name": "布土拨",
+      "english_name": "Pawmo",
+      "national_dex": 922,
+      "source_symbol": "SPECIES_PAWMO",
+      "fields": {
+        "stats": [
+          60,
+          75,
+          40,
+          85,
+          50,
+          40
+        ],
+        "catch_rate": 80,
+        "exp_yield": 123,
+        "ev_yield": 128,
+        "gender_ratio": 127,
+        "egg_cycles": 15,
+        "friendship": 50,
+        "growth": 0,
+        "egg_groups": [
+          5,
+          5
+        ]
+      },
+      "source_friendship": "STANDARD_FRIENDSHIP",
+      "type_names": [
+        "ELECTRIC",
+        "FIGHTING"
+      ],
+      "ability_names": [
+        "蓄电",
+        "自然回复",
+        "铁拳"
+      ],
+      "evolution_reference": {
+        "method": "EVO_LEVEL",
+        "target_symbol": "SPECIES_PAWMOT",
+        "target_national_dex": 923,
+        "level": 0,
+        "target_key": "pawmot",
+        "conditions": [
+          "IF_MIN_OVERWORLD_STEPS(1000)"
+        ]
+      },
+      "notes": [
+        "全国图鉴编号922是参考编号，不能直接用作本ROM内部种族编号。",
+        "该进化方式的触发条件在本 ROM 未核实，只作为只读资料，不写入进化表。",
+        "特性按中文名称在本 ROM 特性目录解析，不使用上游枚举编号。",
+        "本包不含精灵图、图标、叫声或图鉴原文；新增时先继承模板资源和已存在的图鉴关联。",
+        "新增后的升级招式和机器/教学兼容表清空；本包没有提供朱紫学习表。"
+      ]
+    },
+    {
+      "key": "pawmot",
+      "name": "巴布土拨",
+      "english_name": "Pawmot",
+      "national_dex": 923,
+      "source_symbol": "SPECIES_PAWMOT",
+      "fields": {
+        "stats": [
+          70,
+          115,
+          70,
+          105,
+          70,
+          60
+        ],
+        "catch_rate": 45,
+        "exp_yield": 245,
+        "ev_yield": 12,
+        "gender_ratio": 127,
+        "egg_cycles": 15,
+        "friendship": 50,
+        "growth": 0,
+        "egg_groups": [
+          5,
+          5
+        ]
+      },
+      "source_friendship": "STANDARD_FRIENDSHIP",
+      "type_names": [
+        "ELECTRIC",
+        "FIGHTING"
+      ],
+      "ability_names": [
+        "蓄电",
+        "自然回复",
+        "铁拳"
+      ],
+      "evolution_reference": null,
+      "notes": [
+        "全国图鉴编号923是参考编号，不能直接用作本ROM内部种族编号。",
+        "最终形态或来源未提供进化条件。",
+        "特性按中文名称在本 ROM 特性目录解析，不使用上游枚举编号。",
+        "本包不含精灵图、图标、叫声或图鉴原文；新增时先继承模板资源和已存在的图鉴关联。",
+        "新增后的升级招式和机器/教学兼容表清空；本包没有提供朱紫学习表。"
+      ]
+    },
+    {
+      "key": "tandemaus",
+      "name": "一对鼠",
+      "english_name": "Tandemaus",
+      "national_dex": 924,
+      "source_symbol": "SPECIES_TANDEMAUS",
+      "fields": {
+        "stats": [
+          50,
+          50,
+          45,
+          75,
+          40,
+          45
+        ],
+        "catch_rate": 150,
+        "exp_yield": 61,
+        "ev_yield": 64,
+        "gender_ratio": 255,
+        "egg_cycles": 10,
+        "friendship": 50,
+        "growth": 4,
+        "egg_groups": [
+          5,
+          6
+        ]
+      },
+      "source_friendship": "STANDARD_FRIENDSHIP",
+      "type_names": [
+        "NORMAL",
+        "NORMAL"
+      ],
+      "ability_names": [
+        "逃跑",
+        "捡拾",
+        "我行我素"
+      ],
+      "evolution_reference": {
+        "method": "EVO_LEVEL_BATTLE_ONLY",
+        "target_symbol": "SPECIES_MAUSHOLD_FOUR",
+        "target_national_dex": 925,
+        "level": 25,
+        "target_key": "maushold",
+        "conditions": [
+          "IF_PID_MODULO_100_GT(0)"
+        ]
+      },
+      "notes": [
+        "全国图鉴编号924是参考编号，不能直接用作本ROM内部种族编号。",
+        "该进化方式的触发条件在本 ROM 未核实，只作为只读资料，不写入进化表。",
+        "特性按中文名称在本 ROM 特性目录解析，不使用上游枚举编号。",
+        "本包不含精灵图、图标、叫声或图鉴原文；新增时先继承模板资源和已存在的图鉴关联。",
+        "新增后的升级招式和机器/教学兼容表清空；本包没有提供朱紫学习表。"
+      ]
+    },
+    {
+      "key": "maushold",
+      "name": "一家鼠",
+      "english_name": "Maushold",
+      "national_dex": 925,
+      "source_symbol": "SPECIES_MAUSHOLD_FOUR",
+      "fields": {
+        "stats": [
+          74,
+          75,
+          70,
+          111,
+          65,
+          75
+        ],
+        "catch_rate": 75,
+        "exp_yield": 165,
+        "ev_yield": 128,
+        "gender_ratio": 255,
+        "egg_cycles": 10,
+        "friendship": 50,
+        "growth": 4,
+        "egg_groups": [
+          5,
+          6
+        ]
+      },
+      "source_friendship": "STANDARD_FRIENDSHIP",
+      "type_names": [
+        "NORMAL",
+        "NORMAL"
+      ],
+      "ability_names": [
+        "友情防守",
+        "颊囊",
+        "技术高手"
+      ],
+      "evolution_reference": null,
+      "notes": [
+        "全国图鉴编号925是参考编号，不能直接用作本ROM内部种族编号。",
+        "最终形态或来源未提供进化条件。",
+        "特性按中文名称在本 ROM 特性目录解析，不使用上游枚举编号。",
+        "本包不含精灵图、图标、叫声或图鉴原文；新增时先继承模板资源和已存在的图鉴关联。",
+        "新增后的升级招式和机器/教学兼容表清空；本包没有提供朱紫学习表。"
+      ]
+    },
+    {
+      "key": "smoliv",
+      "name": "迷你芙",
+      "english_name": "Smoliv",
+      "national_dex": 928,
+      "source_symbol": "SPECIES_SMOLIV",
+      "fields": {
+        "stats": [
+          41,
+          35,
+          45,
+          30,
+          58,
+          51
+        ],
+        "catch_rate": 255,
+        "exp_yield": 52,
+        "ev_yield": 256,
+        "gender_ratio": 127,
+        "egg_cycles": 20,
+        "friendship": 50,
+        "growth": 3,
+        "egg_groups": [
+          7,
+          7
+        ]
+      },
+      "source_friendship": "STANDARD_FRIENDSHIP",
+      "type_names": [
+        "GRASS",
+        "NORMAL"
+      ],
+      "ability_names": [
+        "早起",
+        null,
+        "收获"
+      ],
+      "evolution_reference": {
+        "method": "EVO_LEVEL",
+        "target_symbol": "SPECIES_DOLLIV",
+        "target_national_dex": 929,
+        "level": 25,
+        "target_key": "dolliv"
+      },
+      "notes": [
+        "全国图鉴编号928是参考编号，不能直接用作本ROM内部种族编号。",
+        "特性按中文名称在本 ROM 特性目录解析，不使用上游枚举编号。",
+        "本包不含精灵图、图标、叫声或图鉴原文；新增时先继承模板资源和已存在的图鉴关联。",
+        "新增后的升级招式和机器/教学兼容表清空；本包没有提供朱紫学习表。",
+        "第二普通特性为空时，在本ROM三特性表中重复第一特性。"
+      ]
+    },
+    {
+      "key": "dolliv",
+      "name": "奥利纽",
+      "english_name": "Dolliv",
+      "national_dex": 929,
+      "source_symbol": "SPECIES_DOLLIV",
+      "fields": {
+        "stats": [
+          52,
+          53,
+          60,
+          33,
+          78,
+          78
+        ],
+        "catch_rate": 120,
+        "exp_yield": 124,
+        "ev_yield": 512,
+        "gender_ratio": 127,
+        "egg_cycles": 20,
+        "friendship": 50,
+        "growth": 3,
+        "egg_groups": [
+          7,
+          7
+        ]
+      },
+      "source_friendship": "STANDARD_FRIENDSHIP",
+      "type_names": [
+        "GRASS",
+        "NORMAL"
+      ],
+      "ability_names": [
+        "早起",
+        null,
+        "收获"
+      ],
+      "evolution_reference": {
+        "method": "EVO_LEVEL",
+        "target_symbol": "SPECIES_ARBOLIVA",
+        "target_national_dex": 930,
+        "level": 35
+      },
+      "notes": [
+        "全国图鉴编号929是参考编号，不能直接用作本ROM内部种族编号。",
+        "特性按中文名称在本 ROM 特性目录解析，不使用上游枚举编号。",
+        "本包不含精灵图、图标、叫声或图鉴原文；新增时先继承模板资源和已存在的图鉴关联。",
+        "新增后的升级招式和机器/教学兼容表清空；本包没有提供朱紫学习表。",
+        "第二普通特性为空时，在本ROM三特性表中重复第一特性。"
+      ]
+    },
+    {
+      "key": "squawkabilly",
+      "name": "怒鹦哥",
+      "english_name": "Squawkabilly",
+      "national_dex": 931,
+      "source_symbol": "SPECIES_SQUAWKABILLY_GREEN",
+      "fields": {
+        "stats": [
+          82,
+          96,
+          51,
+          92,
+          45,
+          51
+        ],
+        "catch_rate": 190,
+        "exp_yield": 146,
+        "ev_yield": 4,
+        "gender_ratio": 127,
+        "egg_cycles": 15,
+        "friendship": 50,
+        "growth": 1,
+        "egg_groups": [
+          4,
+          4
+        ]
+      },
+      "source_friendship": "STANDARD_FRIENDSHIP",
+      "type_names": [
+        "NORMAL",
+        "FLYING"
+      ],
+      "ability_names": [
+        "威吓",
+        "活力",
+        "毅力"
+      ],
+      "evolution_reference": null,
+      "notes": [
+        "全国图鉴编号931是参考编号，不能直接用作本ROM内部种族编号。",
+        "最终形态或来源未提供进化条件。",
+        "特性按中文名称在本 ROM 特性目录解析，不使用上游枚举编号。",
+        "本包不含精灵图、图标、叫声或图鉴原文；新增时先继承模板资源和已存在的图鉴关联。",
+        "新增后的升级招式和机器/教学兼容表清空；本包没有提供朱紫学习表。"
+      ]
+    },
+    {
+      "key": "tadbulb",
+      "name": "光蚪仔",
+      "english_name": "Tadbulb",
+      "national_dex": 938,
+      "source_symbol": "SPECIES_TADBULB",
+      "fields": {
+        "stats": [
+          61,
+          31,
+          41,
+          45,
+          59,
+          35
+        ],
+        "catch_rate": 190,
+        "exp_yield": 54,
+        "ev_yield": 1,
+        "gender_ratio": 127,
+        "egg_cycles": 20,
+        "friendship": 50,
+        "growth": 0,
+        "egg_groups": [
+          2,
+          2
+        ]
+      },
+      "source_friendship": "STANDARD_FRIENDSHIP",
+      "type_names": [
+        "ELECTRIC",
+        "ELECTRIC"
+      ],
+      "ability_names": [
+        "我行我素",
+        "静电",
+        "湿气"
+      ],
+      "evolution_reference": {
+        "method": "EVO_ITEM",
+        "target_symbol": "SPECIES_BELLIBOLT",
+        "target_national_dex": 939,
+        "item": "雷之石"
+      },
+      "notes": [
+        "全国图鉴编号938是参考编号，不能直接用作本ROM内部种族编号。",
+        "该进化方式的触发条件在本 ROM 未核实，只作为只读资料，不写入进化表。",
+        "特性按中文名称在本 ROM 特性目录解析，不使用上游枚举编号。",
+        "本包不含精灵图、图标、叫声或图鉴原文；新增时先继承模板资源和已存在的图鉴关联。",
+        "新增后的升级招式和机器/教学兼容表清空；本包没有提供朱紫学习表。"
+      ]
+    },
+    {
+      "key": "rabsca",
+      "name": "虫甲圣",
+      "english_name": "Rabsca",
+      "national_dex": 954,
+      "source_symbol": "SPECIES_RABSCA",
+      "fields": {
+        "stats": [
+          75,
+          50,
+          85,
+          45,
+          115,
+          100
+        ],
+        "catch_rate": 45,
+        "exp_yield": 165,
+        "ev_yield": 512,
+        "gender_ratio": 127,
+        "egg_cycles": 20,
+        "friendship": 50,
+        "growth": 4,
+        "egg_groups": [
+          3,
+          3
+        ]
+      },
+      "source_friendship": "STANDARD_FRIENDSHIP",
+      "type_names": [
+        "BUG",
+        "PSYCHIC"
+      ],
+      "ability_names": [
+        "同步",
+        null,
+        "心灵感应"
+      ],
+      "evolution_reference": null,
+      "notes": [
+        "全国图鉴编号954是参考编号，不能直接用作本ROM内部种族编号。",
+        "最终形态或来源未提供进化条件。",
+        "特性按中文名称在本 ROM 特性目录解析，不使用上游枚举编号。",
+        "本包不含精灵图、图标、叫声或图鉴原文；新增时先继承模板资源和已存在的图鉴关联。",
+        "新增后的升级招式和机器/教学兼容表清空；本包没有提供朱紫学习表。",
+        "第二普通特性为空时，在本ROM三特性表中重复第一特性。"
+      ]
+    },
+    {
+      "key": "tinkatink",
+      "name": "小锻匠",
+      "english_name": "Tinkatink",
+      "national_dex": 957,
+      "source_symbol": "SPECIES_TINKATINK",
+      "fields": {
+        "stats": [
+          50,
+          45,
+          45,
+          58,
+          35,
+          64
+        ],
+        "catch_rate": 190,
+        "exp_yield": 59,
+        "ev_yield": 1024,
+        "gender_ratio": 254,
+        "egg_cycles": 20,
+        "friendship": 50,
+        "growth": 3,
+        "egg_groups": [
+          6,
+          6
+        ]
+      },
+      "source_friendship": "STANDARD_FRIENDSHIP",
+      "type_names": [
+        "FAIRY",
+        "STEEL"
+      ],
+      "ability_names": [
+        "破格",
+        "我行我素",
+        "顺手牵羊"
+      ],
+      "evolution_reference": {
+        "method": "EVO_LEVEL",
+        "target_symbol": "SPECIES_TINKATUFF",
+        "target_national_dex": 958,
+        "level": 24
+      },
+      "notes": [
+        "全国图鉴编号957是参考编号，不能直接用作本ROM内部种族编号。",
+        "特性按中文名称在本 ROM 特性目录解析，不使用上游枚举编号。",
+        "本包不含精灵图、图标、叫声或图鉴原文；新增时先继承模板资源和已存在的图鉴关联。",
+        "新增后的升级招式和机器/教学兼容表清空；本包没有提供朱紫学习表。",
+        "本 ROM 的妖精属性编号为 23（已由皮皮/胖丁/皮宝宝的原生记录核实），不是上游枚举值。"
+      ]
+    },
+    {
+      "key": "gimmighoul",
+      "name": "索财灵",
+      "english_name": "Gimmighoul",
+      "national_dex": 999,
+      "source_symbol": "SPECIES_GIMMIGHOUL_ROAMING",
+      "fields": {
+        "stats": [
+          45,
+          30,
+          25,
+          80,
+          75,
+          45
+        ],
+        "catch_rate": 45,
+        "exp_yield": 60,
+        "ev_yield": 256,
+        "gender_ratio": 255,
+        "egg_cycles": 50,
+        "friendship": 50,
+        "growth": 5,
+        "egg_groups": [
+          15,
+          15
+        ]
+      },
+      "source_friendship": "STANDARD_FRIENDSHIP",
+      "type_names": [
+        "GHOST",
+        "GHOST"
+      ],
+      "ability_names": [
+        "逃跑",
+        null,
+        null
+      ],
+      "evolution_reference": {
+        "method": "EVO_LEVEL",
+        "target_symbol": "SPECIES_GHOLDENGO",
+        "target_national_dex": 1000,
+        "level": 0,
+        "conditions": [
+          "IF_BAG_ITEM_COUNT(ITEM_GIMMIGHOUL_COIN, 999)"
+        ]
+      },
+      "notes": [
+        "全国图鉴编号999是参考编号，不能直接用作本ROM内部种族编号。",
+        "该进化方式的触发条件在本 ROM 未核实，只作为只读资料，不写入进化表。",
+        "特性按中文名称在本 ROM 特性目录解析，不使用上游枚举编号。",
+        "本包不含精灵图、图标、叫声或图鉴原文；新增时先继承模板资源和已存在的图鉴关联。",
+        "新增后的升级招式和机器/教学兼容表清空；本包没有提供朱紫学习表。",
+        "第二普通特性为空时，在本ROM三特性表中重复第一特性。"
+      ]
+    }
+  ],
+  "moves": [
+    {
+      "key": "aqua_cutter",
+      "name": "水波刀",
+      "english_name": "Aqua Cutter",
+      "source_symbol": "MOVE_AQUA_CUTTER",
+      "source_enum_id": 821,
+      "fields": {
+        "power": 70,
+        "accuracy": 100,
+        "pp": 20,
+        "priority": 0
+      },
+      "type_name": "WATER",
+      "category_name": "PHYSICAL",
+      "reference_effect": "EFFECT_HIT",
+      "source_description": "Pressurized water cut with a high critical-hit ratio.",
+      "effect_description": "用高压水刃劈斩，容易击中要害；属于切割类招式。",
+      "extra_mechanics": [
+        "提高要害等级 1",
+        "非接触",
+        "锋锐特性加成"
+      ],
+      "critical_hit_stage": 1,
+      "slicing_move": true,
+      "effect_mapping": {
+        "template_id": 163,
+        "supported": true,
+        "missing": [],
+        "native": [
+          "flags位0x40提高要害等级1",
+          "flags位0清零以禁接触",
+          "锋锐静态切割列表追加新招式938"
+        ]
+      },
+      "needs_native": false,
+      "notes": [
+        "821只是所固定上游源码的枚举值，不能当作官方招式编号或本ROM编号。",
+        "复用劈开动画作为占位；新增编号938，保留高要害、非接触并加入锋锐分类。"
+      ]
+    },
+    {
+      "key": "salt_cure",
+      "name": "盐腌",
+      "english_name": "Salt Cure",
+      "source_symbol": "MOVE_SALT_CURE",
+      "source_enum_id": 792,
+      "fields": {
+        "power": 40,
+        "accuracy": 100,
+        "pp": 15,
+        "priority": 0
+      },
+      "type_name": "ROCK",
+      "category_name": "PHYSICAL",
+      "reference_effect": "EFFECT_HIT",
+      "source_description": "Hurts foe every turn. Double damage to Steel and Water.",
+      "effect_description": "每回合令对手持续损失体力；对钢属性和水属性造成双倍伤害。",
+      "extra_mechanics": [
+        "持续伤害状态",
+        "按属性判定伤害翻倍"
+      ],
+      "effect_mapping": {
+        "template_id": null,
+        "supported": false,
+        "missing": [
+          "持续伤害状态脚本",
+          "钢/水属性伤害翻倍判定"
+        ],
+        "native": []
+      },
+      "needs_native": true,
+      "notes": [
+        "上游虽为 EFFECT_HIT，实际规则由独立战斗脚本实现；不能按普通伤害模板导入。"
+      ]
+    },
+    {
+      "key": "collision_course",
+      "name": "大愤慨",
+      "english_name": "Collision Course",
+      "source_symbol": "MOVE_COLLISION_COURSE",
+      "source_enum_id": 804,
+      "fields": {
+        "power": 100,
+        "accuracy": 100,
+        "pp": 5,
+        "priority": 0
+      },
+      "type_name": "FIGHTING",
+      "category_name": "PHYSICAL",
+      "reference_effect": "EFFECT_COLLISION_COURSE",
+      "source_description": "Prehistoric explosion that's stronger if super effective.",
+      "effect_description": "效果绝佳时威力进一步提升的远古爆发攻击。",
+      "extra_mechanics": [
+        "效果绝佳时伤害倍率修正"
+      ],
+      "effect_mapping": {
+        "template_id": null,
+        "supported": false,
+        "missing": [
+          "EFFECT_COLLISION_COURSE 战斗脚本",
+          "属性克制后倍率修正"
+        ],
+        "native": []
+      },
+      "needs_native": true,
+      "notes": [
+        "专属效果编号不属于本 ROM 已核实的 215 种原生 effect 集合。"
+      ]
+    },
+    {
+      "key": "electro_drift",
+      "name": "闪电猛冲",
+      "english_name": "Electro Drift",
+      "source_symbol": "MOVE_ELECTRO_DRIFT",
+      "source_enum_id": 805,
+      "fields": {
+        "power": 100,
+        "accuracy": 100,
+        "pp": 5,
+        "priority": 0
+      },
+      "type_name": "ELECTRIC",
+      "category_name": "SPECIAL",
+      "reference_effect": "EFFECT_COLLISION_COURSE",
+      "source_description": "Futuristic electricity. It's stronger if super effective.",
+      "effect_description": "效果绝佳时威力进一步提升的未来电击，属于特殊招式。",
+      "extra_mechanics": [
+        "效果绝佳时伤害倍率修正",
+        "特殊分类"
+      ],
+      "effect_mapping": {
+        "template_id": null,
+        "supported": false,
+        "missing": [
+          "EFFECT_COLLISION_COURSE 战斗脚本",
+          "特殊分类与倍率联动"
+        ],
+        "native": []
+      },
+      "needs_native": true,
+      "notes": [
+        "与大愤慨共用上游效果编号，但仍不能仅靠数值导入。"
+      ]
+    },
+    {
+      "key": "jet_punch",
+      "name": "喷射拳",
+      "english_name": "Jet Punch",
+      "source_symbol": "MOVE_JET_PUNCH",
+      "source_enum_id": 785,
+      "fields": {
+        "power": 60,
+        "accuracy": 100,
+        "pp": 15,
+        "priority": 1
+      },
+      "type_name": "WATER",
+      "category_name": "PHYSICAL",
+      "reference_effect": "EFFECT_HIT",
+      "source_description": "A punch is thrown at blinding speed to strike first.",
+      "effect_description": "以眼花缭乱的速度出拳，必定先制攻击。",
+      "extra_mechanics": [
+        "优先度 +1",
+        "拳类招式分类"
+      ],
+      "effect_mapping": {
+        "template_id": null,
+        "supported": false,
+        "missing": [
+          "优先度与拳类标签在目标引擎的联合验证"
+        ],
+        "native": []
+      },
+      "needs_native": true,
+      "notes": [
+        "优先度字段可写，但拳类分类和先制交互尚未在本 ROM 核实，不自动放通。"
+      ]
+    },
+    {
+      "key": "triple_dive",
+      "name": "三重俯冲",
+      "english_name": "Triple Dive",
+      "source_symbol": "MOVE_TRIPLE_DIVE",
+      "source_enum_id": 793,
+      "fields": {
+        "power": 30,
+        "accuracy": 95,
+        "pp": 10,
+        "priority": 0
+      },
+      "type_name": "WATER",
+      "category_name": "PHYSICAL",
+      "reference_effect": "EFFECT_HIT",
+      "source_description": "Hits target with splashes of water 3 times in a row.",
+      "effect_description": "连续三次以水花冲击对手。",
+      "extra_mechanics": [
+        "连续攻击 3 次",
+        "宏条件版本威力差异"
+      ],
+      "effect_mapping": {
+        "template_id": null,
+        "supported": false,
+        "missing": [
+          "三连击原生效果模板在 938 号槽的验证"
+        ],
+        "native": []
+      },
+      "needs_native": true,
+      "notes": [
+        "威力取固定提交的非 Champions 分支值 30；strikeCount=3。"
+      ]
+    },
+    {
+      "key": "flower_trick",
+      "name": "花之诡计",
+      "english_name": "Flower Trick",
+      "source_symbol": "MOVE_FLOWER_TRICK",
+      "source_enum_id": 798,
+      "fields": {
+        "power": 70,
+        "accuracy": 0,
+        "pp": 10,
+        "priority": 0
+      },
+      "type_name": "GRASS",
+      "category_name": "PHYSICAL",
+      "reference_effect": "EFFECT_HIT",
+      "source_description": "Rigged bouquet. Always gets a critical hit, never missing.",
+      "effect_description": "必定命中且必定击中要害的花束攻击。",
+      "extra_mechanics": [
+        "必定命中",
+        "必定要害"
+      ],
+      "effect_mapping": {
+        "template_id": null,
+        "supported": false,
+        "missing": [
+          "必定命中与必定要害的原生组合模板"
+        ],
+        "native": []
+      },
+      "needs_native": true,
+      "notes": [
+        "上游 accuracy=0 表示不会失手，不等于本 ROM 的命中 0%；不自动换算。"
+      ]
+    },
+    {
+      "key": "hyper_drill",
+      "name": "超速钻头",
+      "english_name": "Hyper Drill",
+      "source_symbol": "MOVE_HYPER_DRILL",
+      "source_enum_id": 813,
+      "fields": {
+        "power": 100,
+        "accuracy": 100,
+        "pp": 5,
+        "priority": 0
+      },
+      "type_name": "NORMAL",
+      "category_name": "PHYSICAL",
+      "reference_effect": "EFFECT_HIT",
+      "source_description": "A spinning pointed part bypasses a foe's Protect.",
+      "effect_description": "旋转尖锐部位攻击，可穿透对手的守住。",
+      "extra_mechanics": [
+        "穿透守住/见切"
+      ],
+      "effect_mapping": {
+        "template_id": null,
+        "supported": false,
+        "missing": [
+          "穿透守住类防护的原生脚本"
+        ],
+        "native": []
+      },
+      "needs_native": true,
+      "notes": [
+        "威力取固定提交的非 Champions 分支值 100。"
+      ]
+    },
+    {
+      "key": "twin_beam",
+      "name": "双光束",
+      "english_name": "Twin Beam",
+      "source_symbol": "MOVE_TWIN_BEAM",
+      "source_enum_id": 814,
+      "fields": {
+        "power": 40,
+        "accuracy": 100,
+        "pp": 10,
+        "priority": 0
+      },
+      "type_name": "PSYCHIC",
+      "category_name": "SPECIAL",
+      "reference_effect": "EFFECT_HIT",
+      "source_description": "Mystical eye-beams that hit the target twice in a row.",
+      "effect_description": "从眼中射出神秘光束，连续攻击两次。",
+      "extra_mechanics": [
+        "连续攻击 2 次"
+      ],
+      "effect_mapping": {
+        "template_id": null,
+        "supported": false,
+        "missing": [
+          "二连击原生效果模板在 938 号槽的验证"
+        ],
+        "native": []
+      },
+      "needs_native": true,
+      "notes": [
+        "strikeCount=2；特殊分类。"
+      ]
+    },
+    {
+      "key": "gigaton_hammer",
+      "name": "巨力锤",
+      "english_name": "Gigaton Hammer",
+      "source_symbol": "MOVE_GIGATON_HAMMER",
+      "source_enum_id": 819,
+      "fields": {
+        "power": 160,
+        "accuracy": 100,
+        "pp": 5,
+        "priority": 0
+      },
+      "type_name": "STEEL",
+      "category_name": "PHYSICAL",
+      "reference_effect": "EFFECT_HIT",
+      "source_description": "Swings a huge hammer. Can't be used twice in a row.",
+      "effect_description": "挥动巨锤攻击，但无法连续两回合使用。",
+      "extra_mechanics": [
+        "连续使用限制"
+      ],
+      "effect_mapping": {
+        "template_id": null,
+        "supported": false,
+        "missing": [
+          "禁止连续使用的战斗状态与脚本"
+        ],
+        "native": []
+      },
+      "needs_native": true,
+      "notes": [
+        "高威力数值不能代替连续使用限制。"
+      ]
+    }
+  ],
+  "abilities": [
+    {
+      "key": "earth_eater",
+      "name": "土食",
+      "english_name": "Earth Eater",
+      "source_symbol": "ABILITY_EARTH_EATER",
+      "source_enum_id": 297,
+      "rule": "受到地面属性招式攻击时使其无效并恢复HP。",
+      "source_description": "Restores if hit by Ground.",
+      "native_effect": "earth_eater",
+      "needs_native": false,
+      "notes": [
+        "调用本工具已实现的earth_eater原生适配；上游297不写入本ROM。",
+        "本工具分配的新特性编号为342；没有批准空间时不会写入。"
+      ]
+    },
+    {
+      "key": "purifying_salt",
+      "name": "洁净之盐",
+      "english_name": "Purifying Salt",
+      "source_symbol": "ABILITY_PURIFYING_SALT",
+      "source_enum_id": 272,
+      "rule": "防御异常状态并削弱幽灵属性攻击。",
+      "source_description": "Guards from status & Ghost.",
+      "needs_native": true,
+      "notes": [
+        "名称和描述数据不能代替状态拦截及伤害修正的原生实现。"
+      ]
+    },
+    {
+      "key": "sharpness",
+      "name": "锋锐",
+      "english_name": "Sharpness",
+      "source_symbol": "ABILITY_SHARPNESS",
+      "source_enum_id": 292,
+      "rule": "提高切割类招式的威力。",
+      "source_description": "Powers up slicing moves.",
+      "needs_native": true,
+      "notes": [
+        "原ROM已有同名特性79；应先复用已存在编号，不能把上游292直接写入。",
+        "创建新的特性编号仍须建立原生效果映射；本参考包不会实现特性效果。"
+      ]
+    },
+    {
+      "key": "well_baked_body",
+      "name": "焦香之躯",
+      "english_name": "Well-Baked Body",
+      "source_symbol": "ABILITY_WELL_BAKED_BODY",
+      "source_enum_id": 273,
+      "rule": "受到火属性招式攻击时改为提高防御。",
+      "source_description": "Ups Defense if hit by Fire.",
+      "needs_native": true,
+      "notes": [
+        "需要属性免疫、能力等级变化两条原生路径；本 ROM 尚无已核实映射。"
+      ]
+    },
+    {
+      "key": "wind_rider",
+      "name": "乘风",
+      "english_name": "Wind Rider",
+      "source_symbol": "ABILITY_WIND_RIDER",
+      "source_enum_id": 274,
+      "rule": "受到风类招式攻击时提高攻击，并在顺风下提高攻击。",
+      "source_description": "Wind moves raise Attack.",
+      "needs_native": true,
+      "notes": [
+        "规则文本省略了顺风联动；目标引擎没有风类招式标签的核实结果。"
+      ]
+    },
+    {
+      "key": "guard_dog",
+      "name": "看门犬",
+      "english_name": "Guard Dog",
+      "source_symbol": "ABILITY_GUARD_DOG",
+      "source_enum_id": 275,
+      "rule": "被威吓时提高攻击，并且不会被强制替换。",
+      "source_description": "Raises Atk if intimidated.",
+      "needs_native": true,
+      "notes": [
+        "需要威吓触发与替换拦截两个原生分支。"
+      ]
+    },
+    {
+      "key": "armor_tail",
+      "name": "尾甲",
+      "english_name": "Armor Tail",
+      "source_symbol": "ABILITY_ARMOR_TAIL",
+      "source_enum_id": 296,
+      "rule": "使我方免受对手先制招式影响。",
+      "source_description": "Allies block priority moves.",
+      "needs_native": true,
+      "notes": [
+        "需要全场地优先度拦截逻辑。"
+      ]
+    },
+    {
+      "key": "supreme_overlord",
+      "name": "统帅",
+      "english_name": "Supreme Overlord",
+      "source_symbol": "ABILITY_SUPREME_OVERLORD",
+      "source_enum_id": 293,
+      "rule": "同伴倒下的数量越多，招式威力越高。",
+      "source_description": "Fainted partners up power.",
+      "needs_native": true,
+      "notes": [
+        "需要读取队伍状态并按数量修正伤害。"
+      ]
+    },
+    {
+      "key": "toxic_debris",
+      "name": "毒碎屑",
+      "english_name": "Toxic Debris",
+      "source_symbol": "ABILITY_TOXIC_DEBRIS",
+      "source_enum_id": 295,
+      "rule": "受到物理招式攻击时在对面场地撒下毒菱。",
+      "source_description": "Lays poison spikes if hit.",
+      "needs_native": true,
+      "notes": [
+        "需要场地状态写入路径。"
+      ]
+    }
+  ],
+  "items": [
+    {
+      "key": "ability_shield",
+      "name": "特性护盾",
+      "english_name": "Ability Shield",
+      "source_symbol": "ITEM_ABILITY_SHIELD",
+      "source_enum_id": 758,
+      "price": 20000,
+      "use": "防止持有者的特性被改变。",
+      "source_description": "Guards the holder from having its Ability changed.",
+      "source_hold_effect": "HOLD_EFFECT_ABILITY_SHIELD",
+      "acquisition": {
+        "reference": null,
+        "reference_note": "固定来源的道具表不登记获取方式；不推测商店或掉落。",
+        "target_path": "wild_carried_item",
+        "target_implemented": true
+      },
+      "effect_mapping": {
+        "supported": false,
+        "missing": [
+          "特性变更拦截"
+        ],
+        "native": []
+      },
+      "needs_native": true,
+      "notes": [
+        "目标引擎唯一已核实的道具写入路径是野生宝可梦携带道具字段 +12/+14。"
+      ]
+    },
+    {
+      "key": "clear_amulet",
+      "name": "清净坠饰",
+      "english_name": "Clear Amulet",
+      "source_symbol": "ITEM_CLEAR_AMULET",
+      "source_enum_id": 759,
+      "price": 30000,
+      "use": "保护持有者不受能力等级下降影响。",
+      "source_description": "Protects the holder from stat-lowering.",
+      "source_hold_effect": "HOLD_EFFECT_CLEAR_AMULET",
+      "acquisition": {
+        "reference": null,
+        "reference_note": "固定来源的道具表不登记获取方式；不推测商店或掉落。",
+        "target_path": "wild_carried_item",
+        "target_implemented": true
+      },
+      "effect_mapping": {
+        "supported": false,
+        "missing": [
+          "能力下降拦截"
+        ],
+        "native": []
+      },
+      "needs_native": true,
+      "notes": []
+    },
+    {
+      "key": "punching_glove",
+      "name": "拳击手套",
+      "english_name": "Punching Glove",
+      "source_symbol": "ITEM_PUNCHING_GLOVE",
+      "source_enum_id": 760,
+      "price": 15000,
+      "use": "提高拳类招式威力，并避免与对手接触。",
+      "source_description": "Boosts punching moves and prevents contact with foes.",
+      "source_hold_effect": "HOLD_EFFECT_PUNCHING_GLOVE",
+      "acquisition": {
+        "reference": null,
+        "reference_note": "固定来源的道具表不登记获取方式；不推测商店或掉落。",
+        "target_path": "wild_carried_item",
+        "target_implemented": true
+      },
+      "effect_mapping": {
+        "supported": false,
+        "missing": [
+          "拳类招式威力修正",
+          "接触判定覆盖"
+        ],
+        "native": []
+      },
+      "needs_native": true,
+      "notes": []
+    },
+    {
+      "key": "covert_cloak",
+      "name": "密探斗篷",
+      "english_name": "Covert Cloak",
+      "source_symbol": "ITEM_COVERT_CLOAK",
+      "source_enum_id": 761,
+      "price": 20000,
+      "use": "使持有者不受招式追加效果影响。",
+      "source_description": "Conceals the holder from additional effects.",
+      "source_hold_effect": "HOLD_EFFECT_COVERT_CLOAK",
+      "acquisition": {
+        "reference": null,
+        "reference_note": "固定来源的道具表不登记获取方式；不推测商店或掉落。",
+        "target_path": "wild_carried_item",
+        "target_implemented": true
+      },
+      "effect_mapping": {
+        "supported": false,
+        "missing": [
+          "追加效果拦截"
+        ],
+        "native": []
+      },
+      "needs_native": true,
+      "notes": []
+    },
+    {
+      "key": "loaded_dice",
+      "name": "灌铅骰子",
+      "english_name": "Loaded Dice",
+      "source_symbol": "ITEM_LOADED_DICE",
+      "source_enum_id": 762,
+      "price": 20000,
+      "use": "令持有者的连续攻击招式击中更多次。",
+      "source_description": "The holder's multistrike moves hit more times.",
+      "source_hold_effect": "HOLD_EFFECT_LOADED_DICE",
+      "acquisition": {
+        "reference": null,
+        "reference_note": "固定来源的道具表不登记获取方式；不推测商店或掉落。",
+        "target_path": "wild_carried_item",
+        "target_implemented": true
+      },
+      "effect_mapping": {
+        "supported": false,
+        "missing": [
+          "连击次数修正"
+        ],
+        "native": []
+      },
+      "needs_native": true,
+      "notes": []
+    },
+    {
+      "key": "booster_energy",
+      "name": "驱劲能量",
+      "english_name": "Booster Energy",
+      "source_symbol": "ITEM_BOOSTER_ENERGY",
+      "source_enum_id": 764,
+      "price": 0,
+      "use": "提高拥有特定特性的宝可梦的能力。",
+      "source_description": "Ups the strength of Pokémon with certain Abilities.",
+      "source_hold_effect": "HOLD_EFFECT_BOOSTER_ENERGY",
+      "acquisition": {
+        "reference": null,
+        "reference_note": "固定来源的道具表不登记获取方式；不推测商店或掉落。",
+        "target_path": "wild_carried_item",
+        "target_implemented": true
+      },
+      "effect_mapping": {
+        "supported": false,
+        "missing": [
+          "古代活性/夸克充能判定与一次性消耗"
+        ],
+        "native": []
+      },
+      "needs_native": true,
+      "notes": [
+        "上游 price=0；不自动换算为本 ROM 价格。"
+      ]
+    },
+    {
+      "key": "mirror_herb",
+      "name": "镜像香草",
+      "english_name": "Mirror Herb",
+      "source_symbol": "ITEM_MIRROR_HERB",
+      "source_enum_id": 769,
+      "price": 30000,
+      "use": "仅一次镜像对手的能力提升。",
+      "source_description": "Mirrors a foe's stat increases, but only once.",
+      "source_hold_effect": "HOLD_EFFECT_MIRROR_HERB",
+      "acquisition": {
+        "reference": null,
+        "reference_note": "固定来源的道具表不登记获取方式；不推测商店或掉落。",
+        "target_path": "wild_carried_item",
+        "target_implemented": true
+      },
+      "effect_mapping": {
+        "supported": false,
+        "missing": [
+          "对手能力变化镜像与一次性消耗"
+        ],
+        "native": []
+      },
+      "needs_native": true,
+      "notes": []
+    }
+  ]
+}

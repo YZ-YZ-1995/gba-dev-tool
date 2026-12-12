@@ -1,0 +1,228 @@
+{
+  "format": "native-retained-tileset-callback-gap-1",
+  "source_sha256": "54fcca2edaeb359867d7bd3fc5bd88687e84ea069488be1b0a011bb3eefae6cc",
+  "verified_working_sha256": "4e5756052d1d5e22e65afe2298ff480f2a9a7e0c1481ccd050696491dd238cb2",
+  "range": [
+    3666548,
+    3669760
+  ],
+  "retained_source_sha256": "eac56e73119892269d5e36ca15f169d8e86be727c6d788329de724385e5386df",
+  "references": [
+    {
+      "site": 2400746,
+      "word": 204993282,
+      "source": true,
+      "start": 2400710,
+      "end": 2400759,
+      "kind": "complete_original_rooted_text",
+      "sha256": "debc1e0279372c50a9fd35267beadbdee350fa6257f6a1f7a4f8584e0fc79890"
+    },
+    {
+      "site": 2401854,
+      "word": 204993282,
+      "source": true,
+      "start": 2401818,
+      "end": 2401867,
+      "kind": "complete_original_rooted_text",
+      "sha256": "debc1e0279372c50a9fd35267beadbdee350fa6257f6a1f7a4f8584e0fc79890"
+    },
+    {
+      "site": 8695201,
+      "word": 204994356,
+      "source": true,
+      "start": 8693388,
+      "end": 8697051,
+      "kind": "complete_native_BDPCM_cry_payload",
+      "sha256": "506eab9ff1e511a9444afc0eae4adfc60f68bb50dfc4ec3879f7f969da1bcdcc"
+    },
+    {
+      "site": 8727155,
+      "word": 204993363,
+      "source": true,
+      "start": 8725276,
+      "end": 8731150,
+      "kind": "complete_native_BDPCM_cry_payload",
+      "sha256": "1e3f7d035b725e7aa92bc7385d251d9c6c69d2b29a2388989cb876093bfc14c2"
+    },
+    {
+      "site": 23077755,
+      "word": 204993796,
+      "source": true,
+      "start": 23077723,
+      "end": 23077783,
+      "kind": "complete_original_rooted_text",
+      "sha256": "8f619e9d49ba2d764c4aaa09d7650490ac797ef0579a736be88c42356005482d"
+    },
+    {
+      "site": 23083719,
+      "word": 204996217,
+      "source": true,
+      "start": 23083692,
+      "end": 23083746,
+      "kind": "complete_original_rooted_text",
+      "sha256": "afd90b2f3725a2f0910351278535c0db36c81f955ad304810d4b6cb5566a7629"
+    },
+    {
+      "site": 8404127,
+      "word": 137885593,
+      "source": true,
+      "start": 8402512,
+      "end": 8406076,
+      "kind": "complete_native_BDPCM_cry_payload",
+      "sha256": "18ae1c7705fd243d0ec72ca6552e311db8543d7e2714fcde5444f3b911e0bf2e"
+    },
+    {
+      "site": 10117220,
+      "word": 137885422,
+      "source": true,
+      "start": 10105968,
+      "end": 10118480,
+      "kind": "bounded_native_serial_payload_bytes",
+      "sha256": "e50d06841b3485282bf772f1cfe2988da2bb476eb26ff5337b467af8a60bdf07"
+    },
+    {
+      "site": 20090900,
+      "word": 137885440,
+      "source": true,
+      "start": 20090556,
+      "end": 20091638,
+      "kind": "complete_original_LZ_graphics",
+      "sha256": "ee8e1c1b4b64184f928d34f40fbad1e28b6ebba48c8e2cb6cc8658da71c945bd"
+    },
+    {
+      "site": 22619963,
+      "word": 137885440,
+      "source": true,
+      "start": 22619620,
+      "end": 22620724,
+      "kind": "rooted_original_battle_graphics",
+      "sha256": "d817d52463d49edef3fe6ce8825d600f0071e6e52309b99338dddb3e3c7fec9d"
+    },
+    {
+      "site": 23251040,
+      "word": 137885464,
+      "source": true,
+      "start": 23249748,
+      "end": 23251483,
+      "kind": "rooted_original_battle_graphics",
+      "sha256": "c529af5c8f7101f7cdd841a3f82cb301485f4727432e2530ceba0848ed6f72ea"
+    },
+    {
+      "site": 2400746,
+      "word": 204993282,
+      "source": false,
+      "start": 2400710,
+      "end": 2400759,
+      "kind": "complete_original_rooted_text",
+      "sha256": "debc1e0279372c50a9fd35267beadbdee350fa6257f6a1f7a4f8584e0fc79890"
+    },
+    {
+      "site": 2401854,
+      "word": 204993282,
+      "source": false,
+      "start": 2401818,
+      "end": 2401867,
+      "kind": "complete_original_rooted_text",
+      "sha256": "debc1e0279372c50a9fd35267beadbdee350fa6257f6a1f7a4f8584e0fc79890"
+    },
+    {
+      "site": 8695201,
+      "word": 204994356,
+      "source": false,
+      "start": 8693388,
+      "end": 8697051,
+      "kind": "complete_native_BDPCM_cry_payload",
+      "sha256": "506eab9ff1e511a9444afc0eae4adfc60f68bb50dfc4ec3879f7f969da1bcdcc"
+    },
+    {
+      "site": 8727155,
+      "word": 204993363,
+      "source": false,
+      "start": 8725276,
+      "end": 8731150,
+      "kind": "complete_native_BDPCM_cry_payload",
+      "sha256": "1e3f7d035b725e7aa92bc7385d251d9c6c69d2b29a2388989cb876093bfc14c2"
+    },
+    {
+      "site": 23077755,
+      "word": 204993796,
+      "source": false,
+      "start": 23077723,
+      "end": 23077783,
+      "kind": "complete_original_rooted_text",
+      "sha256": "8f619e9d49ba2d764c4aaa09d7650490ac797ef0579a736be88c42356005482d"
+    },
+    {
+      "site": 23083719,
+      "word": 204996217,
+      "source": false,
+      "start": 23083692,
+      "end": 23083746,
+      "kind": "complete_original_rooted_text",
+      "sha256": "afd90b2f3725a2f0910351278535c0db36c81f955ad304810d4b6cb5566a7629"
+    },
+    {
+      "site": 8404127,
+      "word": 137885593,
+      "source": false,
+      "start": 8402512,
+      "end": 8406076,
+      "kind": "complete_native_BDPCM_cry_payload",
+      "sha256": "18ae1c7705fd243d0ec72ca6552e311db8543d7e2714fcde5444f3b911e0bf2e"
+    },
+    {
+      "site": 10117220,
+      "word": 137885422,
+      "source": false,
+      "start": 10105968,
+      "end": 10118480,
+      "kind": "bounded_native_serial_payload_bytes",
+      "sha256": "e50d06841b3485282bf772f1cfe2988da2bb476eb26ff5337b467af8a60bdf07"
+    },
+    {
+      "site": 20090900,
+      "word": 137885440,
+      "source": false,
+      "start": 20090556,
+      "end": 20091638,
+      "kind": "complete_original_LZ_graphics",
+      "sha256": "ee8e1c1b4b64184f928d34f40fbad1e28b6ebba48c8e2cb6cc8658da71c945bd"
+    },
+    {
+      "site": 23250868,
+      "word": 137885464,
+      "source": false,
+      "start": 23249748,
+      "end": 23251258,
+      "kind": "losslessly_recompressed_live_battle_graphics",
+      "sha256": "cc8ec65b0f8880dcdb2f18b0d95d6a8d3ade738519dc12f641d0f6edd1e64b66"
+    }
+  ],
+  "dependencies": [
+    {
+      "start": 3666528,
+      "end": 3666548,
+      "sha256": "81eb3f958f2c4caee8b0d5c27bcdeec75ef0e0c3f45ad66c7e0f108465bc8dfe"
+    },
+    {
+      "start": 3669760,
+      "end": 3679729,
+      "sha256": "5616aa7b1975cf796d55620b5676ad10c751a2d2c9b502c67bab937dfdccf38c"
+    },
+    {
+      "start": 25239380,
+      "end": 25239385,
+      "sha256": "92edc77ec307094344e5ee13feded903e708e48ae2bb98d9ddc04362dbb92531"
+    },
+    {
+      "start": 25239512,
+      "end": 25239517,
+      "sha256": "92edc77ec307094344e5ee13feded903e708e48ae2bb98d9ddc04362dbb92531"
+    },
+    {
+      "start": 25239739,
+      "end": 25239744,
+      "sha256": "92edc77ec307094344e5ee13feded903e708e48ae2bb98d9ddc04362dbb92531"
+    }
+  ]
+}

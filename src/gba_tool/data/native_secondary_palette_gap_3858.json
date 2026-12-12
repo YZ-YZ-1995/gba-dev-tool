@@ -1,0 +1,107 @@
+{
+  "format": "native-secondary-palette-padding-1",
+  "source_sha256": "54fcca2edaeb359867d7bd3fc5bd88687e84ea069488be1b0a011bb3eefae6cc",
+  "verified_working_sha256": "983d60ebce660c1406ded872f48fe3b9e57be0742e8359a6a9c97398b14b74a8",
+  "range": [
+    3692728,
+    3693868
+  ],
+  "fill": [
+    3692352,
+    3697037
+  ],
+  "retained_source_sha256": "ecc7816cf36edc5918c5923692a536b01bee54f475ee5c1e61f7d4ac0e624bfd",
+  "references": [],
+  "dependencies": [
+    {
+      "start": 3691840,
+      "end": 3692728,
+      "sha256": "b4c0456fa0a5c3539e0605e5f46e06cefb85c51038679129fb1047d8b7f55d7b"
+    },
+    {
+      "start": 3693868,
+      "end": 3697069,
+      "sha256": "3e22e25f3d3578a98de0af08caa5553b5cf432ab04d692e545570e56e4d178b2"
+    },
+    {
+      "start": 4062380,
+      "end": 4062404,
+      "sha256": "cde44c7dd5607ef2c1f09027d878e8181a623d74b40f1fec5838fa20c6b408cb"
+    },
+    {
+      "start": 560540,
+      "end": 560560,
+      "sha256": "3d7c07344c3a1750d32ec650fdaecabe33208fc1aa23a00f381e39e94c10efe1"
+    },
+    {
+      "start": 4740004,
+      "end": 4740032,
+      "sha256": "84ef0631cc3ee8f89d281684a8c72d7b3a70f4eb97eadccd213220eb3018ab13"
+    },
+    {
+      "start": 4740032,
+      "end": 4740060,
+      "sha256": "f689b8060145c0bd976748ebcbb10524b504baa9322466a9d6a0a3f6b09a7234"
+    },
+    {
+      "start": 4740060,
+      "end": 4740088,
+      "sha256": "e33d58161920aba54d96d5dd3528034cab7ff7f7951cb3438c22db8f5fc00d99"
+    },
+    {
+      "start": 4602532,
+      "end": 4602556,
+      "sha256": "06264d45acd8d2a2846ccc23197730c13d9d9e0acfeee8aff8dd05853b8e9928"
+    },
+    {
+      "start": 4603040,
+      "end": 4603064,
+      "sha256": "2283d6b20a6e1c62b0c8bc53d7a5c47eb5580d1bbbb15d08445c8f3d09e3b911"
+    },
+    {
+      "start": 4603372,
+      "end": 4603396,
+      "sha256": "c7416abdc241dea99294294d3079f5932c57960683ca01230662f0e19374787b"
+    }
+  ],
+  "loaded_palette": {
+    "descriptor": 4062380,
+    "role": 1,
+    "root_layout": 4602532,
+    "layout_pointer_cell": 4602552,
+    "kind": "loaded_palette",
+    "pointer_cell": 4062388,
+    "start": 3692032,
+    "end": 3692256,
+    "sha256": "9ad4aa0a2cd2a21fad27cf0fb322433752411253d1452d7f2aa7949febd83dc0"
+  },
+  "maps": [
+    [
+      26,
+      22,
+      4740004,
+      4602532,
+      25,
+      12,
+      4601932
+    ],
+    [
+      26,
+      23,
+      4740032,
+      4603040,
+      17,
+      14,
+      4602564
+    ],
+    [
+      26,
+      24,
+      4740060,
+      4603372,
+      15,
+      10,
+      4603072
+    ]
+  ]
+}

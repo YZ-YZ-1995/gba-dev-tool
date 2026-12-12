@@ -1,0 +1,28 @@
+{
+  "format": "native-item-icon-space-padding-1",
+  "source_sha256": "54fcca2edaeb359867d7bd3fc5bd88687e84ea069488be1b0a011bb3eefae6cc",
+  "verified_working_sha256": "f46e34748a34d4d4edc7a3bbebfe732772505ee2ad75c5f70a44dc3f69974bf9",
+  "active_frame_consumed": 5963,
+  "active_frame_sha256": "7420427abd6d55f176fac7063e6b398dc91b7e7b6e38bc58c60028d75a2b61a7",
+  "dependencies": [
+    {"start": 698564, "end": 698574, "sha256": "f26f7e7b6a39223472f2bb558afadd4aa4bac0caf14816998741a2e5aa8dc0df"},
+    {"start": 698700, "end": 698704, "sha256": "3387f04d329e1aef58156b34aa7d7cf9005d037b286a1c1cee765dfcdf730068"},
+    {"start": 3043468, "end": 3043472, "sha256": "4f32a5a0727704ed8cc1e46af9875d484bb379b73cdd4ae15086deeb7426b8a0"},
+    {"start": 10831660, "end": 10831664, "sha256": "c5624bfda2513e9657190103fc2441c2321941ff07dc61bd832a98a4dfaf5c1b"},
+    {"start": 11596640, "end": 11596644, "sha256": "60bf4b8f9dde00fb2afd26c61f8c61556f2abe37f35b3f1de4ed5f4ef7a4f84f"},
+    {"start": 12929376, "end": 12929404, "sha256": "6c3bc36cbd82a203ededeb6bd73786fcebd3dbfd0514267ac465758d5244fa15"},
+    {"start": 16281048, "end": 16287011, "sha256": "6738bc66723fe1c8eccf8f8368dcf119720988d784ad05b0bfb6f15c8ebd1a10"},
+    {"start": 16287011, "end": 16287020, "sha256": "71e232cc415bd8287fbb8bf93937d2bab92359c70ca6694f2804effffffa8c68"},
+    {"start": 16287700, "end": 16287708, "sha256": "12a3ae445661ce5dee78d0650d33362dec29c4f82af05e7e57fb595bbbacf0ca"},
+    {"start": 16287952, "end": 16287960, "sha256": "12a3ae445661ce5dee78d0650d33362dec29c4f82af05e7e57fb595bbbacf0ca"},
+    {"start": 16288392, "end": 16288400, "sha256": "12a3ae445661ce5dee78d0650d33362dec29c4f82af05e7e57fb595bbbacf0ca"},
+    {"start": 16289808, "end": 16289816, "sha256": "12a3ae445661ce5dee78d0650d33362dec29c4f82af05e7e57fb595bbbacf0ca"},
+    {"start": 16290228, "end": 16290272, "sha256": "5d729156f8d28e0c43877ca90b0f24d8b9a00adba3ad09807f342db478b3a8c6"},
+    {"start": 16295272, "end": 16295296, "sha256": "c691b0bb4a764289a2dfe7d859c85d422671fb95e5e56ec0493422fa09c36fef"}
+  ],
+  "windows": {
+    "f8852c": {"range": [16287020, 16287700], "retained_source_sha256": "496528007827d1cda194b89c1e85b0d09f2ef6844be49999adae5e233e380eb3"},
+    "f888d8": {"range": [16287960, 16288392], "retained_source_sha256": "23b08da305801e86e6ab7dd7d5c7d7fb8ad2a6218aa08f42daef1652fe65e872"},
+    "f89018": {"range": [16289816, 16290228], "retained_source_sha256": "44b03ad76bc1e6498336c7726478ac787c4b03f1e01ed6d4302136f5a2e11689"}
+  }
+}

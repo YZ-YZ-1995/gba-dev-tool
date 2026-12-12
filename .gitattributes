@@ -1,0 +1,10 @@
+* text=auto
+*.bat text eol=crlf
+*.gba binary
+*.xlsx binary
+*.bin binary
+*.lz binary
+*.z binary
+*.gz binary
+*.json -text
+/outputs/** -text

@@ -1,0 +1,2069 @@
+{
+  "format": "ue56-battle-geometry-1",
+  "commit": "201cbf9668b92cf66eabff8ba31aeef5314f6a1a",
+  "source_files": {
+    "src/data/pokemon/species_info/gen_9_families.h": "652cb3d1bbf2968d2e91a8ff7cad7274b15ac8fce3708efc3158c261b23217c1",
+    "src/data/pokemon/species_info/gen_1_families.h": "17a6eaa188036905ecb88b2aeb69d27a46dd035bb33ed4de8b81a02bcc411f1e",
+    "src/data/pokemon/species_info/gen_2_families.h": "96a6ca09868a7e63f581fc85582af44b4cdf4e1dbbfc96f911f2f0ba8aa0fc9c",
+    "src/data/pokemon/species_info/gen_5_families.h": "d4d8412de615d6cc957256c6d3074bef590eee636d99ccee3259d131a89232ad",
+    "src/data/pokemon/species_info/gen_8_families.h": "eba507ea0e8d3f5101266335384bff7818dd3223bef0c909d36b25220910b798"
+  },
+  "species": {
+    "1200": {
+      "name": "新叶喵",
+      "source_symbol": "SPECIES_SPRIGATITO",
+      "species_source": "src/data/pokemon/species_info/gen_9_families.h",
+      "values": {
+        "front_coords": "88080000",
+        "back_coords": "88070000",
+        "elevation": "00"
+      },
+      "assets": {
+        "front_sprite": "6fa8dda2911144fba4d195dbf314adb60d87b939150759979c69955f3b96d4fc",
+        "back_sprite": "c835d1cefb7ace6309acb3496553671718ab38afda95bbb3bba171c1da55434c",
+        "normal_palette": "da70b97431bba689acac839d6f296ce5c2f0794d137156c16a3ddbd9fcb33323",
+        "shiny_palette": "5d6e0411840e111883bfec604373a30de2bb13dc663326f70257ee8ecbf4c82b"
+      },
+      "front_animation": []
+    },
+    "1201": {
+      "name": "蒂蕾喵",
+      "source_symbol": "SPECIES_FLORAGATO",
+      "species_source": "src/data/pokemon/species_info/gen_9_families.h",
+      "values": {
+        "front_coords": "88030000",
+        "back_coords": "88060000",
+        "elevation": "00"
+      },
+      "assets": {
+        "front_sprite": "0e6902279f8dbaf1093ad5cd825b9fb57a78edb4a1a026591b5295abc3e048bb",
+        "back_sprite": "d6185df9ee278602f0153dc610b3416fd8d08369691cd468100e2c1111ccefc7",
+        "normal_palette": "d1ecedb6463295dadd9a6d3ad7685b08786597a7e5ff176d39c9658d3a289b54",
+        "shiny_palette": "4107694b5bf266baafc238e582bcc406b9fcbb37cd66cbd9009565607cd1de09"
+      },
+      "front_animation": []
+    },
+    "1202": {
+      "name": "魔幻假面喵",
+      "source_symbol": "SPECIES_MEOWSCARADA",
+      "species_source": "src/data/pokemon/species_info/gen_9_families.h",
+      "values": {
+        "front_coords": "88000000",
+        "back_coords": "88000000",
+        "elevation": "00"
+      },
+      "assets": {
+        "front_sprite": "8bdfe87532e2bb876f4135c73a713db486e5adfdf0be5637c365994d220cb409",
+        "back_sprite": "9efc20a7d4952057f211a26c87c5c92986d0d861473eaf7a01275be7c8dc0ded",
+        "normal_palette": "5f49e79da4153adbaffa92295605e10b68705e108310e5126b193a97c61f34ac",
+        "shiny_palette": "9b6f08ad63a924ef4a308c0adf02822771135435158d0ad969e7e2ffee90c8b1"
+      },
+      "front_animation": []
+    },
+    "1203": {
+      "name": "呆火鳄",
+      "source_symbol": "SPECIES_FUECOCO",
+      "species_source": "src/data/pokemon/species_info/gen_9_families.h",
+      "values": {
+        "front_coords": "88080000",
+        "back_coords": "88040000",
+        "elevation": "00"
+      },
+      "assets": {
+        "front_sprite": "e4bf9ffd53625ff315caf60f063749c8e36ceca901274e8888ef3cda428696ac",
+        "back_sprite": "1f0c00dfecaf31da52339f69e2dd68717fa456f78e6398c875156e089f9ef6a4",
+        "normal_palette": "4027302170bfd46b8e679ce771deee976d8e2785ea13b7ccae7959268c58d176",
+        "shiny_palette": "d52d51492591dc9493b24e8dead629ca0aee2e57a022a2bebcfcee2c3fe18009"
+      },
+      "front_animation": []
+    },
+    "1204": {
+      "name": "炙烫鳄",
+      "source_symbol": "SPECIES_CROCALOR",
+      "species_source": "src/data/pokemon/species_info/gen_9_families.h",
+      "values": {
+        "front_coords": "88070000",
+        "back_coords": "88080000",
+        "elevation": "00"
+      },
+      "assets": {
+        "front_sprite": "70ec19d8609763656c4a20c7d26e46aca517470efc6d21d771ddf385bee20a9c",
+        "back_sprite": "06cf8d4068fa56d59cbdcfc6576f6904fd8325f9634c2ba6dea7993bfe08414f",
+        "normal_palette": "2aeca828cf8db96a03e4e23e08b24c12fc518ecef8efe7fc6a53fa21dfb7184d",
+        "shiny_palette": "a953c04a2b960760f20086ca2cd120e41a903ac5bed68f8ee6b191c8423da0c3"
+      },
+      "front_animation": []
+    },
+    "1205": {
+      "name": "骨纹巨声鳄",
+      "source_symbol": "SPECIES_SKELEDIRGE",
+      "species_source": "src/data/pokemon/species_info/gen_9_families.h",
+      "values": {
+        "front_coords": "88050000",
+        "back_coords": "88080000",
+        "elevation": "00"
+      },
+      "assets": {
+        "front_sprite": "a793583c97ac80470e2dca14414571ac765dd08e90939d870f315ea4e1c47a92",
+        "back_sprite": "d0aa6411afde79663b9caf7b46774f17b75fc9ab6cd9234887748f4bb66ea07b",
+        "normal_palette": "7d813c8c4142c784860ec26e08773d71a48836120e300229a18bb6216d450fd7",
+        "shiny_palette": "23ebff76f3138c21e2e18eb37bbe5debeb9a7f8d49c07253eb88fbda2da3c558"
+      },
+      "front_animation": []
+    },
+    "1206": {
+      "name": "润水鸭",
+      "source_symbol": "SPECIES_QUAXLY",
+      "species_source": "src/data/pokemon/species_info/gen_9_families.h",
+      "values": {
+        "front_coords": "880a0000",
+        "back_coords": "88090000",
+        "elevation": "00"
+      },
+      "assets": {
+        "front_sprite": "4c06d138f614d1b0ba2216bd14c69733c6a047d79fe5b0cad867dd4dc1c16120",
+        "back_sprite": "9222efa9b4c994bfeab1f0ffd872c5c9d1b40df0a410b9bb716d8149ff528168",
+        "normal_palette": "eafd96b6cd0ce2875900cd8748995bbe02243879f35230d622aced519949c14c",
+        "shiny_palette": "02fcd336b96e9e39b3a5d20818fadd98609e975525665c1a60304887b0a3ccb8"
+      },
+      "front_animation": []
+    },
+    "1207": {
+      "name": "涌跃鸭",
+      "source_symbol": "SPECIES_QUAXWELL",
+      "species_source": "src/data/pokemon/species_info/gen_9_families.h",
+      "values": {
+        "front_coords": "88030000",
+        "back_coords": "88030000",
+        "elevation": "00"
+      },
+      "assets": {
+        "front_sprite": "dee28242454283dfd94932c3de6f8b583e0e13cc291a4a686ecb6a186754f042",
+        "back_sprite": "900e71b2378febb738f219e8217bc3f34e82daaf4a7b908e07cefa62152d9325",
+        "normal_palette": "f8139c8fd8bb4a0931ca547ed5df7b3b1dd6c4376465dcb8e3960f5c16560754",
+        "shiny_palette": "ce9ac9e81190735306cee097fd1dc6fe9fa715d1c8c229c181a6a85ba1d41072"
+      },
+      "front_animation": []
+    },
+    "1208": {
+      "name": "狂欢浪舞鸭",
+      "source_symbol": "SPECIES_QUAQUAVAL",
+      "species_source": "src/data/pokemon/species_info/gen_9_families.h",
+      "values": {
+        "front_coords": "88000000",
+        "back_coords": "88030000",
+        "elevation": "00"
+      },
+      "assets": {
+        "front_sprite": "46cc156ddcfde327ae8e87754831de15f4d33cd0190d740972a12fdc81c15c4a",
+        "back_sprite": "508a2de51ff84197561899cdd9d617aaca09d6dd010a8533b64011bdca1c5c93",
+        "normal_palette": "6326e1e4f636562c682295ced1b3d8ea1970ffd34dd5d565d501fea713660e68",
+        "shiny_palette": "feda5f01b7acb4ca261c06fd34682de5d8987698a61c01ec220def118daece5d"
+      },
+      "front_animation": []
+    },
+    "1209": {
+      "name": "爱吃豚",
+      "source_symbol": "SPECIES_LECHONK",
+      "species_source": "src/data/pokemon/species_info/gen_9_families.h",
+      "values": {
+        "front_coords": "880c0000",
+        "back_coords": "880b0000",
+        "elevation": "00"
+      },
+      "assets": {
+        "front_sprite": "3f8f0fa1f857b642e6779e0b56c526bf9c3bbecd147d45a3c1fd7e743caa19ab",
+        "back_sprite": "f53e7a2964a5eb500d30db28b30b4ddafd2a13787926a56bcec3636ffbb27612",
+        "normal_palette": "4d619de2e759cd69793fe2f7e7592ec3755daf17d0e2ed6922c30d392c970fe1",
+        "shiny_palette": "66aca6becbaba858ada9b1f8ac94701374d954c16fba53091ce5caba582df1ec"
+      },
+      "front_animation": []
+    },
+    "1210": {
+      "name": "飘香豚",
+      "source_symbol": "SPECIES_OINKOLOGNE_M",
+      "species_source": "src/data/pokemon/species_info/gen_9_families.h",
+      "values": {
+        "front_coords": "88070000",
+        "back_coords": "880c0000",
+        "elevation": "00"
+      },
+      "assets": {
+        "front_sprite": "005f228a7b065a5c6cad8b170f52962cd2eb988b6c6eb4e9b504450831b6b26c",
+        "back_sprite": "691f65c641d79e7cdc99c4abdda7b5fc80bb0b5f1093874726fe17db591893ab",
+        "normal_palette": "01600df95a5f79cd8231f82953add168cac61e04491396c1fca6bd23d68f9dcb",
+        "shiny_palette": "4f48cd7fb25805d50c0fd193c22f8ab34a83cf000698996f6df416eb77062b85"
+      },
+      "front_animation": []
+    },
+    "1211": {
+      "name": "团珠蛛",
+      "source_symbol": "SPECIES_TAROUNTULA",
+      "species_source": "src/data/pokemon/species_info/gen_9_families.h",
+      "values": {
+        "front_coords": "880a0000",
+        "back_coords": "880b0000",
+        "elevation": "00"
+      },
+      "assets": {
+        "front_sprite": "c82ec6d5352ebc545badaedfab00cf31c764e8de5a61684b4db4db8cbbf7276b",
+        "back_sprite": "283a3d05ba595a3b07227adad87ebce910e87c7edd1fe32c989c3f0336e41c17",
+        "normal_palette": "9885b4cc7ad79061338e08909b61b1c5c9119a67ecd3032ba635c8cad299e817",
+        "shiny_palette": "23c8323b3816b8a54e9afb8e6da95ae05fbe0730abdfb047d588ffb768ba1d74"
+      },
+      "front_animation": []
+    },
+    "1212": {
+      "name": "操陷蛛",
+      "source_symbol": "SPECIES_SPIDOPS",
+      "species_source": "src/data/pokemon/species_info/gen_9_families.h",
+      "values": {
+        "front_coords": "88050000",
+        "back_coords": "880b0000",
+        "elevation": "00"
+      },
+      "assets": {
+        "front_sprite": "0aea986373aa0c501fd46c29d9d7e5543fb0db7793caabd078559f6de88a1fcd",
+        "back_sprite": "5dc3303ff09dd3bedc7d44bb516e7990ab0053a3f431fcff72527fb5d0a8c975",
+        "normal_palette": "26cb9ccdcdae57a59928680b3c5df53515ed397a993ec7be0d07951646ad28e5",
+        "shiny_palette": "ff197cd1ea98d71c1dba68357009107da024a16b9fc21c421911cfb84653cf2e"
+      },
+      "front_animation": []
+    },
+    "1213": {
+      "name": "豆蟋蟀",
+      "source_symbol": "SPECIES_NYMBLE",
+      "species_source": "src/data/pokemon/species_info/gen_9_families.h",
+      "values": {
+        "front_coords": "88080000",
+        "back_coords": "880e0000",
+        "elevation": "00"
+      },
+      "assets": {
+        "front_sprite": "32f7eb87ddb778c1aad18909dc4797326638e2ef14253671e14463371b02e228",
+        "back_sprite": "5c2dde516d3d8b2d06d510001952243a4f9366c57c445997ef1f0d4531bcaf0d",
+        "normal_palette": "0d4b821931fa40e50a021ce3691befb8f146efe4d7f2bff8e97959d00e0817a0",
+        "shiny_palette": "20c89e80068ff9853b0ec9dd40021d0ce95852fa9abbaa8512d0c464c4c06c44"
+      },
+      "front_animation": []
+    },
+    "1214": {
+      "name": "烈腿蝗",
+      "source_symbol": "SPECIES_LOKIX",
+      "species_source": "src/data/pokemon/species_info/gen_9_families.h",
+      "values": {
+        "front_coords": "88030000",
+        "back_coords": "88070000",
+        "elevation": "00"
+      },
+      "assets": {
+        "front_sprite": "3fb7218db0d25dbb1c02e919f9acf8aa788deb9f2543b1c3f2b63c6973d7de62",
+        "back_sprite": "50a9022114826662084a09ecd7691aef54160038f0d20ac47567e0e8d1402f32",
+        "normal_palette": "c6557e583b3cb0427ccde2d7c42069cb333f43d5fe6a37af06e74062703adde4",
+        "shiny_palette": "977cbd376b1420c3b92fea31b7e6472d33ac5ba4d22e0b47901675db6a99d6ca"
+      },
+      "front_animation": []
+    },
+    "1215": {
+      "name": "布拨",
+      "source_symbol": "SPECIES_PAWMI",
+      "species_source": "src/data/pokemon/species_info/gen_9_families.h",
+      "values": {
+        "front_coords": "880a0000",
+        "back_coords": "88070000",
+        "elevation": "00"
+      },
+      "assets": {
+        "front_sprite": "3f368637e9db1a7bda3a8f45701b95fcaacf10a1fca2cac7ead3817bfca93d89",
+        "back_sprite": "83ec52e4c480a1ef2b7fd88ff17903d49aae6f526e17bc85f6daa30fd4b9636d",
+        "normal_palette": "d1989f3f1b97e368cbee0832d69d0f2facdb7e8ce901925f3d3849a92abd812e",
+        "shiny_palette": "6edee9d5a8737e4a2df849719655b16acddc0942eaa1b57411372c64dd8fa341"
+      },
+      "front_animation": []
+    },
+    "1216": {
+      "name": "布土拨",
+      "source_symbol": "SPECIES_PAWMO",
+      "species_source": "src/data/pokemon/species_info/gen_9_families.h",
+      "values": {
+        "front_coords": "88040000",
+        "back_coords": "88060000",
+        "elevation": "00"
+      },
+      "assets": {
+        "front_sprite": "cc613e38d7d615cc54be2a9985d9ef2395535b50693554a6466cd3babdd6ee5a",
+        "back_sprite": "3219c9f7a344483d629a00e35bc6a62abfbe53ad9f576a279be170137ab9e9b1",
+        "normal_palette": "51315ccf932251721ed5efa8b15df65012726e22bb1558aa24b2d67e39dea1e5",
+        "shiny_palette": "486da061622ecd6dadd098da53bf07e80e76b1ab28179187b769e9833f966ad9"
+      },
+      "front_animation": []
+    },
+    "1217": {
+      "name": "巴布土拨",
+      "source_symbol": "SPECIES_PAWMOT",
+      "species_source": "src/data/pokemon/species_info/gen_9_families.h",
+      "values": {
+        "front_coords": "88020000",
+        "back_coords": "88060000",
+        "elevation": "00"
+      },
+      "assets": {
+        "front_sprite": "db5daeb8adfbfe7314717ec455790af8cf537c8c1a396938912b9ebbfd5cb463",
+        "back_sprite": "32f0fddef3b85b843a74afb02e7efabd8fb9b68025a3c4268456939f5f4f61a8",
+        "normal_palette": "ea15a624abbccb21ab33372a5f7b4e625eb96bd9bbcb1b930bd3621824d498db",
+        "shiny_palette": "bb8df6003350ac75e44e19e476a6b4e94e1c6a99fbd5c86ac20e433fa9b7926b"
+      },
+      "front_animation": []
+    },
+    "1218": {
+      "name": "一对鼠",
+      "source_symbol": "SPECIES_TANDEMAUS",
+      "species_source": "src/data/pokemon/species_info/gen_9_families.h",
+      "values": {
+        "front_coords": "880f0000",
+        "back_coords": "880f0000",
+        "elevation": "00"
+      },
+      "assets": {
+        "front_sprite": "4d236edebb70559bb5dcb56457943b5090f5fe923370c0c96773ac04b7b24cee",
+        "back_sprite": "706141408b91162986eba18e4cd3a5355561b600e324c5a2e62950dd6d178515",
+        "normal_palette": "e421910ea6483becb511bbc4df8c1ef9a16b2f8aaaf0bf9f18351fef7abcd3d0",
+        "shiny_palette": "1e611a3496bc5c12a5c81ecb49711def5f206aba11202c64eb6817fed27f3af0"
+      },
+      "front_animation": []
+    },
+    "1219": {
+      "name": "一家鼠",
+      "source_symbol": "SPECIES_MAUSHOLD_THREE",
+      "species_source": "src/data/pokemon/species_info/gen_9_families.h",
+      "values": {
+        "front_coords": "880f0000",
+        "back_coords": "880f0000",
+        "elevation": "00"
+      },
+      "assets": {
+        "front_sprite": "49262cef5496115958afe945dfa6a76b61b965aac92844696eecc60409546242",
+        "back_sprite": "3516f4878194fa65f55c400b25d59e7cc83876875db8b9ab51343d335967fa58",
+        "normal_palette": "4aee12e9f07d588fd4608b211365e670dbfa69125d614ebaaf5963fb2076e9ee",
+        "shiny_palette": "8374738c1e5a92c560d013f776b743f579031d4363b2d74d030c9bebe24194f8"
+      },
+      "front_animation": []
+    },
+    "1220": {
+      "name": "狗仔包",
+      "source_symbol": "SPECIES_FIDOUGH",
+      "species_source": "src/data/pokemon/species_info/gen_9_families.h",
+      "values": {
+        "front_coords": "880d0000",
+        "back_coords": "880c0000",
+        "elevation": "00"
+      },
+      "assets": {
+        "front_sprite": "9f8b9cacb57b51e0e03b53369580ebce50995b2d4472d24bf3921f938f1f7253",
+        "back_sprite": "2d6f7dbb3f3f84f1e10f56b6bb8b48b5faa3c3f8442830f03a4011b0c16950db",
+        "normal_palette": "6decb0b26149e6d03f408920eb6027ce989bf9c5e89c15084e396464ad5b63fe",
+        "shiny_palette": "f3b72b4a5fdcd3c17497cc40f0be464ff132c4c025969f041e30290252f3652e"
+      },
+      "front_animation": []
+    },
+    "1221": {
+      "name": "麻花犬",
+      "source_symbol": "SPECIES_DACHSBUN",
+      "species_source": "src/data/pokemon/species_info/gen_9_families.h",
+      "values": {
+        "front_coords": "88060000",
+        "back_coords": "88090000",
+        "elevation": "00"
+      },
+      "assets": {
+        "front_sprite": "98f2ab537ba64cf111ff09dac7f4474ba0187b1dc361234f297261c90e2e1bb7",
+        "back_sprite": "7dbda5250e3f00b01e29d4f8a95de4550a7e3b165ac7d597502ae278ce7bf93b",
+        "normal_palette": "5d07997bd6c5580360b661e1f6d8c077fbb6ce95f0a8af0c04392703cf708ba8",
+        "shiny_palette": "b558e6178fbf3ee11a089d651355d1f1c368366323a00ba08fc4536cb0a59c1b"
+      },
+      "front_animation": []
+    },
+    "1222": {
+      "name": "迷你芙",
+      "source_symbol": "SPECIES_SMOLIV",
+      "species_source": "src/data/pokemon/species_info/gen_9_families.h",
+      "values": {
+        "front_coords": "880d0000",
+        "back_coords": "880d0000",
+        "elevation": "00"
+      },
+      "assets": {
+        "front_sprite": "2facf624c80c9aa61cdf9fb7c44b1cc3b4db07f855dbee0da158f953d9d369d7",
+        "back_sprite": "5ec36d2b1c6c508551bd0ff8275d4e5012bb1ac84b0144aba3a9d7f5d0c1d402",
+        "normal_palette": "5ffd16a054f539421fad7df82f979cde5b338ad2afde863fa1128fc88d636640",
+        "shiny_palette": "122b4eec356a4a8d60ac350a1cb499cf9ef43f4091df048ed3aea9c4bd1f7303"
+      },
+      "front_animation": []
+    },
+    "1223": {
+      "name": "奥利纽",
+      "source_symbol": "SPECIES_DOLLIV",
+      "species_source": "src/data/pokemon/species_info/gen_9_families.h",
+      "values": {
+        "front_coords": "88060000",
+        "back_coords": "88030000",
+        "elevation": "00"
+      },
+      "assets": {
+        "front_sprite": "7d5c0e7c080fa334c48d888ba9287e8c4a6a3858edfe0ae66b4e1847014927ff",
+        "back_sprite": "1796bc60e5f51b4bd74411503de662d93a8bcbbdaaae2c15b2ca266b51e25d4a",
+        "normal_palette": "d273ba562362c16fb1759b9b5a5c13e78964771b3750c49a97af33ff872d0e0c",
+        "shiny_palette": "3fe80562da6121576b20d2ae5400b8825965d33caf1850af332136cbb0a0a738"
+      },
+      "front_animation": []
+    },
+    "1224": {
+      "name": "奥利瓦",
+      "source_symbol": "SPECIES_ARBOLIVA",
+      "species_source": "src/data/pokemon/species_info/gen_9_families.h",
+      "values": {
+        "front_coords": "88000000",
+        "back_coords": "88020000",
+        "elevation": "00"
+      },
+      "assets": {
+        "front_sprite": "0224173d3e35847ae0c5c98e51b716c60430e0d7d9ed405b5b4d48cbfc76aa17",
+        "back_sprite": "63dcbd8fdac85c79663391aa03979c2bf5f9580a183880308332720c3b85919f",
+        "normal_palette": "13c274e1f806771aa106a700de891d70f9e3e391d116a8eb075607037ad1c2aa",
+        "shiny_palette": "0bdcbbcb3544b10e41b084c6309493511764d0f828deb20412a5e72ba0ad5dad"
+      },
+      "front_animation": []
+    },
+    "1225": {
+      "name": "怒鹦哥",
+      "source_symbol": "SPECIES_SQUAWKABILLY_GREEN",
+      "species_source": "src/data/pokemon/species_info/gen_9_families.h",
+      "values": {
+        "front_coords": "88040000",
+        "back_coords": "88040000",
+        "elevation": "00"
+      },
+      "assets": {
+        "front_sprite": "8cfa314da702725a109b5929ab9610f70ec2057ab1d5813ebc751a0284a2d4e0",
+        "back_sprite": "b4c11b98b657c1d3367a0d805b8a9db9c4b24ae05b1be33cb80277ec9595e048",
+        "normal_palette": "afbcb1e002ae00ba39d63f4812320108a8e6d18f3fa6e73197b1d706b3c41eb9",
+        "shiny_palette": "6c3111411b761cad1c8e5ea1d662aebc2c472d4eeb3572d359cb4852c57795b3"
+      },
+      "front_animation": []
+    },
+    "1226": {
+      "name": "盐石宝",
+      "source_symbol": "SPECIES_NACLI",
+      "species_source": "src/data/pokemon/species_info/gen_9_families.h",
+      "values": {
+        "front_coords": "88090000",
+        "back_coords": "880a0000",
+        "elevation": "00"
+      },
+      "assets": {
+        "front_sprite": "62c28f2d0e891e4a413d13f950a302aa5e4573372b00a9a597935677f582cd1d",
+        "back_sprite": "5d567eaa987dfc2a35aebcd0b09600b1f66218929ff22e2b65e0268096d91e72",
+        "normal_palette": "255157a626fc24232dc24faa27ff625115efb731d703042b0699898b31210b6f",
+        "shiny_palette": "1da231236c120eef73d46940a7f53f83d2a52d3faede60da7b121d39d4087341"
+      },
+      "front_animation": []
+    },
+    "1227": {
+      "name": "盐石垒",
+      "source_symbol": "SPECIES_NACLSTACK",
+      "species_source": "src/data/pokemon/species_info/gen_9_families.h",
+      "values": {
+        "front_coords": "880d0000",
+        "back_coords": "88110000",
+        "elevation": "00"
+      },
+      "assets": {
+        "front_sprite": "b82807c9b6db219e47df58a9e997aea8b3d47d4fe58218b7d8c16713808040ac",
+        "back_sprite": "44c806e5c0b35d10abdf37b31aa0a75d052864b1d1db1b336ecd321ee8b4ba6d",
+        "normal_palette": "6e6527c8cdd863c7819ca974ee658e40f4df2bd0f638690d0898937fcb2c3129",
+        "shiny_palette": "73f2e04d9a930a880f8e256f8cbd1e5683e1aff4d3fd892b7e67fe9a0be65269"
+      },
+      "front_animation": []
+    },
+    "1228": {
+      "name": "盐石巨灵",
+      "source_symbol": "SPECIES_GARGANACL",
+      "species_source": "src/data/pokemon/species_info/gen_9_families.h",
+      "values": {
+        "front_coords": "88000000",
+        "back_coords": "880a0000",
+        "elevation": "00"
+      },
+      "assets": {
+        "front_sprite": "f2cd07b6760df053568570c9eb76ccab3550d94060587133e0b4b4c9ffeba2e0",
+        "back_sprite": "dd55ec35c94fe2cd04e8250972e3d43fe0791904860159537a80ee188688cae8",
+        "normal_palette": "24dda42eda7633c437c90f7d659db3219bd10b73d5c0805c84a683256d20b52b",
+        "shiny_palette": "173027e8fa0ddb8a7c0280caa258301a7d4deefc7d74b0dfdea036c268cae0a0"
+      },
+      "front_animation": []
+    },
+    "1229": {
+      "name": "炭小侍",
+      "source_symbol": "SPECIES_CHARCADET",
+      "species_source": "src/data/pokemon/species_info/gen_9_families.h",
+      "values": {
+        "front_coords": "88090000",
+        "back_coords": "88060000",
+        "elevation": "00"
+      },
+      "assets": {
+        "front_sprite": "a2e6eee4429928e417ae91f3a4bd9f005c6d53f50c81bedcb405b2bd4b0529e5",
+        "back_sprite": "b5190a5ab7dec27f2ef048d50811e1f774cdead508904420f59673f1f980fb81",
+        "normal_palette": "7fbefa2647395616d92ec960ea55d91526e4867c1492055033ed0a8385c84581",
+        "shiny_palette": "f575232c2e82c44a575acc4f45b8e79f1b824c1d757aaf72135e6fb7a7000338"
+      },
+      "front_animation": []
+    },
+    "1230": {
+      "name": "红莲铠骑",
+      "source_symbol": "SPECIES_ARMAROUGE",
+      "species_source": "src/data/pokemon/species_info/gen_9_families.h",
+      "values": {
+        "front_coords": "88010000",
+        "back_coords": "88030000",
+        "elevation": "00"
+      },
+      "assets": {
+        "front_sprite": "7c0ba7bbb07c90e1ce4726252c1e434b66d093d5b6209f161ac30fb1cffab39a",
+        "back_sprite": "8b86d7ce4d4d41a6775db99b0e7dab2b467873e8ff216bf8110685182942c88a",
+        "normal_palette": "9078b5cf56c3238af1aa782161526822cb3bc464b21576d233b1979be336bc5d",
+        "shiny_palette": "6eddf778e2b9da7fe0156933046158423eb7a7610ffd463a6ec00d5d062dafd7"
+      },
+      "front_animation": []
+    },
+    "1231": {
+      "name": "苍炎刃鬼",
+      "source_symbol": "SPECIES_CERULEDGE",
+      "species_source": "src/data/pokemon/species_info/gen_9_families.h",
+      "values": {
+        "front_coords": "88000000",
+        "back_coords": "88030000",
+        "elevation": "00"
+      },
+      "assets": {
+        "front_sprite": "6e401b0144e2ea055999a38b544d3005356a74035de9899be2aa62bca7e46edb",
+        "back_sprite": "72bfeb2dc18109bf8a295ae4965b5c7bb6d65dae3bcfec96b2885f4ac905deb4",
+        "normal_palette": "bca759c9c3978188dc8b1fe5a3abcadd02f56d2e1f80b1f02305dc9756d31639",
+        "shiny_palette": "e1506eb97251e397d21d30fb90f273da08362b17af33f0624bb7c712eae70919"
+      },
+      "front_animation": []
+    },
+    "1232": {
+      "name": "光蚪仔",
+      "source_symbol": "SPECIES_TADBULB",
+      "species_source": "src/data/pokemon/species_info/gen_9_families.h",
+      "values": {
+        "front_coords": "88040000",
+        "back_coords": "88080000",
+        "elevation": "0c"
+      },
+      "assets": {
+        "front_sprite": "5c23bc8101514b6ad451027eec354796caf877364d5a3f4efd58106486c0a1ac",
+        "back_sprite": "1f3c8d2704aa3273d835767e7944098f6053bf08da823262fa06df25824f40e1",
+        "normal_palette": "75591e24eb82b5369d0eede700a184593d096e0ba36accb57950b0e137225096",
+        "shiny_palette": "3761d4fc6f66021888e49d23b8b52a9bda32cc3a34ac23528596b6d7f2f11fac"
+      },
+      "front_animation": [
+        "ANIM_V_SLIDE_SLOW"
+      ]
+    },
+    "1233": {
+      "name": "电肚蛙",
+      "source_symbol": "SPECIES_BELLIBOLT",
+      "species_source": "src/data/pokemon/species_info/gen_9_families.h",
+      "values": {
+        "front_coords": "88070000",
+        "back_coords": "880a0000",
+        "elevation": "00"
+      },
+      "assets": {
+        "front_sprite": "f63b32b125fa91af6aa0274444f32f7e60e63789d3d52f4a9d54dc3b0eec035e",
+        "back_sprite": "14afa8a8a428ec25b9cc1129dd4f288f167838be44400537370be8c0d65b9a48",
+        "normal_palette": "c3ab57179a23ea220baf2f10f95bb529241246a3307b58f76dbc39f05f750de3",
+        "shiny_palette": "605d3676397df8e5a96f241c3397bed1ebaf78ca48dac6a3cef6ad785dd97a12"
+      },
+      "front_animation": [
+        "ANIM_V_JUMPS_H_JUMPS"
+      ]
+    },
+    "1234": {
+      "name": "电海燕",
+      "source_symbol": "SPECIES_WATTREL",
+      "species_source": "src/data/pokemon/species_info/gen_9_families.h",
+      "values": {
+        "front_coords": "880d0000",
+        "back_coords": "880e0000",
+        "elevation": "00"
+      },
+      "assets": {
+        "front_sprite": "71470ddefb9606807c4da5e450a1226d6bbc0bcc78fc7a2e42966da4996b3935",
+        "back_sprite": "f9798ee525e79c849b7b47326018e8250c439b634b8ec64a5ab96396844682b6",
+        "normal_palette": "efd347afe9a3a0406ac08600e9f166278deea33da40e2cd8e78a399ecebebac3",
+        "shiny_palette": "3a7b8408db1e8ada1e9d4b837861dbf1a64ee7496edf0e54f0545a346fbb074a"
+      },
+      "front_animation": []
+    },
+    "1235": {
+      "name": "大电海燕",
+      "source_symbol": "SPECIES_KILOWATTREL",
+      "species_source": "src/data/pokemon/species_info/gen_9_families.h",
+      "values": {
+        "front_coords": "88060000",
+        "back_coords": "88070000",
+        "elevation": "00"
+      },
+      "assets": {
+        "front_sprite": "763c8753a70695e4bb65bcbc65f7a386690e72070f57ff918cdad9ad6622182e",
+        "back_sprite": "8f201ef2852eac3f718e764dc110f7ce2e537bf0902afbde988d901550a8186a",
+        "normal_palette": "8d2cf4774813bb6ee01011874d811ec3fcf2076aaf8b003812c0e5a44d90b48f",
+        "shiny_palette": "7555bb276992ec674ac86d206c889a3101d3ceda19de283d27f90474c0289a01"
+      },
+      "front_animation": []
+    },
+    "1236": {
+      "name": "偶叫獒",
+      "source_symbol": "SPECIES_MASCHIFF",
+      "species_source": "src/data/pokemon/species_info/gen_9_families.h",
+      "values": {
+        "front_coords": "880b0000",
+        "back_coords": "880a0000",
+        "elevation": "00"
+      },
+      "assets": {
+        "front_sprite": "96ec4ade26f58c39c78db243dcb2956e0b9663daa086b3ca136f7a6422a269a0",
+        "back_sprite": "21c75b34cd88f371497b3515a9ed34f9dacd3e9eb125729a133d640eca293f01",
+        "normal_palette": "7ecb2ad7cff0618725d7a14274e8c470b275b6c6c19ce8e3034569d55768f9eb",
+        "shiny_palette": "26cec3400c55284adc506439a1f41af2a45126870001a4d174ac4cf7d8d70e1e"
+      },
+      "front_animation": []
+    },
+    "1237": {
+      "name": "獒教父",
+      "source_symbol": "SPECIES_MABOSSTIFF",
+      "species_source": "src/data/pokemon/species_info/gen_9_families.h",
+      "values": {
+        "front_coords": "88050000",
+        "back_coords": "880d0000",
+        "elevation": "00"
+      },
+      "assets": {
+        "front_sprite": "6e2c82d7c643e8c6ffb47f55fda2fb7117a600de678d667bf7a9dc879856b1d6",
+        "back_sprite": "18494613564f50beea904e99513c00a79e4ea01b9c849c27ffcfb137054f3ea7",
+        "normal_palette": "99ee0e85bd6e08df39916e1fbc6cbf1c6a1109042ab892a48aeefdcba12d79fd",
+        "shiny_palette": "3e133bcc1b7aa9e09efbab5676d3abc5912acbd8c16db92581942ed63df787fc"
+      },
+      "front_animation": []
+    },
+    "1238": {
+      "name": "滋汁鼹",
+      "source_symbol": "SPECIES_SHROODLE",
+      "species_source": "src/data/pokemon/species_info/gen_9_families.h",
+      "values": {
+        "front_coords": "88110000",
+        "back_coords": "88100000",
+        "elevation": "00"
+      },
+      "assets": {
+        "front_sprite": "cd352f6ffbf20c395289e9ec14b2ada88e85f89f4633022c4313b2683c4bb591",
+        "back_sprite": "4a890296d81ceb89e3fa580c4ecaf6beb172d2741d726b2ac45b5f07440adb8e",
+        "normal_palette": "3dfed093013f7a7e8ed86bebfde73e4820de8eef906770d0f4a64d98faca7d9f",
+        "shiny_palette": "b9d312186a987a1828861cbd03b2be33f50ca302b8b206ae9045725d078c2e87"
+      },
+      "front_animation": []
+    },
+    "1239": {
+      "name": "涂标客",
+      "source_symbol": "SPECIES_GRAFAIAI",
+      "species_source": "src/data/pokemon/species_info/gen_9_families.h",
+      "values": {
+        "front_coords": "88090000",
+        "back_coords": "880c0000",
+        "elevation": "00"
+      },
+      "assets": {
+        "front_sprite": "eefc742e1331c080a548a022cd951ef6bca52662b9ed203848770579aa7dd8a2",
+        "back_sprite": "ae3356cd16434f189a9eed574c63d2abecf3b2f210d32809acb4ebc794dbee80",
+        "normal_palette": "e4653330c7a514105b0bd15c3bf0334159c492f6ce7523a20250a597383b7a5d",
+        "shiny_palette": "6ff009d162546e063fa8f4c7158cbf4c2bc9b139794ac232dc8d465ea191e37b"
+      },
+      "front_animation": []
+    },
+    "1240": {
+      "name": "纳噬草",
+      "source_symbol": "SPECIES_BRAMBLIN",
+      "species_source": "src/data/pokemon/species_info/gen_9_families.h",
+      "values": {
+        "front_coords": "880d0000",
+        "back_coords": "880e0000",
+        "elevation": "00"
+      },
+      "assets": {
+        "front_sprite": "2a78014a1abffd7243f5a5a4b7d673479e88ca6507494333bfb64f1ab3563c59",
+        "back_sprite": "be5900d91aebf882779a0d8bfdf3c4989364e51e14ab86a752de6865cda0858d",
+        "normal_palette": "2745c1bb0eeb997c63ad3ffe10f62bdb0374b280c5e8c0212718ad74f2feb855",
+        "shiny_palette": "25882bc5e04d04c85aa1eca0ab8f35803140ce691cc9573b85fec536e8fb4792"
+      },
+      "front_animation": []
+    },
+    "1241": {
+      "name": "怖纳噬草",
+      "source_symbol": "SPECIES_BRAMBLEGHAST",
+      "species_source": "src/data/pokemon/species_info/gen_9_families.h",
+      "values": {
+        "front_coords": "88070000",
+        "back_coords": "88070000",
+        "elevation": "00"
+      },
+      "assets": {
+        "front_sprite": "22357c5ecf63c5336fda9a32d7ea02d611a7810c2600b4d321458e056f035034",
+        "back_sprite": "8b49e80499459e3c44c743f20ab1ba66296ed7fd395b3202970ea1f27e1cc760",
+        "normal_palette": "6dac9beb1c89add9059529e97067d5485b14d9ae38fd7861a63138f558fddd64",
+        "shiny_palette": "d2a8384881691b1c1c4a3e5cb7fc603aa64750a5cd872aad90aa7c4921b948e4"
+      },
+      "front_animation": []
+    },
+    "1242": {
+      "name": "原野水母",
+      "source_symbol": "SPECIES_TOEDSCOOL",
+      "species_source": "src/data/pokemon/species_info/gen_9_families.h",
+      "values": {
+        "front_coords": "88030000",
+        "back_coords": "88080000",
+        "elevation": "00"
+      },
+      "assets": {
+        "front_sprite": "f04e333b9da42e655e1e6a9b2b5cbd9a1e7a2a3609ffc6a7ea2c41ab5d111748",
+        "back_sprite": "703a7878a51c6034ac3096b257a4eeed7e5e2200943d3d9827c02f5c80e4e1c3",
+        "normal_palette": "5ebd9851c8425a1c2f07b3af8f9d9b65aa1833de5dd498f5b0ec4d157d7f6d97",
+        "shiny_palette": "9eba337841e6fb07768cb4d5cdd14e3d3ae542c9e2d6e6d0feff88916ae10fb6"
+      },
+      "front_animation": []
+    },
+    "1243": {
+      "name": "陆地水母",
+      "source_symbol": "SPECIES_TOEDSCRUEL",
+      "species_source": "src/data/pokemon/species_info/gen_9_families.h",
+      "values": {
+        "front_coords": "88020000",
+        "back_coords": "880b0000",
+        "elevation": "00"
+      },
+      "assets": {
+        "front_sprite": "ed4110a73e17cbcad272488132ca3145ca196f7e71489a912e806c2b0f9b10db",
+        "back_sprite": "310b86abc9dbad938cfed2676995b6f6d4e4deffb218af5fa913f9c0e0e3e36f",
+        "normal_palette": "cffe9ffc3b3bb857dbab5915d298c9c546831123f61d6ab5e24bc36eea19765c",
+        "shiny_palette": "b42898c2126526daf6719b7a08fb795c5abd447660f0d48e55843c7c34f21424"
+      },
+      "front_animation": []
+    },
+    "1244": {
+      "name": "毛崖蟹",
+      "source_symbol": "SPECIES_KLAWF",
+      "species_source": "src/data/pokemon/species_info/gen_9_families.h",
+      "values": {
+        "front_coords": "880e0000",
+        "back_coords": "88140000",
+        "elevation": "00"
+      },
+      "assets": {
+        "front_sprite": "0dc4d973ddf817d42fa817f9c28f5d36246836fc217f22fd90bd8edad903598f",
+        "back_sprite": "817b2ee9e56db7c8a084aea66fb82ff999e49aff7947fc5e07300344fd311542",
+        "normal_palette": "633030cd8ec40449c9be8bd1a0b75056245ad21eea440bbe5bce3e357df2b451",
+        "shiny_palette": "9efc461edf8657f8b569994bfc2d51658d5708582f95bd92e998784a70a9071e"
+      },
+      "front_animation": []
+    },
+    "1245": {
+      "name": "热辣娃",
+      "source_symbol": "SPECIES_CAPSAKID",
+      "species_source": "src/data/pokemon/species_info/gen_9_families.h",
+      "values": {
+        "front_coords": "880d0000",
+        "back_coords": "880c0000",
+        "elevation": "00"
+      },
+      "assets": {
+        "front_sprite": "6089540029f1e11b937c6071063c2c318c053394e952b3b98698557ef35fbf82",
+        "back_sprite": "09d1f3b50c390b126fe40099a74f7168aa343d90f940e34c7abfdd4b27e99cb8",
+        "normal_palette": "aed50028b6c4d0dd837bddf252c9a24e7a8d10a2b9ebe522ed697ce502d655d9",
+        "shiny_palette": "345557f8106b07d910871e1ac654c9780fde6f0cc1083836d80cbcf69585ae1a"
+      },
+      "front_animation": []
+    },
+    "1246": {
+      "name": "狠辣椒",
+      "source_symbol": "SPECIES_SCOVILLAIN",
+      "species_source": "src/data/pokemon/species_info/gen_9_families.h",
+      "values": {
+        "front_coords": "88030000",
+        "back_coords": "88080000",
+        "elevation": "00"
+      },
+      "assets": {
+        "front_sprite": "f99781de194846fe5161db7c6aa1f518d8c9aca99a696398cc1bba042652f477",
+        "back_sprite": "100e38d3f907f52f0cf4e7664996b4e7788c77d7c07c6ef54e99487a746aac1d",
+        "normal_palette": "c8680920dc58354d3343fc71185228cc9329bc68c0aea39da27ff1248737029e",
+        "shiny_palette": "26fdf17991ed8bf45d450f47b04226e074d2daf6ff9c03ad6a7d301f1db52b14"
+      },
+      "front_animation": []
+    },
+    "1247": {
+      "name": "虫滚泥",
+      "source_symbol": "SPECIES_RELLOR",
+      "species_source": "src/data/pokemon/species_info/gen_9_families.h",
+      "values": {
+        "front_coords": "88110000",
+        "back_coords": "880b0000",
+        "elevation": "00"
+      },
+      "assets": {
+        "front_sprite": "89fab9ab36ff77c16cc32915f9c9973228c990053fb255876bb2ac31cdaf8d2f",
+        "back_sprite": "a17679653ed9f09419a8c5ba324b180c43f84036941ca7d5c85003a61153d1d7",
+        "normal_palette": "baa96a42d7381c6ebfd5d763b960a06fba0f1a2d7d982e3bf340f03178dd802e",
+        "shiny_palette": "16aa103ec14bf0037dc9058f7a6e618a5ad40ad4d912327e372caf56c8f2fb29"
+      },
+      "front_animation": []
+    },
+    "1248": {
+      "name": "虫甲圣",
+      "source_symbol": "SPECIES_RABSCA",
+      "species_source": "src/data/pokemon/species_info/gen_9_families.h",
+      "values": {
+        "front_coords": "88000000",
+        "back_coords": "88040000",
+        "elevation": "00"
+      },
+      "assets": {
+        "front_sprite": "c8326ceea98c3004810543c3757e051b60374c098515112365fcda718b7980ca",
+        "back_sprite": "5837323d5d49946fa623061272c30cebe25ebef02b97d7592b2372757c682fe3",
+        "normal_palette": "197e75fc786fed95d10e87607554f1db59d9c5654a40aef8ead8eafab6c97383",
+        "shiny_palette": "305342be5c58d17eb1b3fba831c7e3c46090eed440a3ede03a969db3924eead8"
+      },
+      "front_animation": []
+    },
+    "1249": {
+      "name": "飘飘雏",
+      "source_symbol": "SPECIES_FLITTLE",
+      "species_source": "src/data/pokemon/species_info/gen_9_families.h",
+      "values": {
+        "front_coords": "880c0000",
+        "back_coords": "88090000",
+        "elevation": "00"
+      },
+      "assets": {
+        "front_sprite": "c29215e77b165008a704092dbfd9c68c0b81cafa43287b0a3541f012fb17f97a",
+        "back_sprite": "a3f31e18501c32598c47b1a7333524a3f2c7a31bf45717e417a48dbd661311a3",
+        "normal_palette": "543e59f3245983411c61bdaecf3c9e21b1aa64f01820956e34622903afa995db",
+        "shiny_palette": "2481b4720333cea2c53b046383bfc029295c11c0a5089c8a38a20b6e29994211"
+      },
+      "front_animation": []
+    },
+    "1250": {
+      "name": "超能艳鸵",
+      "source_symbol": "SPECIES_ESPATHRA",
+      "species_source": "src/data/pokemon/species_info/gen_9_families.h",
+      "values": {
+        "front_coords": "88020000",
+        "back_coords": "88020000",
+        "elevation": "00"
+      },
+      "assets": {
+        "front_sprite": "acd26a902ffa6494986a28d72a2f4936bebb65f03e0ae486f27417cb7657df90",
+        "back_sprite": "2cd038ee304b168711c5c7b20c81b9d96bfcacbeb6fdb6743cf3271fbc28cf0c",
+        "normal_palette": "78306237792618c29ba26bc4a172c97b49c5b24c9e3aa7ff42bb6934b042c977",
+        "shiny_palette": "dca68b57c22bd8cc0a9c6cc3bdd4397b6a58aacd95b8025d47f5ca87d7401058"
+      },
+      "front_animation": []
+    },
+    "1251": {
+      "name": "小锻匠",
+      "source_symbol": "SPECIES_TINKATINK",
+      "species_source": "src/data/pokemon/species_info/gen_9_families.h",
+      "values": {
+        "front_coords": "880d0000",
+        "back_coords": "88090000",
+        "elevation": "00"
+      },
+      "assets": {
+        "front_sprite": "43de66fb10940a253e5fabc474526fc0da7336692148abd880b8d565215c1967",
+        "back_sprite": "4b44088d803a0bc3a8e2f53b6d09ba9e630b3d887e5f93ca199b958562cdd54a",
+        "normal_palette": "2c317e8f063e632050a917be4676afa7d7250916c3c1dc6b6279bcecee2dd949",
+        "shiny_palette": "47047aa845eeed69b8d679196397f13e83e84a5f68c786b067c59ab04c8e07f9"
+      },
+      "front_animation": []
+    },
+    "1252": {
+      "name": "巧锻匠",
+      "source_symbol": "SPECIES_TINKATUFF",
+      "species_source": "src/data/pokemon/species_info/gen_9_families.h",
+      "values": {
+        "front_coords": "88090000",
+        "back_coords": "88090000",
+        "elevation": "00"
+      },
+      "assets": {
+        "front_sprite": "664e7b91046070c50dd78a890e593e8f894480fafcbf6602d47dbbcabd1a0255",
+        "back_sprite": "6c6024281e2014396c4e9923af3461d832c4bd9e0fe27e5959b50ba8bed8ae52",
+        "normal_palette": "2f67579147bbc3fb068b52da93316fecc008ad1e8e1647f53821436cc4fb3efe",
+        "shiny_palette": "79cdef0e31bbaa6eee2fccece1614e3a721177ae5800a026b8fede488e5826c3"
+      },
+      "front_animation": []
+    },
+    "1253": {
+      "name": "巨锻匠",
+      "source_symbol": "SPECIES_TINKATON",
+      "species_source": "src/data/pokemon/species_info/gen_9_families.h",
+      "values": {
+        "front_coords": "88000000",
+        "back_coords": "88030000",
+        "elevation": "00"
+      },
+      "assets": {
+        "front_sprite": "b58a9548cbca373d4cec36eb7123988cd70e776507006a585ba73a226941d826",
+        "back_sprite": "1bf3812d326355d1f4d8e57eca56cb7613ba15ac2c554cb046a4b3594b0d85c1",
+        "normal_palette": "f048e0d428619e60dc59ecd49f56c832ce5e3cb86fd6c489c5d694e30a1fe86f",
+        "shiny_palette": "3ff07e9e283e5a069e313b99a9f7c9e39fe6f1aa07f9f141793eb893bb8ff145"
+      },
+      "front_animation": []
+    },
+    "1254": {
+      "name": "海地鼠",
+      "source_symbol": "SPECIES_WIGLETT",
+      "species_source": "src/data/pokemon/species_info/gen_9_families.h",
+      "values": {
+        "front_coords": "880a0000",
+        "back_coords": "880e0000",
+        "elevation": "00"
+      },
+      "assets": {
+        "front_sprite": "46da60df2eb808178a2a901a6f5af72163fa242ae5e6aea9a005f30f695b3704",
+        "back_sprite": "c7dbae0ffa13269dba2492eedb43e909fbfbc13d74c386dd1b7ea18b336c15e5",
+        "normal_palette": "2ed87e6dda5a462e95627508633fc9347383f961b59f43427f9011d381e5f1d2",
+        "shiny_palette": "eaf428378e934d3e23da8f8e45bea5db735a982e9973184aaa2968edb1974d22"
+      },
+      "front_animation": []
+    },
+    "1255": {
+      "name": "三海地鼠",
+      "source_symbol": "SPECIES_WUGTRIO",
+      "species_source": "src/data/pokemon/species_info/gen_9_families.h",
+      "values": {
+        "front_coords": "88020000",
+        "back_coords": "880b0000",
+        "elevation": "00"
+      },
+      "assets": {
+        "front_sprite": "8534330c49028b2d05c58eecacaa977efa8793adf5329dc9ad953a49cebe399a",
+        "back_sprite": "0423883f2f989e6b6cca2da680c371633c8d54228409e4b60aaf7d57f5a9193e",
+        "normal_palette": "01ccf791c13e30a9385b689c094f68139a7f34c2ea016ba768c2ed2346a650c9",
+        "shiny_palette": "6a124038d832283a4df3bd5638d8bb2162bb1a5941e3d9189daced5faa225587"
+      },
+      "front_animation": []
+    },
+    "1256": {
+      "name": "下石鸟",
+      "source_symbol": "SPECIES_BOMBIRDIER",
+      "species_source": "src/data/pokemon/species_info/gen_9_families.h",
+      "values": {
+        "front_coords": "88000000",
+        "back_coords": "88040000",
+        "elevation": "00"
+      },
+      "assets": {
+        "front_sprite": "789e8339ee77d88e91fa390abf9a9d0a2e5c1524f9673753b012459bc7ab0547",
+        "back_sprite": "41374df230380c155477a940f3faee358fd275eb74ce259df8e7dead4d302e1b",
+        "normal_palette": "c6d4367cdfcb806df163e2e63b8e5153aea60ea2299db9434acb6c3c70cdf523",
+        "shiny_palette": "2176aa0b98daac6b7fa09945b50ef2d1c9bb884740e266106cd9f2ef5c77d61b"
+      },
+      "front_animation": []
+    },
+    "1257": {
+      "name": "波普海豚",
+      "source_symbol": "SPECIES_FINIZEN",
+      "species_source": "src/data/pokemon/species_info/gen_9_families.h",
+      "values": {
+        "front_coords": "88070000",
+        "back_coords": "880f0000",
+        "elevation": "00"
+      },
+      "assets": {
+        "front_sprite": "153edc88f981e1b7004a7523c4fbd59586027e983cb838f0d8baf667f609db6b",
+        "back_sprite": "d7abbaf04e1c92be35ab3ddcb6aaf6c0e51aa69fdb6b80194e4c1e64e9a5077b",
+        "normal_palette": "2d672983d3c10a86117cb950a9cd1d48d7309679a35a6cb6aa7251ce4cbed4ae",
+        "shiny_palette": "801656a8ab3ca8bba5f062177d825d5afdd768e3e170cc043980e368cc93fff6"
+      },
+      "front_animation": []
+    },
+    "1258": {
+      "name": "海豚侠",
+      "source_symbol": "SPECIES_PALAFIN_ZERO",
+      "species_source": "src/data/pokemon/species_info/gen_9_families.h",
+      "values": {
+        "front_coords": "88070000",
+        "back_coords": "880f0000",
+        "elevation": "00"
+      },
+      "assets": {
+        "front_sprite": "0e7b2a48400f8c73e3c0e1e5bba0596fbd4efb63f2dc1021cf9ba64be4294e3e",
+        "back_sprite": "d7abbaf04e1c92be35ab3ddcb6aaf6c0e51aa69fdb6b80194e4c1e64e9a5077b",
+        "normal_palette": "2d672983d3c10a86117cb950a9cd1d48d7309679a35a6cb6aa7251ce4cbed4ae",
+        "shiny_palette": "801656a8ab3ca8bba5f062177d825d5afdd768e3e170cc043980e368cc93fff6"
+      },
+      "front_animation": []
+    },
+    "1259": {
+      "name": "噗隆隆",
+      "source_symbol": "SPECIES_VAROOM",
+      "species_source": "src/data/pokemon/species_info/gen_9_families.h",
+      "values": {
+        "front_coords": "880e0000",
+        "back_coords": "880d0000",
+        "elevation": "00"
+      },
+      "assets": {
+        "front_sprite": "307a7a74952c593b61be41e65e9da49b100c4380dcab55d53a344c67d53b8e51",
+        "back_sprite": "b05f95d85559b38ed3900a2cae2b6e2acf45cde1680fa7d56b4992f1e5de622b",
+        "normal_palette": "9929b117cd51610f56f42193c17470f60077f4c5c5ed76b15bdc8f51b1ed5d74",
+        "shiny_palette": "26cf3f442c084f7befd3ee14d3be8b511a9a974d8e6592ee6f7abeddc6959ec8"
+      },
+      "front_animation": []
+    },
+    "1260": {
+      "name": "普隆隆姆",
+      "source_symbol": "SPECIES_REVAVROOM",
+      "species_source": "src/data/pokemon/species_info/gen_9_families.h",
+      "values": {
+        "front_coords": "88080000",
+        "back_coords": "88100000",
+        "elevation": "00"
+      },
+      "assets": {
+        "front_sprite": "bdedc53d7d28dedf0ea7133e352613901e47652b956992381572852a71e16c2e",
+        "back_sprite": "57315f97a89c5459a7bfb1797b08a02d3a6bf3ea0ce4be2683dc040b7c32b1b5",
+        "normal_palette": "749cadec3690b15fd47101b3da04d6150793a717310d2f3c4cb83a43bc766f1d",
+        "shiny_palette": "7ac3b8a0370165ae8536fc0bfb4264e87a8ef0cd54af91e8eb7059374fef64e0"
+      },
+      "front_animation": []
+    },
+    "1261": {
+      "name": "摩托蜥",
+      "source_symbol": "SPECIES_CYCLIZAR",
+      "species_source": "src/data/pokemon/species_info/gen_9_families.h",
+      "values": {
+        "front_coords": "88030000",
+        "back_coords": "88090000",
+        "elevation": "00"
+      },
+      "assets": {
+        "front_sprite": "0d244267c6295966f9d435dc5a304dc0eaab2db1e072151894887be04e40a0ec",
+        "back_sprite": "3ebd12a907b93d422625c7b2364cb935698df4c7a8d0da4262a7e5259af10515",
+        "normal_palette": "3aebc41399937105b1786b2f20e1472f2aa0736680932a6fc03d9df27686c891",
+        "shiny_palette": "7ad8e8d536ae4340f7472f44cac5be8b7c91e688ac31c2c1840b9ba25c2ee050"
+      },
+      "front_animation": []
+    },
+    "1262": {
+      "name": "拖拖蚓",
+      "source_symbol": "SPECIES_ORTHWORM",
+      "species_source": "src/data/pokemon/species_info/gen_9_families.h",
+      "values": {
+        "front_coords": "88030000",
+        "back_coords": "88000000",
+        "elevation": "00"
+      },
+      "assets": {
+        "front_sprite": "91753ab18cea90f419ee1e66a9b29454208f88108342f3feed6cb0c7522e2564",
+        "back_sprite": "78fb24fd70e889ac911af18db4b67c222a26dfa1b6a4579000bdd4f920411bbf",
+        "normal_palette": "9228dfc5c695053661e2ac9103656abd185241524b0985888f234b1279d63fb6",
+        "shiny_palette": "2d5b831c6854fdcb4ad942c47289a0a325655640530a3a5ef38045d8ee2f4c55"
+      },
+      "front_animation": []
+    },
+    "1263": {
+      "name": "晶光芽",
+      "source_symbol": "SPECIES_GLIMMET",
+      "species_source": "src/data/pokemon/species_info/gen_9_families.h",
+      "values": {
+        "front_coords": "88100000",
+        "back_coords": "880e0000",
+        "elevation": "0b"
+      },
+      "assets": {
+        "front_sprite": "c80d5a9fdd02b8793804c9cc5f0e5318863c314222d934390f341c8a5694b206",
+        "back_sprite": "140c85432e3762a2d0b02836e12b8b42e47c8cf505fb5e89c0df71bfcb295f55",
+        "normal_palette": "5738bf7440ec376236a14ff70d23cb4727b9b488c5280043bc7a244f27484a3f",
+        "shiny_palette": "cbc53b9ae644398fc08cfeb57014b6d4b33a40631af45ebe92b4b2ee6208cc56"
+      },
+      "front_animation": []
+    },
+    "1264": {
+      "name": "晶光花",
+      "source_symbol": "SPECIES_GLIMMORA",
+      "species_source": "src/data/pokemon/species_info/gen_9_families.h",
+      "values": {
+        "front_coords": "88020000",
+        "back_coords": "880b0000",
+        "elevation": "08"
+      },
+      "assets": {
+        "front_sprite": "3374321ebb2d6af7a1ebbee861fe862324f8f86d241cea8e6cb64b8b6a3ab56a",
+        "back_sprite": "e99312bf64505ce6f43bf2a76dd309cc9ae4c56e8320f5cb460daa4b90fabef4",
+        "normal_palette": "dbf158c7ccd65b184a66d3f50305f167a5517e1eb60c8bfb4d479ad59d8a210c",
+        "shiny_palette": "7ebafd327d4cbae860ce251864b45ab4b30fa6245883870be74226d0896f503e"
+      },
+      "front_animation": []
+    },
+    "1265": {
+      "name": "墓仔狗",
+      "source_symbol": "SPECIES_GREAVARD",
+      "species_source": "src/data/pokemon/species_info/gen_9_families.h",
+      "values": {
+        "front_coords": "880b0000",
+        "back_coords": "88040000",
+        "elevation": "00"
+      },
+      "assets": {
+        "front_sprite": "2e46280b44be483c5544f8b69226aa117775e5d694cc3fafd5712155ff123ad9",
+        "back_sprite": "5474e39871879320b36e1939db8ee57f189c1e5a4244970a1efef0202267b7a7",
+        "normal_palette": "19b9dcea6b7cfa7fce1deeedb4651777abd00f9c50ae7a4ac3946ff8e69061d5",
+        "shiny_palette": "64206511178ae1f9017a34f2e037457499e71f60d8f4402f5d6c0119ee10c93e"
+      },
+      "front_animation": []
+    },
+    "1266": {
+      "name": "墓扬犬",
+      "source_symbol": "SPECIES_HOUNDSTONE",
+      "species_source": "src/data/pokemon/species_info/gen_9_families.h",
+      "values": {
+        "front_coords": "88050000",
+        "back_coords": "88070000",
+        "elevation": "00"
+      },
+      "assets": {
+        "front_sprite": "8666a73ac383f75c4a6c1b02a1b598cd1c226191684411efcfdb13a39088332f",
+        "back_sprite": "1b3ccc9f232a74b45cdef74f80bada3a848dd5316aa8f3f4e04fdb7c3f5998f6",
+        "normal_palette": "2d7b39ab95d6d67124d26d50786dc1476ab539387005571503061829236fe322",
+        "shiny_palette": "ab9d4332209fb0a393590f27ba9f581ac852689cd35f5d5a2ac1e8343827741f"
+      },
+      "front_animation": []
+    },
+    "1267": {
+      "name": "缠红鹤",
+      "source_symbol": "SPECIES_FLAMIGO",
+      "species_source": "src/data/pokemon/species_info/gen_9_families.h",
+      "values": {
+        "front_coords": "88020000",
+        "back_coords": "88030000",
+        "elevation": "00"
+      },
+      "assets": {
+        "front_sprite": "c3a10e1b4095337e6bc8d78f70c5aea08c5bf48f2ea460d9d5eeec1e12632894",
+        "back_sprite": "789de713376d2463b2007835b548ae76928faaecab5ea4a8cf20f37bda7a67bc",
+        "normal_palette": "becd1e1946a59d203559153299c931f35f1f481ff3cc3581e89af90bd293fc21",
+        "shiny_palette": "2805da1a7df8c005d9afb42fbf6100ad395e9cd5a87ca559d8145f01f18bd191"
+      },
+      "front_animation": []
+    },
+    "1268": {
+      "name": "走鲸",
+      "source_symbol": "SPECIES_CETODDLE",
+      "species_source": "src/data/pokemon/species_info/gen_9_families.h",
+      "values": {
+        "front_coords": "880e0000",
+        "back_coords": "88100000",
+        "elevation": "00"
+      },
+      "assets": {
+        "front_sprite": "5a7be21d218fcd2ff1194bfd66e0125948c67f443a32b45d34b6a3403a4791c9",
+        "back_sprite": "da2d3992d338b977e391b59691f32b9f3d1067f8a081533abe44523ca5f4e91d",
+        "normal_palette": "7addb78069c0ffc52f4ba0b7a6f0d7fdc18f182078089ce7197ae84ae30ffdd1",
+        "shiny_palette": "9139544d4c2d5b29bdbd1b00b79a8613916aaff3e94098c87899a7fae7deb73f"
+      },
+      "front_animation": []
+    },
+    "1269": {
+      "name": "浩大鲸",
+      "source_symbol": "SPECIES_CETITAN",
+      "species_source": "src/data/pokemon/species_info/gen_9_families.h",
+      "values": {
+        "front_coords": "88030000",
+        "back_coords": "880d0000",
+        "elevation": "00"
+      },
+      "assets": {
+        "front_sprite": "904c3021c7b805eda14a95dd9da097041fc56f79ae4800cf0ad58a30003a7a9d",
+        "back_sprite": "17b49727e8bc3b4b9411f59d98376354d670623170808ba444f97156634cc349",
+        "normal_palette": "8f518290c071d12d5a669fa4ef15fd90456cef0f5555a1447dc962871cdc5879",
+        "shiny_palette": "c48a57b66642fb95a3cc09da280085b9a0d5291417ce660e0a58f0d586b60701"
+      },
+      "front_animation": []
+    },
+    "1270": {
+      "name": "轻身鳕",
+      "source_symbol": "SPECIES_VELUZA",
+      "species_source": "src/data/pokemon/species_info/gen_9_families.h",
+      "values": {
+        "front_coords": "880b0000",
+        "back_coords": "880e0000",
+        "elevation": "05"
+      },
+      "assets": {
+        "front_sprite": "8441616d6b39d195c59bf6052998452eba06a0a091c9d35dfe4b414939050bca",
+        "back_sprite": "e74fcd14fea79f2e854133778819a0f29349e3908831a032c091d21115f5ba26",
+        "normal_palette": "bd485911dad2b3959a220839fa5027a145eda0a9eae9a986b373145a5d99cdad",
+        "shiny_palette": "571f102ef952d38505254c5eb28ce2d4c4ca5d1abcf077fc8b19db6a2c26b939"
+      },
+      "front_animation": []
+    },
+    "1271": {
+      "name": "吃吼霸",
+      "source_symbol": "SPECIES_DONDOZO",
+      "species_source": "src/data/pokemon/species_info/gen_9_families.h",
+      "values": {
+        "front_coords": "88040000",
+        "back_coords": "880b0000",
+        "elevation": "01"
+      },
+      "assets": {
+        "front_sprite": "75cdcc2fb9a45832e178eab98e751c675518627049642d116400ef033e88ea0e",
+        "back_sprite": "d838d1f342475e170f676eadc2e918a6f2ab5c00f9aab5238ccd20df4ce050eb",
+        "normal_palette": "a72d61bb48df8ca8205ee10657ccdd00d153a3009a6175493ec7554ed23d1009",
+        "shiny_palette": "34c37dfa245b0f46654329f2b773eb9007cf6811c99cc0ec4a69ac9a46f94033"
+      },
+      "front_animation": []
+    },
+    "1272": {
+      "name": "米立龙",
+      "source_symbol": "SPECIES_TATSUGIRI_CURLY",
+      "species_source": "src/data/pokemon/species_info/gen_9_families.h",
+      "values": {
+        "front_coords": "880e0000",
+        "back_coords": "88110000",
+        "elevation": "00"
+      },
+      "assets": {
+        "front_sprite": "d793e2bdbe92d8bbfd91865a39b59cc4ba8e14c4aca1af3b70f6598923c412d2",
+        "back_sprite": "9748453bbd4bb15a0bc82ede1a4570b34e511bd24579d4df667085659e3dcd28",
+        "normal_palette": "9728c0207140eee935c9796ce41ab9c7b4a08414d7d781f3676bc3b883cf91f3",
+        "shiny_palette": "a12f6246e58f319ed0f9ff798155bab9423d830aad1992f688f3d1ab350d6689"
+      },
+      "front_animation": []
+    },
+    "1273": {
+      "name": "弃世猴",
+      "source_symbol": "SPECIES_ANNIHILAPE",
+      "species_source": "src/data/pokemon/species_info/gen_1_families.h",
+      "values": {
+        "front_coords": "88000000",
+        "back_coords": "88010000",
+        "elevation": "00"
+      },
+      "assets": {
+        "front_sprite": "ff4282061a26db690f39433b2f59129147a065f93ad3b6d2abcb75886a657715",
+        "back_sprite": "10e71deeac34a94e305d165a0d23a647a958fc0b9d59514cb113981fd2991f50",
+        "normal_palette": "3f924edee1ac8e3176555cfb83d046dcbd6bab25a33c6cea79b095db71671a31",
+        "shiny_palette": "ecb5cd6f44a8991caf07c73d0f297b8bc306f6e015e6bab10b27e41fba34c226"
+      },
+      "front_animation": []
+    },
+    "1274": {
+      "name": "土王",
+      "source_symbol": "SPECIES_CLODSIRE",
+      "species_source": "src/data/pokemon/species_info/gen_2_families.h",
+      "values": {
+        "front_coords": "88080000",
+        "back_coords": "880f0000",
+        "elevation": "00"
+      },
+      "assets": {
+        "front_sprite": "9e8a33d6e1d6f917781846bcf61d0c79f01791df923304ae9265c9f3a1d3c413",
+        "back_sprite": "9747c5fa9d2079afb72e07cdcbcf687a7d74160496b410c17ef90b12640b5ef2",
+        "normal_palette": "4526385178d1cd2c0dc371d3384986438b3931720adc82d3ac5b51319d3b7365",
+        "shiny_palette": "652f2de4053ead4d4ca2649405acd959a1c9cf8f4bab0c6bf7e39fe2c6a5fe7b"
+      },
+      "front_animation": []
+    },
+    "1275": {
+      "name": "奇麒麟",
+      "source_symbol": "SPECIES_FARIGIRAF",
+      "species_source": "src/data/pokemon/species_info/gen_2_families.h",
+      "values": {
+        "front_coords": "88000000",
+        "back_coords": "88000000",
+        "elevation": "00"
+      },
+      "assets": {
+        "front_sprite": "09326cebe8df7c1e3ce8c0893864f451f5ee46934c742757c74257560b839e33",
+        "back_sprite": "22ef94efb4f092f4cb10ce9a7a014ec08808b2e53d500e4ef40ac9a5d9fe7a1a",
+        "normal_palette": "250955f23fe6c6939ef1c44b018a8605ef4a6e87ce1b70ce93b059a84d9a0be0",
+        "shiny_palette": "65754b0d4e45372a1c977fc586cb07d5349ef6d04352cbbda0107656cab8742e"
+      },
+      "front_animation": []
+    },
+    "1276": {
+      "name": "土龙节节",
+      "source_symbol": "SPECIES_DUDUNSPARCE_TWO_SEGMENT",
+      "species_source": "src/data/pokemon/species_info/gen_2_families.h",
+      "values": {
+        "front_coords": "880a0000",
+        "back_coords": "880b0000",
+        "elevation": "00"
+      },
+      "assets": {
+        "front_sprite": "7bac514d79c55d03da79050aac7d1b6ec959b4a1e02eea718c2b0c0d0e1156e2",
+        "back_sprite": "e18f84bb14300bc0b09fe88d409b74b114503a3ee514e4bb8b8f0e4693cdade2",
+        "normal_palette": "2d72f42ecb8f1ba0d2459fbbb1e8aaf1acc08e1ed6dd41494b30074426bcafa2",
+        "shiny_palette": "dd7b867ca4a4524cac2d7f0660f632e94c0c4c76bd79baae22b968cb1c14ce25"
+      },
+      "front_animation": []
+    },
+    "1277": {
+      "name": "仆刀将军",
+      "source_symbol": "SPECIES_KINGAMBIT",
+      "species_source": "src/data/pokemon/species_info/gen_5_families.h",
+      "values": {
+        "front_coords": "88000000",
+        "back_coords": "88000000",
+        "elevation": "00"
+      },
+      "assets": {
+        "front_sprite": "b43e63ccb9e3137b6a120482fb1809943499b681a9f06ae6612fa364cba4b0f1",
+        "back_sprite": "e7f6f7bd98c21b6f00d1aea979451df4569ba20aaf6768918750fc695e765a78",
+        "normal_palette": "7372eb970fc172fc1021fa00f456ddebaa9264decddfbca6a206edf30c7e124f",
+        "shiny_palette": "091fa421c041e4b8fc4da29bfcc958b2c502edc5e9832e26b2f50d9f5b3b2d1c"
+      },
+      "front_animation": []
+    },
+    "1278": {
+      "name": "雄伟牙",
+      "source_symbol": "SPECIES_GREAT_TUSK",
+      "species_source": "src/data/pokemon/species_info/gen_9_families.h",
+      "values": {
+        "front_coords": "88000000",
+        "back_coords": "88090000",
+        "elevation": "00"
+      },
+      "assets": {
+        "front_sprite": "97d84af2dc41f6ee9d48b771fbb852361be4197f01dbd0994f4a6f78782e20e5",
+        "back_sprite": "cda9be7546f5ef38de5481baddd5cf707935f0c42b7f6f5ca0ff39b98b912d59",
+        "normal_palette": "e9480c80ee53d8279da5f9d513516003cca387b1d367fda49f0fe910e347f0c9",
+        "shiny_palette": "faec35f25a2d729e25c0789400e329f7f6e3e27a1a0f1512b51618e2feff0ab7"
+      },
+      "front_animation": []
+    },
+    "1279": {
+      "name": "吼叫尾",
+      "source_symbol": "SPECIES_SCREAM_TAIL",
+      "species_source": "src/data/pokemon/species_info/gen_9_families.h",
+      "values": {
+        "front_coords": "880a0000",
+        "back_coords": "880a0000",
+        "elevation": "00"
+      },
+      "assets": {
+        "front_sprite": "5837ba3a78b1d68a09ebd386a89136896ca1e7c97535455c8000b684bba96f58",
+        "back_sprite": "e5e181d369f531c7e22fe04b7ffbabe2fe2eed167b2591148bbbad2c78913538",
+        "normal_palette": "ebf54c469c7b050c379313aa3fa8cedf0ba7dd983eeae4f581f0bf0517917f88",
+        "shiny_palette": "ea9db6f188f6e58555f1e44259943dcb192d80250066b8d88f75cd9f2688cce1"
+      },
+      "front_animation": []
+    },
+    "1280": {
+      "name": "猛恶菇",
+      "source_symbol": "SPECIES_BRUTE_BONNET",
+      "species_source": "src/data/pokemon/species_info/gen_9_families.h",
+      "values": {
+        "front_coords": "88070000",
+        "back_coords": "880d0000",
+        "elevation": "00"
+      },
+      "assets": {
+        "front_sprite": "ca34e68032c01c33e44d19c987645a11d2c268819e9d504255fb4605f703f780",
+        "back_sprite": "689c94ca4b144ee405097c3d23d8462b301f6ba932442d927f8cbe13481acd79",
+        "normal_palette": "36624dc306148a84a54818528260a4d5b3ba2945c58a294abf60b76d51d798a9",
+        "shiny_palette": "0ed1edb6fcc90e2e3c9e7cc340107a31c410a0bd4f677f8fd934700fe4672a30"
+      },
+      "front_animation": []
+    },
+    "1281": {
+      "name": "振翼发",
+      "source_symbol": "SPECIES_FLUTTER_MANE",
+      "species_source": "src/data/pokemon/species_info/gen_9_families.h",
+      "values": {
+        "front_coords": "88080000",
+        "back_coords": "88010000",
+        "elevation": "12"
+      },
+      "assets": {
+        "front_sprite": "aec11b3697e832a51d926faf41762bdeb699f6beccff824b68d49bdba9cb0bdd",
+        "back_sprite": "5f4114558263404777f737a15b881add52403c45d2ab14a37e2f201794ca9f9a",
+        "normal_palette": "e19916a33e6a037b3809d1bcb9757e16a1378571a600976b58342dbef9dd1bdc",
+        "shiny_palette": "c8b7995485064383762c38a03751f8c1d110100b31c7d9ad3937befa1046c325"
+      },
+      "front_animation": []
+    },
+    "1282": {
+      "name": "爬地翅",
+      "source_symbol": "SPECIES_SLITHER_WING",
+      "species_source": "src/data/pokemon/species_info/gen_9_families.h",
+      "values": {
+        "front_coords": "88000000",
+        "back_coords": "88050000",
+        "elevation": "00"
+      },
+      "assets": {
+        "front_sprite": "f6ae102a5247ff70ad6b79088225fc135d503be5d444a00c6d3bfb8cc38bc058",
+        "back_sprite": "8355143d3fa6cbdfe0d87cbfe8cd1221cfa8f1f2daed02f47e6d8da710c40630",
+        "normal_palette": "15e6b6b45372b417b013d42a713b11f97faf85fbb2473e72a56f5e06aa79e7bc",
+        "shiny_palette": "129fef7d5351c2f7209d542ff31590e6f336a776f4d9fe8e716cf7c2ccb993b1"
+      },
+      "front_animation": []
+    },
+    "1283": {
+      "name": "沙铁皮",
+      "source_symbol": "SPECIES_SANDY_SHOCKS",
+      "species_source": "src/data/pokemon/species_info/gen_9_families.h",
+      "values": {
+        "front_coords": "88000000",
+        "back_coords": "88040000",
+        "elevation": "00"
+      },
+      "assets": {
+        "front_sprite": "71f47d9f43f16c0ee5f4552944318562b0fcc5079a157ad9e11b43576828b313",
+        "back_sprite": "9d5cb877ab0a2c29b05f761b70972c329cd8e0aade6be097cc07f1b295c3defe",
+        "normal_palette": "e9190b7f9e30d47bda5227c53e76c7c9e32177a281b6ebc1d4fdd303015f762a",
+        "shiny_palette": "17774d455982183129134bb151e894b6341293373fe888125ba0f469ad330cc9"
+      },
+      "front_animation": []
+    },
+    "1284": {
+      "name": "铁辙迹",
+      "source_symbol": "SPECIES_IRON_TREADS",
+      "species_source": "src/data/pokemon/species_info/gen_9_families.h",
+      "values": {
+        "front_coords": "88090000",
+        "back_coords": "88090000",
+        "elevation": "00"
+      },
+      "assets": {
+        "front_sprite": "0827c2201cbe448a2e0c96adc5784eb6594e9bf188f4d4b42ee37bf21451198b",
+        "back_sprite": "27f0ea55080e31e6f01b7bf203cf8f1f84d21618a9dd6dc6d55d0186faa11156",
+        "normal_palette": "90c7d11a5187434c9a3a2970d99f1140ce3fec0a374be4369538115c7bbab75f",
+        "shiny_palette": "b8b740f5160c5376987acf500d4e3c4244d02da51cb86fc5a219794c0578c7ca"
+      },
+      "front_animation": []
+    },
+    "1285": {
+      "name": "铁包袱",
+      "source_symbol": "SPECIES_IRON_BUNDLE",
+      "species_source": "src/data/pokemon/species_info/gen_9_families.h",
+      "values": {
+        "front_coords": "88080000",
+        "back_coords": "88060000",
+        "elevation": "00"
+      },
+      "assets": {
+        "front_sprite": "bf8e599e541539bff7fc3ed0da8242bf4df4c2da8a97ba4e5ae7e4535629bc49",
+        "back_sprite": "6c036b0d9de8653b83e6bc132a54347d63687f38d641e1a27c7f57e6dc747b9f",
+        "normal_palette": "698459d2d0ab1c3cc8f4f8210e18e4538b36680fc17bd5661980ccb5dea7cdca",
+        "shiny_palette": "8f16b5392031a1b827cce4b3d18d54e157ba9c4d6e23f8a5b2ab72922038a79d"
+      },
+      "front_animation": []
+    },
+    "1286": {
+      "name": "铁臂膀",
+      "source_symbol": "SPECIES_IRON_HANDS",
+      "species_source": "src/data/pokemon/species_info/gen_9_families.h",
+      "values": {
+        "front_coords": "88030000",
+        "back_coords": "88040000",
+        "elevation": "00"
+      },
+      "assets": {
+        "front_sprite": "89bcae75bfe8a3ca4e8289af9761bc830d19a06e840f6f79cc4e25e8c88f3724",
+        "back_sprite": "66daf7dc667276a4df209c5a3c6e70eb0c72b7ab8893ac73337fb2aba5e0ef89",
+        "normal_palette": "f8bc6c818ae686d0898c59a22485a94b8931f8df0015105f9dec67a64afd910d",
+        "shiny_palette": "3c68ad7fc277bf77c31a849e0c71661bc05db42821886184f55cf8270c0bf8a2"
+      },
+      "front_animation": []
+    },
+    "1287": {
+      "name": "铁脖颈",
+      "source_symbol": "SPECIES_IRON_JUGULIS",
+      "species_source": "src/data/pokemon/species_info/gen_9_families.h",
+      "values": {
+        "front_coords": "88030000",
+        "back_coords": "880b0000",
+        "elevation": "07"
+      },
+      "assets": {
+        "front_sprite": "f34cd83e2fa00520496249044c113d752c304ee4e9a66038d8360715861d2cb1",
+        "back_sprite": "08b59d084fe1bfcdc20c3c6c112b14a1c093c8efc2c60cd8f5162c9c75b7dbf2",
+        "normal_palette": "302ce025fc4a0294f08ee94812da6b2ae4db931c96b23092ed594e94448d324b",
+        "shiny_palette": "3b22affc37ce5de680e30aa378b9f61e000e2fa6ebea2d0643452943f8fad2f9"
+      },
+      "front_animation": []
+    },
+    "1288": {
+      "name": "铁毒蛾",
+      "source_symbol": "SPECIES_IRON_MOTH",
+      "species_source": "src/data/pokemon/species_info/gen_9_families.h",
+      "values": {
+        "front_coords": "88050000",
+        "back_coords": "88030000",
+        "elevation": "08"
+      },
+      "assets": {
+        "front_sprite": "0e2649d8dbe318527005607aed9fc9d3d1798678d7dbd941a010094ad4701120",
+        "back_sprite": "af2fb97a3808eb4ec94a1bb4a89b4ead96cd28330a61cb2827f12fc859281aff",
+        "normal_palette": "35aaf86104f520fadae4c11b3d40b47fb327a3e274d89cd07c2274be6f8d2f67",
+        "shiny_palette": "fd7ef7a8a4cba1091833ecbe9815a2538e76848cff717a1d3f0c9fecd1bea97e"
+      },
+      "front_animation": []
+    },
+    "1289": {
+      "name": "铁荆棘",
+      "source_symbol": "SPECIES_IRON_THORNS",
+      "species_source": "src/data/pokemon/species_info/gen_9_families.h",
+      "values": {
+        "front_coords": "88000000",
+        "back_coords": "88010000",
+        "elevation": "00"
+      },
+      "assets": {
+        "front_sprite": "537e68e24385cb602a74a6688504d952d5564d70917e1e3d22cd4a6fb723331a",
+        "back_sprite": "92c71971b48b8dd80f1b70cbf4ea4914b3484c4680c531d1e5c7beeeacf9e404",
+        "normal_palette": "e1bf43ab0020376969cef75062a6a31617479668d8208e399f69744b9428efce",
+        "shiny_palette": "7d9b86475c6574a3f2c986d2485af0ddbbb9aa464a637dd19e8b38f313177b61"
+      },
+      "front_animation": []
+    },
+    "1290": {
+      "name": "凉脊龙",
+      "source_symbol": "SPECIES_FRIGIBAX",
+      "species_source": "src/data/pokemon/species_info/gen_9_families.h",
+      "values": {
+        "front_coords": "880d0000",
+        "back_coords": "880d0000",
+        "elevation": "00"
+      },
+      "assets": {
+        "front_sprite": "f4b9ff1b29d958fae69584e2765c1dcbb318ab6e33debb1b8d184996155e5a03",
+        "back_sprite": "460a9c042284bdf4569901401095c7f1d11f9e24078d0add367b6c4beee15528",
+        "normal_palette": "15f78e77180ff50d17bd7416c5cc10d47a48166921a8a22ac5efbbe13944eab0",
+        "shiny_palette": "588001ed05fe828062761a75df7b08786c6c0276b402e8f99a2af12d3d6abdeb"
+      },
+      "front_animation": []
+    },
+    "1291": {
+      "name": "冻脊龙",
+      "source_symbol": "SPECIES_ARCTIBAX",
+      "species_source": "src/data/pokemon/species_info/gen_9_families.h",
+      "values": {
+        "front_coords": "88060000",
+        "back_coords": "880a0000",
+        "elevation": "00"
+      },
+      "assets": {
+        "front_sprite": "8e5a05910cd5cb573f4ad72fa0daf9f01a0aa1389dd701f19c57e90c71899058",
+        "back_sprite": "c1f92a11d0d7c84c86694cb452ccaaf5acddc424d0f02f3b1e38bf571a6cc4cd",
+        "normal_palette": "b5970f16f0fc27597a8f90e975193e6e5cc50f14276e12e87bec3314d53a25d1",
+        "shiny_palette": "d7bfee5c16c30424b401f4682a594a02d2dbaa17a356794442a7b185766b0f64"
+      },
+      "front_animation": []
+    },
+    "1292": {
+      "name": "戟脊龙",
+      "source_symbol": "SPECIES_BAXCALIBUR",
+      "species_source": "src/data/pokemon/species_info/gen_9_families.h",
+      "values": {
+        "front_coords": "88010000",
+        "back_coords": "88050000",
+        "elevation": "00"
+      },
+      "assets": {
+        "front_sprite": "49516db33902c138a740675927715ab3e04b39dbe72bb3b947b9e85be60e75f4",
+        "back_sprite": "bcbb56386e0a7100488cd3611472cd71c823927e95bb85c964106a30090104f3",
+        "normal_palette": "facc0473100d77bb1293efc605540312becc840de19741794098a7353e55f9a7",
+        "shiny_palette": "a9a03001295521c32c95581f63db5b1140d55661f44f5d919b6eb3229be4e9b7"
+      },
+      "front_animation": []
+    },
+    "1293": {
+      "name": "索财灵",
+      "source_symbol": "SPECIES_GIMMIGHOUL_CHEST",
+      "species_source": "src/data/pokemon/species_info/gen_9_families.h",
+      "values": {
+        "front_coords": "88040000",
+        "back_coords": "880f0000",
+        "elevation": "00"
+      },
+      "assets": {
+        "front_sprite": "948949ac4b99ee22323d5a476394aa2678cfca1fd7e8bda26092494677f0b4b9",
+        "back_sprite": "edabea44c3ab9bf60f0ff85603e34419af8e0cc27ee0b47cc5792410028fd0ab",
+        "normal_palette": "47ef88c7630ef84cef1af4d95628aabdb4e7663818114a7f914d18c4980a2e92",
+        "shiny_palette": "28db5545e9970c1fda3848a69d7a22953f08221b753d53a684be4dbef44a6c77"
+      },
+      "front_animation": []
+    },
+    "1294": {
+      "name": "赛富豪",
+      "source_symbol": "SPECIES_GHOLDENGO",
+      "species_source": "src/data/pokemon/species_info/gen_9_families.h",
+      "values": {
+        "front_coords": "88010000",
+        "back_coords": "88010000",
+        "elevation": "00"
+      },
+      "assets": {
+        "front_sprite": "30e54896be6101c7f69c57abb0dd7cd0eb994be469a32576933d1beeeafa0c44",
+        "back_sprite": "9904ab10aec58e345a088b988355a4a6a78649166fd7ca8c20c228a1c4ecbd0f",
+        "normal_palette": "d52525a9a09ad097efcefa33cf36fdde5e4d7b1e7189daa2448562da6a26b870",
+        "shiny_palette": "ac5cd1b0da64e564af3d7124218218760478f1e902eb31c3931c75f13a4f75b0"
+      },
+      "front_animation": []
+    },
+    "1295": {
+      "name": "古简蜗",
+      "source_symbol": "SPECIES_WO_CHIEN",
+      "species_source": "src/data/pokemon/species_info/gen_9_families.h",
+      "values": {
+        "front_coords": "88010000",
+        "back_coords": "88030000",
+        "elevation": "00"
+      },
+      "assets": {
+        "front_sprite": "e41bbdeb7b65443434702f207d02f500fb59e3b2dfd8760abbb9f5554b37ae09",
+        "back_sprite": "bc9e2a46c2095fe3b0334acce4ca4cc856b1ca088fcaf522c8bbca02dbf485b8",
+        "normal_palette": "997f9eaa60d98182fb12b8e90366c9d61caaea486a5d5c6dc45f25a4e23471da",
+        "shiny_palette": "38e73bcbe673e8bcc286d71c18de11687fb3b03f11131f377b486da983643a48"
+      },
+      "front_animation": []
+    },
+    "1296": {
+      "name": "古剑豹",
+      "source_symbol": "SPECIES_CHIEN_PAO",
+      "species_source": "src/data/pokemon/species_info/gen_9_families.h",
+      "values": {
+        "front_coords": "88050000",
+        "back_coords": "88050000",
+        "elevation": "00"
+      },
+      "assets": {
+        "front_sprite": "6adb67b3e4355d412035fa9e721ce1db8edf118ca74ec9187c02aab0a5a20684",
+        "back_sprite": "cb6487d0bb1b1920dfedc67b43f81669763e7c74d2faacad4a4dba621a449b82",
+        "normal_palette": "660c04da352c0993da265d5ec9debb568c62bc471b64b071f3fee15e6ec215de",
+        "shiny_palette": "8135c17b6041f040142abdf8a59cdc69fa2789da2f6454a1b8c8c692e01627d1"
+      },
+      "front_animation": []
+    },
+    "1297": {
+      "name": "古鼎鹿",
+      "source_symbol": "SPECIES_TING_LU",
+      "species_source": "src/data/pokemon/species_info/gen_9_families.h",
+      "values": {
+        "front_coords": "88000000",
+        "back_coords": "880e0000",
+        "elevation": "00"
+      },
+      "assets": {
+        "front_sprite": "cf9c751d1ffcb2832cca8a11302b07a7fc18f172f4f4ad792b1483c1f7ceae34",
+        "back_sprite": "62c4935c15e1c78f8b9dbbd59db6996d13209528860274d4b1c5656cc12c91f5",
+        "normal_palette": "76c99ab6f3aad591873db411d60ca962f6c62ce9882dcd4e6a237792f8bf8790",
+        "shiny_palette": "2651a2f2b9599ef5e535245f7f723d134272e5d46905a8af243aa033d2c363b3"
+      },
+      "front_animation": []
+    },
+    "1298": {
+      "name": "古玉鱼",
+      "source_symbol": "SPECIES_CHI_YU",
+      "species_source": "src/data/pokemon/species_info/gen_9_families.h",
+      "values": {
+        "front_coords": "880a0000",
+        "back_coords": "880e0000",
+        "elevation": "0f"
+      },
+      "assets": {
+        "front_sprite": "1c67a6f5beb4fec3fa0cde3634a61feff7fedd6d8b21082053d377f571ef605d",
+        "back_sprite": "b93f027f42c92aae0e274173cc67abcec9c402d677860c78e3023ba812357799",
+        "normal_palette": "965bb55fd195527835a0659cb53bdbdc64edf46feb2a01d0c52e553f8ee304c9",
+        "shiny_palette": "ffcbcc341760a5208640c30dad073dca4bba329e6b16411ca9cd2db2aded816e"
+      },
+      "front_animation": []
+    },
+    "1299": {
+      "name": "轰鸣月",
+      "source_symbol": "SPECIES_ROARING_MOON",
+      "species_source": "src/data/pokemon/species_info/gen_9_families.h",
+      "values": {
+        "front_coords": "88000000",
+        "back_coords": "880a0000",
+        "elevation": "00"
+      },
+      "assets": {
+        "front_sprite": "ce1dbe6810761ebf34a965ae35260a23832ddde2cb44ddf134fae7915d745b2b",
+        "back_sprite": "69f0581e2b22bcdc36f99a68e7664a5489aecd96d12fc3a08ff8c1a9245dc885",
+        "normal_palette": "9ad8a6c4a51263cd2bbc1f34a5a8107232f73e1bea18b117799cb9d528b6f9e6",
+        "shiny_palette": "f77d1ed1ae654b3a20a62e0570237f8f5a0dceabb7d70d6675afe4f24ebcd501"
+      },
+      "front_animation": []
+    },
+    "1300": {
+      "name": "铁武者",
+      "source_symbol": "SPECIES_IRON_VALIANT",
+      "species_source": "src/data/pokemon/species_info/gen_9_families.h",
+      "values": {
+        "front_coords": "88000000",
+        "back_coords": "88000000",
+        "elevation": "00"
+      },
+      "assets": {
+        "front_sprite": "b5eee96aab6be91285e339cb4054977fec8df163c15da88112dc8e5184b9271a",
+        "back_sprite": "13c8d5e94be786703234c7c6359b0a16eee47833eb18851957408b668adcbac4",
+        "normal_palette": "486802c2b35e5967525a1037f564ef60263226e1f81235dfa4cb10eb67b1fb36",
+        "shiny_palette": "22ad934cdecf20f7df672814f0b4ba87e3ba38b4c026ead0da4d204c446d7396"
+      },
+      "front_animation": []
+    },
+    "1301": {
+      "name": "故勒顿",
+      "source_symbol": "SPECIES_KORAIDON",
+      "species_source": "src/data/pokemon/species_info/gen_9_families.h",
+      "values": {
+        "front_coords": "88000000",
+        "back_coords": "88020000",
+        "elevation": "00"
+      },
+      "assets": {
+        "front_sprite": "0654ebafd3b99de3629fcb252d744ab3ae4d31fe3565309a698f51396711a10c",
+        "back_sprite": "470ec971c345caf9595422eadb886d846c033ce73db157cf4667ef80b5b5fca0",
+        "normal_palette": "bfcbef9da0de285db566e2eddf405a3a6008c9de23f1539619be9f41d04d66de",
+        "shiny_palette": "2c6ff55cf79ef4c43473ed3c18883e9c552fbfbd9c4f37e2ced9392043124789"
+      },
+      "front_animation": []
+    },
+    "1302": {
+      "name": "密勒顿",
+      "source_symbol": "SPECIES_MIRAIDON",
+      "species_source": "src/data/pokemon/species_info/gen_9_families.h",
+      "values": {
+        "front_coords": "88000000",
+        "back_coords": "88020000",
+        "elevation": "08"
+      },
+      "assets": {
+        "front_sprite": "8993982935f3bdae78b9b78fe6229dbecbc5efd6bbef802c1cea0086017ebee3",
+        "back_sprite": "b8019122af942cf2fc1bd4b310195f4f1b62d0403baf7fcb68315db6e25a3055",
+        "normal_palette": "9f706852143abd1ce16031773c3d69000a7e3b22cb31ba0a46af93209241b730",
+        "shiny_palette": "ff8f7a1e4dc8d7686836ed4ee188b95db3d363e6111c88b6fa731ff3bada9222"
+      },
+      "front_animation": []
+    },
+    "1303": {
+      "name": "波荡水",
+      "source_symbol": "SPECIES_WALKING_WAKE",
+      "species_source": "src/data/pokemon/species_info/gen_9_families.h",
+      "values": {
+        "front_coords": "88000000",
+        "back_coords": "88000000",
+        "elevation": "00"
+      },
+      "assets": {
+        "front_sprite": "2d90b58258c4c73d2b3b935841b21379c6b3ae0b7e9552f5ad4309a9d722e0b2",
+        "back_sprite": "5537cd9fd3f17f6988bd82218ffcbe043a43bc374698980fe4a8689de29c56b9",
+        "normal_palette": "adb011d1fb4cbb9a3944d73a0c7921bc2f9ae87d38ee733a309a16eebcf66764",
+        "shiny_palette": "258d5ecd6e04fe3851babef7726ac7cb16b84745a6ddc0b49ec92c6e380b627f"
+      },
+      "front_animation": []
+    },
+    "1304": {
+      "name": "铁斑叶",
+      "source_symbol": "SPECIES_IRON_LEAVES",
+      "species_source": "src/data/pokemon/species_info/gen_9_families.h",
+      "values": {
+        "front_coords": "88020000",
+        "back_coords": "88070000",
+        "elevation": "00"
+      },
+      "assets": {
+        "front_sprite": "c8755ca83adedfaf3f5770f83d52c8d46f1fdc44be3d3a61405e4b4200e24706",
+        "back_sprite": "c7d5ee761124b54b114fe20e5475ec2ca80ddfa267eceba14edc7afc77fa066a",
+        "normal_palette": "23192276c546ce54160f056d454a4cff834690e95b86b49f7e685a3b7df3146d",
+        "shiny_palette": "2de9a3d97dc8559827237cd3c085f8ff8379312e57c5518386dd2d939e65550c"
+      },
+      "front_animation": []
+    },
+    "1305": {
+      "name": "裹蜜虫",
+      "source_symbol": "SPECIES_DIPPLIN",
+      "species_source": "src/data/pokemon/species_info/gen_8_families.h",
+      "values": {
+        "front_coords": "88050000",
+        "back_coords": "88010000",
+        "elevation": "00"
+      },
+      "assets": {
+        "front_sprite": "8345a9aaf43f052b44baa81cdb14bf54dc8ddafbe30a24eb9f63478b0b58830d",
+        "back_sprite": "2e994f409915ad798fc193224cf983a3b6cd20da253f609d99f8ec811c0e6c5a",
+        "normal_palette": "fbd877686b567553eb805f9ba279bc495b3a96040ae494a71979a265ef1ade0f",
+        "shiny_palette": "0702378abcd0746afe7eed4e602175a8f1a2887beec691e7b9d48ea7e66473bb"
+      },
+      "front_animation": []
+    },
+    "1306": {
+      "name": "斯魔茶",
+      "source_symbol": "SPECIES_POLTCHAGEIST_COUNTERFEIT",
+      "species_source": "src/data/pokemon/species_info/gen_9_families.h",
+      "values": {
+        "front_coords": "88090000",
+        "back_coords": "88020000",
+        "elevation": "0a"
+      },
+      "assets": {
+        "front_sprite": "cd54c7e4f5381248c4b80909bb8dc3cb9b47e4e36257ca1ed3ee6ab1b706f48d",
+        "back_sprite": "90f30dddb6997a72cc13c65b083f5da72011b6eca3161b0300efbb32690d444b",
+        "normal_palette": "9115b6124fd3f0e41524afcc92876eb6611e123fef59a1fd8ddec523b1fa695a",
+        "shiny_palette": "f2e242328ce65e087bfbaf08c34916d1e4a6449cfb3e50e6a44e817b3ed3189e"
+      },
+      "front_animation": []
+    },
+    "1307": {
+      "name": "来悲粗茶",
+      "source_symbol": "SPECIES_SINISTCHA_UNREMARKABLE",
+      "species_source": "src/data/pokemon/species_info/gen_9_families.h",
+      "values": {
+        "front_coords": "88050000",
+        "back_coords": "88010000",
+        "elevation": "0a"
+      },
+      "assets": {
+        "front_sprite": "b1a2a07d86c97f8a0c03b7a2512b2cfcf24e064d9c70b507a3b95d14ab99114a",
+        "back_sprite": "2a4b6c5a11f0c4ab9e12e7a405490645a632173cce01cd140c59b2841b53c62b",
+        "normal_palette": "952bb3d550f2161a8a119b7514e86f06a031a46fa84695fab9ff54657b5fa175",
+        "shiny_palette": "69d54ed28327a12c063912f63b65ae806c667531b370afee8721df42362a2265"
+      },
+      "front_animation": []
+    },
+    "1308": {
+      "name": "够赞狗",
+      "source_symbol": "SPECIES_OKIDOGI",
+      "species_source": "src/data/pokemon/species_info/gen_9_families.h",
+      "values": {
+        "front_coords": "88020000",
+        "back_coords": "880c0000",
+        "elevation": "00"
+      },
+      "assets": {
+        "front_sprite": "80261e2599fad8d073cdf2d0771084ca22800bde3763f41a380d78f1d56196e4",
+        "back_sprite": "f15f14dfddcef516e2e3160e062a6f77193a58e7731f370c822a5a9ae9486408",
+        "normal_palette": "22426c2c8a6ffef314de750957257e7d71f468d333c47603d0f30db1a5b1932f",
+        "shiny_palette": "09f3229882e34d0c9cb5403ae930f8c9604f71237c562e8bdcd41cd966ec0add"
+      },
+      "front_animation": []
+    },
+    "1309": {
+      "name": "愿增猿",
+      "source_symbol": "SPECIES_MUNKIDORI",
+      "species_source": "src/data/pokemon/species_info/gen_9_families.h",
+      "values": {
+        "front_coords": "88050000",
+        "back_coords": "88020000",
+        "elevation": "00"
+      },
+      "assets": {
+        "front_sprite": "c870cf559d5f179c00af25eaf2de9924b3c9446108d37a71467ac6553184bbcf",
+        "back_sprite": "45a9b83bf26fd419584717b3815f5488a37627b0f92d86abe1ee36b2885855b9",
+        "normal_palette": "a99dede234e58f4c69487e921fa54b955cabb9d3286f073ab1ea1c2a8a4eba5f",
+        "shiny_palette": "a6c52c77c1eb4ca66fa74ddc0cd6f9c4efd748bd33e5fefa007e1874998e1b2c"
+      },
+      "front_animation": []
+    },
+    "1310": {
+      "name": "吉雉鸡",
+      "source_symbol": "SPECIES_FEZANDIPITI",
+      "species_source": "src/data/pokemon/species_info/gen_9_families.h",
+      "values": {
+        "front_coords": "88010000",
+        "back_coords": "88000000",
+        "elevation": "00"
+      },
+      "assets": {
+        "front_sprite": "b39371956fe954da8172cfe73b1f58ab39e90e024957442e227d9d67a18ba687",
+        "back_sprite": "67559cf85396c789deddaaace8486970a29943808741beb9a238fee52eede62d",
+        "normal_palette": "c1a10056ed42accd248c163c7eb43ebc682b1864fb91caa4a004ac1dbb4c2c7a",
+        "shiny_palette": "827bc43c09b440302cdd33dda6b171312edbbd9670509f4dc2f6082ecbddd7c4"
+      },
+      "front_animation": []
+    },
+    "1311": {
+      "name": "厄诡椪",
+      "source_symbol": "SPECIES_OGERPON_TEAL",
+      "species_source": "src/data/pokemon/species_info/gen_9_families.h",
+      "values": {
+        "front_coords": "88020000",
+        "back_coords": "88000000",
+        "elevation": "00"
+      },
+      "assets": {
+        "front_sprite": "8962a3ce209b453c6635d7dd3e1026fedd2000911a80bd0ac7b22b60cd490df5",
+        "back_sprite": "db0b721e2fd75c8be1d287092a82504a6b0a32a8fc4309f6a5b6d6549b9b1ac8",
+        "normal_palette": "bca730fb637830d8169f1cbd75ad9f660209fb4f656c845a700d97b96c5134dc",
+        "shiny_palette": "131597d2d8146e1ae414008a9abde337d0d017fa7c9a5bd5cd4a0fc9c078e170"
+      },
+      "front_animation": []
+    },
+    "1312": {
+      "name": "铝钢桥龙",
+      "source_symbol": "SPECIES_ARCHALUDON",
+      "species_source": "src/data/pokemon/species_info/gen_8_families.h",
+      "values": {
+        "front_coords": "88000000",
+        "back_coords": "88070000",
+        "elevation": "00"
+      },
+      "assets": {
+        "front_sprite": "8e45bbd7b47df7a8b85c37163db6fe2cfae8b3d5a0c581e15ebd255a543a4b73",
+        "back_sprite": "38eaac771e3fbe0f77f8134f8373454957f9d711361768d7232223cf38018a56",
+        "normal_palette": "87b5cf79e03f52f1d27cb9da028dd4746d1f9f51c8f7865dbba262d01ccb1f88",
+        "shiny_palette": "cd643978ef963b4d8cc7a859c0556e49bab09617c9dcd28b56a0ad9e9374d2a8"
+      },
+      "front_animation": [
+        "ANIM_V_SQUISH_AND_BOUNCE"
+      ]
+    },
+    "1313": {
+      "name": "蜜集大蛇",
+      "source_symbol": "SPECIES_HYDRAPPLE",
+      "species_source": "src/data/pokemon/species_info/gen_8_families.h",
+      "values": {
+        "front_coords": "88000000",
+        "back_coords": "88020000",
+        "elevation": "00"
+      },
+      "assets": {
+        "front_sprite": "26fbfedb5d0e8239a92992b1c71f98c949141afb95a392169283c27f022de70c",
+        "back_sprite": "d4363fc783ecd0e2545dd9b5df15ffe9a5e77bbabc7701730acd513723c3e8b0",
+        "normal_palette": "3979c67b42864bbf508fa26c968774d1d1d7a1fd06f3605536659fef6816a266",
+        "shiny_palette": "8918f31ddca7396b26981732377142c6a66ef4647434ef4e3d447c836078030e"
+      },
+      "front_animation": []
+    },
+    "1314": {
+      "name": "破空焰",
+      "source_symbol": "SPECIES_GOUGING_FIRE",
+      "species_source": "src/data/pokemon/species_info/gen_9_families.h",
+      "values": {
+        "front_coords": "88020000",
+        "back_coords": "88060000",
+        "elevation": "00"
+      },
+      "assets": {
+        "front_sprite": "1c08550a9e8a8378d42d8fec61af3fb5d9677f9806f303947042304d96343111",
+        "back_sprite": "03cdfc6fed0d07114627e3aea475effd91fbd6478b13e8c3e8d5f845cc3ff663",
+        "normal_palette": "355b51677b7c33193d4ec5b2e08f3338297ac08bc1fdcd94f9220975155e5320",
+        "shiny_palette": "1f5f03e0fd2a0caa567d0b194a9c1d56afbf1fcbac53577d14a65ab8992cb2c3"
+      },
+      "front_animation": [
+        "ANIM_V_SQUISH_AND_BOUNCE"
+      ]
+    },
+    "1315": {
+      "name": "猛雷鼓",
+      "source_symbol": "SPECIES_RAGING_BOLT",
+      "species_source": "src/data/pokemon/species_info/gen_9_families.h",
+      "values": {
+        "front_coords": "88000000",
+        "back_coords": "88000000",
+        "elevation": "00"
+      },
+      "assets": {
+        "front_sprite": "8edaf255e79374485d01d1ff50d241e31f284b95ff5fbd84fb908957b5b0ffba",
+        "back_sprite": "a09c026adfc3f9c45cf3f45d59540a269a52e24c17e94358d75e1d95dcd2c412",
+        "normal_palette": "d4fe236367d27c0a6731861384791f02659cb7f8ccf7355b793943aa9f39bcd7",
+        "shiny_palette": "0bf36dccf30bde538f62be04b8d5eeb6639bb4fc41a4ba7ab1bac2089a1aec60"
+      },
+      "front_animation": [
+        "ANIM_V_SQUISH_AND_BOUNCE"
+      ]
+    },
+    "1316": {
+      "name": "铁磐岩",
+      "source_symbol": "SPECIES_IRON_BOULDER",
+      "species_source": "src/data/pokemon/species_info/gen_9_families.h",
+      "values": {
+        "front_coords": "88030000",
+        "back_coords": "880c0000",
+        "elevation": "00"
+      },
+      "assets": {
+        "front_sprite": "10465192a88d886e417ddb1d8857fa11f0d84b5e1973d6221bad96059436a547",
+        "back_sprite": "076c79df78cbc30c1d8a8945a382c84e137d740e397e6c547222cb132787845b",
+        "normal_palette": "90f60c3912f656a8c74ca038c923b1826a5bd852de6d80b986828fa6804fe229",
+        "shiny_palette": "ef9315caeac37db8d74d188289d9f67a23220c0bbe1b2a6cc0342871ec068478"
+      },
+      "front_animation": [
+        "ANIM_V_SQUISH_AND_BOUNCE"
+      ]
+    },
+    "1317": {
+      "name": "铁头壳",
+      "source_symbol": "SPECIES_IRON_CROWN",
+      "species_source": "src/data/pokemon/species_info/gen_9_families.h",
+      "values": {
+        "front_coords": "88000000",
+        "back_coords": "88020000",
+        "elevation": "00"
+      },
+      "assets": {
+        "front_sprite": "45bc36cc31e3c0fd4f48242e842d817580a59dba194ac74ddb8b2574644885e4",
+        "back_sprite": "460cf775c47273e91e5f56a92aba17f29c4a50d0719abed49f163024eb78d24b",
+        "normal_palette": "f1fce54368d4b5910d24575dc13426753e58017cb849a3b42d011c0ff5dcf688",
+        "shiny_palette": "a97db064aaee54e6fa45241d9f4b3d4718c08c3e4db0ea27204a9518699132e0"
+      },
+      "front_animation": [
+        "ANIM_V_SQUISH_AND_BOUNCE"
+      ]
+    },
+    "1318": {
+      "name": "太乐巴戈斯",
+      "source_symbol": "SPECIES_TERAPAGOS_NORMAL",
+      "species_source": "src/data/pokemon/species_info/gen_9_families.h",
+      "values": {
+        "front_coords": "880a0000",
+        "back_coords": "88090000",
+        "elevation": "00"
+      },
+      "assets": {
+        "front_sprite": "7e943bb559dcb10119897b91e55a81fae49574fccddfb818c6c1dc01e054df6c",
+        "back_sprite": "f13b4eeaef47f85c515be034980676d0af5cbdb81f7d14cf45b5bc92a3d4b80e",
+        "normal_palette": "b81fdb4e14a587848b0c151fec4afe522683da6d0196d6150754104d023a8ee5",
+        "shiny_palette": "90abd10a328db46d9aa415130638c4d403aa7b0f52b654c1e9410197095f838e"
+      },
+      "front_animation": []
+    },
+    "1319": {
+      "name": "桃歹郎",
+      "source_symbol": "SPECIES_PECHARUNT",
+      "species_source": "src/data/pokemon/species_info/gen_9_families.h",
+      "values": {
+        "front_coords": "880d0000",
+        "back_coords": "88050000",
+        "elevation": "00"
+      },
+      "assets": {
+        "front_sprite": "baf3d615bb69c9e2313e39b9e360c47ff93e9ee7e38d57dbd410773b1e0fbee5",
+        "back_sprite": "3a90ec1377ff195783d89e14b43d8bf6c3295d1565b7d3e5336a7bdde169f673",
+        "normal_palette": "5703acc81b6cf70eaaa956da26f5f17c9fd3d84ff0ad1456a10f224d7393bd95",
+        "shiny_palette": "56326aacafe418e7f36f08c456c3f3dad9566f1b810a5e6d75d0dbaf148cb4f5"
+      },
+      "front_animation": [
+        "ANIM_V_SQUISH_AND_BOUNCE"
+      ]
+    }
+  }
+}

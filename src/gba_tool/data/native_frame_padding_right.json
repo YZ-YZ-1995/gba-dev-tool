@@ -1,0 +1,69 @@
+{
+  "format": "native-frame-padding-extension-1",
+  "source_sha256": "54fcca2edaeb359867d7bd3fc5bd88687e84ea069488be1b0a011bb3eefae6cc",
+  "verified_working_sha256": "b29a1957575239d4969cab6e53c426abbf1dfe69106f6705ff6c6ddcb1f0b37d",
+  "range": [
+    16073912,
+    16075416
+  ],
+  "retained_source_sha256": "c0d68c424753a9f6033e8a0a1f9a04e35b1340fb5a3b9a6e5527fa555ac00ce7",
+  "references": [
+    {
+      "site": 14228583,
+      "word": 150292209,
+      "source": true,
+      "start": 14226840,
+      "end": 14228920,
+      "kind": "complete_rooted_LZ_stream",
+      "sha256": "c71fcb94a3eba9fa8b08f0f3c6e7d43916a8d0fef4f72fe2f04d9693ebd884bc"
+    },
+    {
+      "site": 19385105,
+      "word": 183847430,
+      "source": true,
+      "start": 19383752,
+      "end": 19385525,
+      "kind": "complete_rooted_LZ_stream",
+      "sha256": "a1fe6b41a8aa7fd322d7b02421b0fcb5b50aa43d4c58dd5a561179f16cde7549"
+    },
+    {
+      "site": 22174217,
+      "word": 150292204,
+      "source": true,
+      "start": 22173160,
+      "end": 22174721,
+      "kind": "complete_rooted_LZ_stream",
+      "sha256": "bc176644bcb0beff96e95c2210fdddf6cd27770f6d35bf23e12065d0f94bdf0d"
+    },
+    {
+      "site": 14228583,
+      "word": 150292209,
+      "source": false,
+      "start": 14226840,
+      "end": 14228920,
+      "kind": "complete_rooted_LZ_stream",
+      "sha256": "c71fcb94a3eba9fa8b08f0f3c6e7d43916a8d0fef4f72fe2f04d9693ebd884bc"
+    },
+    {
+      "site": 19385105,
+      "word": 183847430,
+      "source": false,
+      "start": 19383752,
+      "end": 19385525,
+      "kind": "complete_rooted_LZ_stream",
+      "sha256": "a1fe6b41a8aa7fd322d7b02421b0fcb5b50aa43d4c58dd5a561179f16cde7549"
+    }
+  ],
+  "dependencies": [
+    {
+      "start": 16073904,
+      "end": 16073912,
+      "sha256": "12a3ae445661ce5dee78d0650d33362dec29c4f82af05e7e57fb595bbbacf0ca"
+    },
+    {
+      "start": 16075416,
+      "end": 16075456,
+      "sha256": "6ee0ad8d105b2a43874e2b75f26b8bdc2d42f7178e90362ebaf338e537f31267"
+    }
+  ]
+}

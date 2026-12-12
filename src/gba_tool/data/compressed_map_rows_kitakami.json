@@ -1,0 +1,1600 @@
+{
+  "format": "next46-map-row-extension-1",
+  "source_sha256": "54fcca2edaeb359867d7bd3fc5bd88687e84ea069488be1b0a011bb3eefae6cc",
+  "verified_working_sha256": "21abfcef0e8bfb68ee0508534a373a6c1fcbcd5c4e6195feafb0f63a5dfd878e",
+  "parent_manifest_sha256": "646256c6a18c15ea0fc0416b4a055cc6b904e8b2234c793a43360f263fb3136d",
+  "rows": [
+    {
+      "start": 14798516,
+      "end": 14806832,
+      "width": 66,
+      "height": 63,
+      "sha256": "5b828e5c6cc142271e01fab59d5d0437f3ac523eebaa32db2382ea92ec9c83bc",
+      "owners": [
+        [
+          34,
+          79,
+          14798480,
+          14806832,
+          66,
+          63,
+          14798516
+        ]
+      ],
+      "free_start": 14803432,
+      "free_bytes": 3400,
+      "payload": "4c5a4d317c20000042003f00bccfe108bccfe108d4cfe108f4cfe1081cd0e10848d0e1087cd0e108d0d0e10830d1e10894d1e108ecd1e1083cd2e10888d2e108d0d2e1081cd3e10870d3e108c0d3e1080cd4e10854d4e108a8d4e108fcd4e10848d5e108a4d5e108f0d5e10848d6e10890d6e108e4d6e1082cd7e10878d7e108d0d7e10824d8e1087cd8e108c8d8e10818d9e10878d9e108ccd9e10824dae1087cdae108ccdae10814dbe10868dbe108c4dbe10824dce10884dce108dcdce10838dde10894dde108e4dde1083cdee1088cdee108e8dee10848dfe108a8dfe10808e0e10858e0e108a0e0e108d4e0e10814e1e10844e1e10870e1e10890e1e108b0e1e108cce1e108108400003f71141001f001f001f001f001f001c0f001f00110840000217114300193147914f001dff001f0019400415001f001f001f001001084000020711430017214931479e3c001f001f00194147b6015f001689f2013f03371a001000000108400002871143001720001931479e38001f001f00194147b8015f0010ba7307914f03370007390010000001084000028711430017220019314ee1315ef1510037914d001f0011994147b6015f01b713050015493a01770803594207b00000010840000007114711493147914107d14722001d615d7159010030d3030018f3101308a7001071401401104000378c200379001ee15ef151003790114941470147130500177720061301d10177b402f3025107f00108400000071147114721493140479147d14720001d41524d51510030d3050018f31030130ce31cf3110070001e4100b00099001ff143007d61520d7151003013070147b810051b730b430bf303059e3301d201740019414700001107f00000010840000047114711472000193141079147d0007d615d7159c10030d3090011011900bb53101013001308f3104200530861400050011e415e51580100301307814ee15ef0015b730b430bf30799100597a14301d78147940011494147000017b20090000108400000471147114722001931401ee15ef15d415d5200309c631c73110030d30100102e415e5150d30700b0100300130ce31cf31015830100107000fd001d615d799a0158f31403f303114700001047b14791494000700108400000471147114724001d61520d715d0030d300130042030010001b53101308f703110093007301d0d30ce312ecf150003310027100b4021e43815e52015d003504170147b021479149414700001108400000471147114724001d41524d515d003013030018f31180130b500037001e415e500150d300d30d615d77f1500031029100b4031500d500370258010470d3078147914942014702001108400000471147114724001d61524d715d00301303001ce3102cf3101308f3110070d43309001e415e51500032029f040071017400d9003d415d515c8203f401f70143001000000108400000471147114724001e41520e515d00301308f310d02300d30d615d7000b018d2007c631c7001350010160013c07143007701b103d1011b5316904403b30470d2017701430010000001084000001931479147d14722001280d301001010001b5310d4030b001e415e5158f31218f311007d615d7157019228f313031071401203b8f9c403b0604204d70012043d41502d515ce31cf311031704014300110840000007214931479147d14407200010d300d30d03140d18001d231013001300cc631c73150031023d41522d5157013cf31ce30031578ce500b2027f001104bd615d764151003100d70143001000010840000007214721493147914407d00070d30d031c83110ca31e16001e231ce3102cf31d615d7155003011c30e014100fb003f0030d30a0f001010001d415d515e42415e5201f70143001001084000020721410019314ee15ef00150130e031e131e21431013010018f2007d61504d715e415e56003e0143e0130100fa003f003004b30010df23001200d504f50137014300100108400002072143001d615d7150100300130ce31cf310d04300d308f31100d04300ad415d515100f012001d00531d131d231500fb50023dc800140130420430003201dc63179c7202f400f404f30417014300100108400002072143001e415e515b500310130d615d7150d42303001c631c731500f010030d031d131c831ca1631e231100f8f002b1001ce3f31cf600f300130430003904f20071901308f604f101b70143001000010840000247214300101303001e41508e5150d303001d615d70815d415d5200fd031c80031ca31e131e231b57031101f8023602fc631c731fe40432037804f1007200f404f206b704014300110840000207214300107140130ce0031cf310d300d30c62031c72007d415d515d60015d7150130d031c80031ca31e231013001303004401f3001e415e515fc500b102b1043400b501700330604b23007012017500b7014300100000010840000207214300101300130d60215d7150d300da007d40015d5150130d831ca1831e23110235027e0140d4330d001e415e515503b3037630120175007b5310120175013207014300100001084000020721430010130b531e40115e5150d300d301007008f310130d415d51500d615d7150130e03170e2000f1001501fc631c731afd003b540330d002700372023102f16ce31cf2007014017500b704014300100000010840000227214300101300d2001012030016007d615d715d41015d515100bce31cf3100b5310130c631c731ef501bd0035017e0004d0037a0133053e42017200b104b7014300100108400002072143001ce31cf310d10300d301007c631c731801007d415d515d615d7041501308f3130070130c310071027e415e5159003102bf81033000b6027400b202bd51487990001d614503f101770143001108400002072143001d615d715011830013010079003d415d5802017e415e5150d300d8160078f310130b5313007c390371013ce31cf3100370027f2500170270017603f70143001108400002072143001e415e515011830b53110075003d415d50015d615d715b53101593010010d7001000d8f312009bf00338f001f002b202f101100332037e4a02f400190177014300100001084000020721430010d300d308f083101300d60010430d60015d715d415d5150160301001701bc631c731ce2231cf20030e300e0019e07014102b0003202be415e515fe1003102750031017102f104f50477040143001001084000020721430010d300d30ce0831cf31010007c631c78000070130d415d515d60b15d7158f200de000233001c31013500316140f14502b1003a81043b5202f01a02701308f6431600b4047701430010000001084000020721430010d300d30d60115d7150130b53130074001200fd415d515ce3121cf31100fc631c7311003e61013400300271614502b50030dc3000f1033e415e5154003204fc9000740338f31106f701430010000001084000020721430010d300d30e40215e5150d30016007d40215d515d615d7200301f0000f000b500f8017b5318f31e93033102f303b0d202be0140035f90001101f5001504b10237014300110840000227214300101300de001d60015d715d415d515e40115e515d514d6141007e24003101720038314644001845814102fe04049101b0130010430ce31cf3170078f31e41017100b102370143001108400002072143001ce31cf310d02300d30c631c720078f00310130d415d515d61715d715100f0100011007300b30e0140017201b8914ac1400a110a110ac1474149e102f0130303d101b1043100701f2000f4047100f605370143001000000108400002072143001d615d7150d12300d301007013010018f4431100bd415d52017ce3121cf311007c631c731101dc00017201b8914a11098145a9a0005746043501f01000be43915e50013b007500b70143001108400002072143001e415e5150d18300d3030073001d415d50015d615d7150130014c30b007b5310007201b891404a110a814aa00057414c1002f003b8f31ce31cf101fca0047b0010604100501200104900003701430011084000020721430010130b5310112308f3110070d303001d60015d715d415d5150101300130e415e515101bf00007200f0017201b8914ac1400a110a110ac147414e4002f202350370d30f0010430c8103d306d70143001108400002172143001ce31cf31100304013001300d4001d41500d515d615d715013078b5301780010017201bea15e92715e82003eb15102f002760370fc631c731102b50071063906720701430010000108400002172143001d615d715100306013001300d4001100fd40015d515ce31cf31d00131d231c631c7311017fc10070017201b5037803f2037e41572e5a00f104fd02770143001108400002172143001d415d5151003008f3101300130b531080d300d30100fd615d7872003d831da31100710170013e0501710336003e415e515ce1f31cf3110071045800710372007c840032067701430010000108400002172143001d615d7151003000d308f310130d03108d2310d30100fe415e5842003d831da311007e014230d301007d415d510031033c85003001b013030430d3001824001ce31cf3101600db5c80055701d70143001000000108400002172143001e415e5151003000d300d300130d83101da310130d415d5200f3c8f3150110001000d1013d61538d715000310336003ce31cf41313043e014d031d2002f20060410238f31d031d12a31d2203f0d2001b5200b70401430011084000020721430010d300d30c61031c73110070130d83100da310130d615d715c1200f2011c931d23101200b801013e415e515d415d59f201f8f312013402f20011041204b801023d031c831ca31e20e31ce31cf1041202f100b70401430011084000020721430010d300d30d61015d71510070130d83101da310130e415e5400f000430e031cb31c93114d131d200170d2001e014fc302f6001102f500f20415053d83104ca31e23101200b0130c81001300b701430011084000020721430010d300d30d40015d515c631c731010c30d831da0005100107142001303001e031e131cb0131c931d2310d30300102e415e5150d3070018f7831502b60412023100bce31cf6931105f100701406b7014300100001084000020721430010d300d30d61015d71510030130e03102e231b53101301001070314ce31cf3101001f101706cb31c931d200193001d03231d1b001001b8f31102fd82131c96013c831da31105b9250038f31306b7014300100001084000020721430010d308f31e41215e515100301307001b500310130d615d71506c000211001e031cb31c93141d14001c831ca31e1a00150e2402fe0c015d415d515e45003104710677014300100001084000020721430010d3001308f1031013010016a316b31c0300d3001d415d515c63120c73110030d30e031e1a38001e20025ce31cf202b50090ce415e515303b7015d61520d71550030d300d306828146900017020010010840000287214100199a0016a316b4031300981140130b53108d615d71550030d30010530ce31cf31500301000ff030177009c0012015d415d51510e415e52003c631c7310570146b146900017000011084000002721472149930b00101213001200781148914100b08e415e5151003d415d521150d000fd615d71550031e01300d101f001770095001c61e31c73110030037102b0019ce0831cf310d203f70147002146b14691469000700108400001072146940016a148f3101043001308f3105000585100989148914100f01000b420d0001d615d7151007e41315e5155003b5310011001f07b531ce31c7000b4001602fd84003202b0110110005d415d51415701410016b20790000001084000020691430016d147214070214013005300100018f0031b53101308914890a148f310d20110d0001e40615e5150d309001101b042230012001d615d7801dc60131c731d415d5154003d210190055ec0041b531102970501430017100011084000028711430017200010530010a300430060007050005010030891489140d300d9700158f311007fe0013300b30010ece31cf3100111001002fe41415e51530138f0015d61539d71590030045001bf515102b03d415d51570142001207b108400002271143001721469c0016a20148900010d3001308f083101300d00010615010c30b531012011100fd6152ed715100d0d40015013101fe41e15e51590030043601b10077060142001207b000010840000287114300169c0016d1472201489c0136a140d30010a30b5310100050d0001e41015e515100bc631c731805003d415d515ce31cf3931cef003601b10377014200180207b108400003571141001f00172000169a001416d00110d300d3001700181200db531d615d7155003d6f003f00368204f701001206b108400003171141001f001721469a001106d147200010d30043041012001b53101300d000100ce31cf31d415d515e25003f003f00370146b205370201470206b108400003471141001f00169a0016d145072000169e0016a14d61538d7159003f003f00370147028146b203f70206b0010840000357114f001f00172000169e001436d0015e415e5159003f00396f003701410016b1043205d00000010840000317114f001f001721469e0017b6d2015f001f001f001701001605d0010840000347114f001f00169e0016d147b724015f001f001f001700001505d0010840000387114f001f001f001721469f46001f001f001f00170604b108400003b7114f001f001f001699001f001e0f001f001604b000000",
+      "former50": false,
+      "references": [
+        {
+          "site": 310705,
+          "word": 149022673,
+          "classification": "exact_typed_data",
+          "source_present": true,
+          "live_present": true,
+          "origins": [
+            {
+              "start": 310704,
+              "end": 310710,
+              "proof_module": "exact_native_thumb_opcodes",
+              "sha256": "697d88cbe7667df46d44578959a483cdbd22322c486b588b548518f1e0373581",
+              "source": true
+            }
+          ]
+        },
+        {
+          "site": 7090853,
+          "word": 216128227,
+          "classification": "exact_typed_data",
+          "source_present": true,
+          "live_present": true,
+          "origins": [
+            {
+              "start": 7088760,
+              "end": 7095105,
+              "proof_module": "gba_tool.legacy_static_icon_compaction3",
+              "sha256": "06bdf76871527f9022b693027937421be9811dbfa053e88f6c778a4f4d4b7951",
+              "source": true
+            }
+          ]
+        },
+        {
+          "site": 7261844,
+          "word": 216131349,
+          "classification": "exact_typed_data",
+          "source_present": true,
+          "live_present": true,
+          "origins": [
+            {
+              "start": 7253264,
+              "end": 7267272,
+              "proof_module": "gba_tool.legacy_static_icon_compaction3",
+              "sha256": "34cb8108cb477d65f18796db2ba554b78528c8d82daa0eb67d74a0dff4ab8353",
+              "source": true
+            }
+          ]
+        },
+        {
+          "site": 7266757,
+          "word": 182576584,
+          "classification": "exact_typed_data",
+          "source_present": true,
+          "live_present": true,
+          "origins": [
+            {
+              "start": 7253264,
+              "end": 7267272,
+              "proof_module": "gba_tool.legacy_static_icon_compaction3",
+              "sha256": "34cb8108cb477d65f18796db2ba554b78528c8d82daa0eb67d74a0dff4ab8353",
+              "source": true
+            }
+          ]
+        },
+        {
+          "site": 7267029,
+          "word": 216127186,
+          "classification": "exact_typed_data",
+          "source_present": true,
+          "live_present": true,
+          "origins": [
+            {
+              "start": 7253264,
+              "end": 7267272,
+              "proof_module": "gba_tool.legacy_static_icon_compaction3",
+              "sha256": "34cb8108cb477d65f18796db2ba554b78528c8d82daa0eb67d74a0dff4ab8353",
+              "source": true
+            }
+          ]
+        },
+        {
+          "site": 7324187,
+          "word": 216125421,
+          "classification": "exact_typed_data",
+          "source_present": true,
+          "live_present": true,
+          "origins": [
+            {
+              "start": 7319784,
+              "end": 7337561,
+              "proof_module": "gba_tool.lossless_sprite_tail_batch",
+              "sha256": "52ab10e4dab1acb1464242c56f7b7b47fcb78cdc8665829b3d6742518a43d1f7",
+              "source": true
+            }
+          ]
+        },
+        {
+          "site": 7401165,
+          "word": 149024019,
+          "classification": "exact_typed_data",
+          "source_present": true,
+          "live_present": true,
+          "origins": [
+            {
+              "start": 7396980,
+              "end": 7408308,
+              "proof_module": "gba_tool.legacy_static_icon_compaction3",
+              "sha256": "2b8d05dcf9e80aadb564d14e81ca4324ffab8839ccdb1e8d617a67ef4758f4c2",
+              "source": true
+            }
+          ]
+        },
+        {
+          "site": 7404945,
+          "word": 149024251,
+          "classification": "exact_typed_data",
+          "source_present": true,
+          "live_present": true,
+          "origins": [
+            {
+              "start": 7396980,
+              "end": 7408308,
+              "proof_module": "gba_tool.legacy_static_icon_compaction3",
+              "sha256": "2b8d05dcf9e80aadb564d14e81ca4324ffab8839ccdb1e8d617a67ef4758f4c2",
+              "source": true
+            }
+          ]
+        },
+        {
+          "site": 7508855,
+          "word": 149019135,
+          "classification": "exact_typed_data",
+          "source_present": true,
+          "live_present": true,
+          "origins": [
+            {
+              "start": 7508524,
+              "end": 7513550,
+              "proof_module": "gba_tool.legacy_static_icon_compaction3",
+              "sha256": "861b521f5c7d9a77440576f27195dd890b65470f02fc0262b1f29954d5a6a849",
+              "source": true
+            }
+          ]
+        },
+        {
+          "site": 7517352,
+          "word": 182574812,
+          "classification": "exact_typed_data",
+          "source_present": true,
+          "live_present": true,
+          "origins": [
+            {
+              "start": 7513568,
+              "end": 7523408,
+              "proof_module": "gba_tool.legacy_static_icon_compaction3",
+              "sha256": "7e81b268ca1de28abafacea96b30d47b75cafe94184d4dc5d0ad5128f759eea9",
+              "source": true
+            }
+          ]
+        },
+        {
+          "site": 7545504,
+          "word": 149021181,
+          "classification": "exact_typed_data",
+          "source_present": true,
+          "live_present": true,
+          "origins": [
+            {
+              "start": 7537088,
+              "end": 7545528,
+              "proof_module": "gba_tool.legacy_static_icon_compaction3",
+              "sha256": "fbf88f4bc0efd5437d646a240c11325b328a1720ac925dd831e5e5cba82a1eea",
+              "source": true
+            }
+          ]
+        },
+        {
+          "site": 7562139,
+          "word": 182574819,
+          "classification": "exact_typed_data",
+          "source_present": true,
+          "live_present": true,
+          "origins": [
+            {
+              "start": 7553704,
+              "end": 7562407,
+              "proof_module": "gba_tool.legacy_static_icon_compaction3",
+              "sha256": "5279a46797d26b8eb659c53f6f96ee82f66fe07f281eabbe7aaa4e119b1af7ca",
+              "source": true
+            }
+          ]
+        },
+        {
+          "site": 7562813,
+          "word": 149023763,
+          "classification": "exact_typed_data",
+          "source_present": true,
+          "live_present": true,
+          "origins": [
+            {
+              "start": 7562424,
+              "end": 7564402,
+              "proof_module": "gba_tool.legacy_static_icon_compaction3",
+              "sha256": "641a4047337ed70c17dcf4625ce01e45e4194dfa15f3e013a98a070d70184aaa",
+              "source": true
+            }
+          ]
+        },
+        {
+          "site": 7577280,
+          "word": 216126922,
+          "classification": "exact_typed_data",
+          "source_present": true,
+          "live_present": true,
+          "origins": [
+            {
+              "start": 7570932,
+              "end": 7579024,
+              "proof_module": "gba_tool.legacy_static_icon_compaction3",
+              "sha256": "a0f4023bd28b84a854da3ed880fbf1ee7865eec13c9f153318d95816d2841060",
+              "source": true
+            }
+          ]
+        },
+        {
+          "site": 7600061,
+          "word": 149023526,
+          "classification": "exact_typed_data",
+          "source_present": true,
+          "live_present": true,
+          "origins": [
+            {
+              "start": 7597288,
+              "end": 7604244,
+              "proof_module": "gba_tool.legacy_static_icon_compaction3",
+              "sha256": "87d26f8b28b61121dde453ce40d477e37de22c8d2180dec56cf097274a2f9a68",
+              "source": true
+            }
+          ]
+        },
+        {
+          "site": 7601544,
+          "word": 182570937,
+          "classification": "exact_typed_data",
+          "source_present": true,
+          "live_present": true,
+          "origins": [
+            {
+              "start": 7597288,
+              "end": 7604244,
+              "proof_module": "gba_tool.legacy_static_icon_compaction3",
+              "sha256": "87d26f8b28b61121dde453ce40d477e37de22c8d2180dec56cf097274a2f9a68",
+              "source": true
+            }
+          ]
+        },
+        {
+          "site": 7646048,
+          "word": 149024510,
+          "classification": "exact_typed_data",
+          "source_present": true,
+          "live_present": true,
+          "origins": [
+            {
+              "start": 7645688,
+              "end": 7649383,
+              "proof_module": "known_bdpcm_sample_data_within_native_S_logical_bound",
+              "sha256": "888f9908c2981b857d29e67fe17da31ef1f51f448bfdf3b488ceb061f7115b15",
+              "source": true
+            }
+          ]
+        },
+        {
+          "site": 7687385,
+          "word": 182576098,
+          "classification": "exact_typed_data",
+          "source_present": true,
+          "live_present": true,
+          "origins": [
+            {
+              "start": 7686892,
+              "end": 7691809,
+              "proof_module": "audio_icon_reference_proof",
+              "sha256": "9ad1336741ae10564f2fc6b4469ecd57b4d6c8f50a62988be28d45a01cebe6d3",
+              "source": true
+            }
+          ]
+        },
+        {
+          "site": 8105163,
+          "word": 182578805,
+          "classification": "exact_typed_data",
+          "source_present": true,
+          "live_present": true,
+          "origins": [
+            {
+              "start": 8104604,
+              "end": 8109785,
+              "proof_module": "audio_icon_reference_proof",
+              "sha256": "94dc5eebad447efaa4c799e062e74be62b2eb3cd0d6aeecf5fd97ed553035290",
+              "source": true
+            }
+          ]
+        },
+        {
+          "site": 8112487,
+          "word": 216129519,
+          "classification": "exact_typed_data",
+          "source_present": true,
+          "live_present": true,
+          "origins": [
+            {
+              "start": 8109816,
+              "end": 8115327,
+              "proof_module": "audio_icon_reference_proof",
+              "sha256": "460329e70954fbee1728cba34534634109b14e6d334fc0abf5cbcabc7bd9ec3a",
+              "source": true
+            }
+          ]
+        },
+        {
+          "site": 8222814,
+          "word": 216126547,
+          "classification": "exact_typed_data",
+          "source_present": true,
+          "live_present": true,
+          "origins": [
+            {
+              "start": 8220968,
+              "end": 8226578,
+              "proof_module": "audio_icon_reference_proof",
+              "sha256": "31158c10f202a2f09bbce8e6ff5204ee62b97432f693a17b80f5754b44dc3ee5",
+              "source": true
+            }
+          ]
+        },
+        {
+          "site": 8473977,
+          "word": 216125799,
+          "classification": "exact_typed_data",
+          "source_present": true,
+          "live_present": true,
+          "origins": [
+            {
+              "start": 8471108,
+              "end": 8474065,
+              "proof_module": "known_bdpcm_sample_data_within_native_S_logical_bound",
+              "sha256": "dd147c2e7a561ad75d024ffd916c6dd74c0f461494b9b136ee9eea5fdd52784e",
+              "source": true
+            }
+          ]
+        },
+        {
+          "site": 8835100,
+          "word": 216125471,
+          "classification": "exact_typed_data",
+          "source_present": true,
+          "live_present": true,
+          "origins": [
+            {
+              "start": 8834928,
+              "end": 8839049,
+              "proof_module": "known_bdpcm_sample_data_within_native_S_logical_bound",
+              "sha256": "e1f97ad29c3da9acb874fe793fd55a31d074619b616d5b1a39a470e87064b0c0",
+              "source": true
+            }
+          ]
+        },
+        {
+          "site": 8882178,
+          "word": 182578038,
+          "classification": "exact_typed_data",
+          "source_present": true,
+          "live_present": true,
+          "origins": [
+            {
+              "start": 8881824,
+              "end": 8885223,
+              "proof_module": "audio_icon_reference_proof",
+              "sha256": "7243b006123bbe85922d5b36e447bda50dbdea515af135d7aaf34bc6a9ce3346",
+              "source": true
+            }
+          ]
+        },
+        {
+          "site": 8969091,
+          "word": 149020386,
+          "classification": "exact_typed_data",
+          "source_present": true,
+          "live_present": true,
+          "origins": [
+            {
+              "start": 8968896,
+              "end": 8972084,
+              "proof_module": "known_bdpcm_sample_data_within_native_S_logical_bound",
+              "sha256": "364510565e6554d0d102e3b9577d53608d384fd79443b639933ebb2db7923fbc",
+              "source": true
+            }
+          ]
+        },
+        {
+          "site": 9214128,
+          "word": 149020909,
+          "classification": "exact_typed_data",
+          "source_present": true,
+          "live_present": true,
+          "origins": [
+            {
+              "start": 9211788,
+              "end": 9214730,
+              "proof_module": "known_bdpcm_sample_data_within_native_S_logical_bound",
+              "sha256": "af4970af9993c04655f52d485cc9793b4add7c51ddd587402ee207253d2372b9",
+              "source": true
+            }
+          ]
+        },
+        {
+          "site": 9243589,
+          "word": 216128754,
+          "classification": "exact_typed_data",
+          "source_present": true,
+          "live_present": true,
+          "origins": [
+            {
+              "start": 9242568,
+              "end": 9248145,
+              "proof_module": "audio_icon_reference_proof",
+              "sha256": "a9bd0ee9c01834299fcb373b216745a58e82d556404c99ac58c66fd3fb2fd27b",
+              "source": true
+            }
+          ]
+        },
+        {
+          "site": 9393093,
+          "word": 149019091,
+          "classification": "exact_typed_data",
+          "source_present": true,
+          "live_present": true,
+          "origins": [
+            {
+              "start": 9393016,
+              "end": 9396168,
+              "proof_module": "gba_tool.legacy_static_icon_compaction3",
+              "sha256": "284ecc14c28fc7cd4cc4de344a5b61e54304866ef1c87c047f3eba1c49c68c98",
+              "source": true
+            }
+          ]
+        },
+        {
+          "site": 12675930,
+          "word": 149019416,
+          "classification": "exact_typed_data",
+          "source_present": true,
+          "live_present": true,
+          "origins": [
+            {
+              "start": 12672640,
+              "end": 12676751,
+              "proof_module": "complete_original_lz_graphics",
+              "sha256": "0d9b8f369d8dfbfdb0bc79122c7f36df339bb0c8cc5b94519208862cdb61194a",
+              "source": true
+            }
+          ]
+        },
+        {
+          "site": 14806844,
+          "word": 149016244,
+          "classification": "native_layout_data_pointer",
+          "source_present": true,
+          "live_present": true,
+          "origins": []
+        },
+        {
+          "site": 18545938,
+          "word": 149019152,
+          "classification": "exact_typed_data",
+          "source_present": true,
+          "live_present": true,
+          "origins": [
+            {
+              "start": 18544880,
+              "end": 18546832,
+              "proof_module": "known_lz_image_data",
+              "sha256": "d5b5713998935d014d35dd0c69e8d36e5105f599067f94f0505d4786ecdffbf3",
+              "source": true
+            }
+          ]
+        },
+        {
+          "site": 19074977,
+          "word": 182576912,
+          "classification": "exact_typed_data",
+          "source_present": true,
+          "live_present": true,
+          "origins": [
+            {
+              "start": 19074112,
+              "end": 19076101,
+              "proof_module": "known_lz_image_data",
+              "sha256": "6fecb9697c0c79d726acea191474ae25a2838b8af28d7b2979e992e4dfe27752",
+              "source": true
+            }
+          ]
+        },
+        {
+          "site": 19266771,
+          "word": 182572049,
+          "classification": "exact_typed_data",
+          "source_present": true,
+          "live_present": false,
+          "origins": [
+            {
+              "start": 19266416,
+              "end": 19267136,
+              "proof_module": "source_rooted_species_graphics",
+              "sha256": "f80c11ba318ca49a7dcd2c7e73166f607f43fd1caae70afc1fc4c47f8af7e1e9",
+              "source": true
+            }
+          ]
+        },
+        {
+          "site": 19695411,
+          "word": 182576633,
+          "classification": "exact_typed_data",
+          "source_present": true,
+          "live_present": false,
+          "origins": [
+            {
+              "start": 19695352,
+              "end": 19697120,
+              "proof_module": "source_rooted_species_graphics",
+              "sha256": "3993e0d1cbaf21590601b8b5eda485c2f235825d8e9fe55100b12592b175ae00",
+              "source": true
+            }
+          ]
+        },
+        {
+          "site": 19894743,
+          "word": 216128768,
+          "classification": "exact_typed_data",
+          "source_present": false,
+          "live_present": true,
+          "origins": [
+            {
+              "start": 19894404,
+              "end": 19895158,
+              "proof_module": "live_rooted_back_sprite_946",
+              "sha256": "7e5a63883acac6c2a6a9a547128aa61ae787fa2840e781a8791fcdcb123744ab",
+              "source": false
+            }
+          ]
+        },
+        {
+          "site": 19894775,
+          "word": 216128801,
+          "classification": "exact_typed_data",
+          "source_present": true,
+          "live_present": false,
+          "origins": [
+            {
+              "start": 19894404,
+              "end": 19895246,
+              "proof_module": "source_rooted_species_graphics",
+              "sha256": "1e58e8a114b53140ca01473ee810d234f810348a0e3545505d74b43d6455a712",
+              "source": true
+            }
+          ]
+        },
+        {
+          "site": 20370926,
+          "word": 149018755,
+          "classification": "exact_typed_data",
+          "source_present": true,
+          "live_present": false,
+          "origins": [
+            {
+              "start": 20370016,
+              "end": 20371233,
+              "proof_module": "known_lz_image_data",
+              "sha256": "050f0c029e94be23de6865340dd54832cfd2669196922926cfc30c412a3f6302",
+              "source": true
+            }
+          ]
+        },
+        {
+          "site": 20715918,
+          "word": 149018755,
+          "classification": "exact_typed_data",
+          "source_present": true,
+          "live_present": true,
+          "origins": [
+            {
+              "start": 20715008,
+              "end": 20716225,
+              "proof_module": "complete_original_lz_graphics",
+              "sha256": "050f0c029e94be23de6865340dd54832cfd2669196922926cfc30c412a3f6302",
+              "source": true
+            }
+          ]
+        },
+        {
+          "site": 21093329,
+          "word": 182578382,
+          "classification": "exact_typed_data",
+          "source_present": true,
+          "live_present": false,
+          "origins": [
+            {
+              "start": 21092864,
+              "end": 21094287,
+              "proof_module": "source_rooted_species_graphics",
+              "sha256": "6288fda9c20128d195c120c8e2ec314e6a93f742d1e73091e0ad90ad21a92e7f",
+              "source": true
+            }
+          ]
+        },
+        {
+          "site": 22083040,
+          "word": 182572112,
+          "classification": "exact_typed_data",
+          "source_present": true,
+          "live_present": true,
+          "origins": [
+            {
+              "start": 22082756,
+              "end": 22083349,
+              "proof_module": "source_rooted_species_graphics",
+              "sha256": "63e5e15a47c779945d89efc146b97ac56ea177698040cc91ae0d2b1a22dd94ec",
+              "source": true
+            }
+          ]
+        },
+        {
+          "site": 22108942,
+          "word": 149022288,
+          "classification": "exact_typed_data",
+          "source_present": true,
+          "live_present": true,
+          "origins": [
+            {
+              "start": 22108452,
+              "end": 22109352,
+              "proof_module": "known_lz_image_data",
+              "sha256": "74688485bbe36190c9fbeb3dadc650bee3c7931144645a474fc7c00bdc5f80dc",
+              "source": true
+            }
+          ]
+        },
+        {
+          "site": 22200897,
+          "word": 216133408,
+          "classification": "exact_typed_data",
+          "source_present": true,
+          "live_present": false,
+          "origins": [
+            {
+              "start": 22200764,
+              "end": 22201794,
+              "proof_module": "source_rooted_species_graphics",
+              "sha256": "d10031634908805593a2f64b58114a6f09958828dfb536d4e8f01c650d28aaa0",
+              "source": true
+            }
+          ]
+        },
+        {
+          "site": 32527909,
+          "word": 149018832,
+          "classification": "exact_typed_data",
+          "source_present": true,
+          "live_present": true,
+          "origins": [
+            {
+              "start": 32527908,
+              "end": 32527914,
+              "proof_module": "exact_native_thumb_opcodes",
+              "sha256": "c428c94e346cf5ba4f86ddd1ffa436233b645065c251cf3673db8d2e0bae8890",
+              "source": true
+            }
+          ]
+        }
+      ],
+      "owner_data": [
+        {
+          "start": 14798480,
+          "end": 14798508,
+          "sha256": "dae1df7566831df40ef91e3c3b9d9fb31ddb6cbc36ad93ed5ec4c5490321c857",
+          "source": true
+        },
+        {
+          "start": 14806832,
+          "end": 14806856,
+          "sha256": "9cdfd58c0616c2d1cfbdc886db775e84c9767482a10335e8feafdfed84058f72",
+          "source": true
+        }
+      ],
+      "new_payload_sha256": "0b8c9862b1ffb5563c061e599a8642e2dc0bcac1b05f11961a18aaadb85b864a",
+      "quick_view": {
+        "map": [
+          34,
+          79
+        ],
+        "free_bytes": 3400,
+        "start": "0xe1e1e8",
+        "end": "0xe1ef30"
+      }
+    },
+    {
+      "start": 10798216,
+      "end": 10800496,
+      "width": 60,
+      "height": 19,
+      "sha256": "009b9052045629fdf1dd0554c3a54181d74cb3469331767259fea5326196a0b8",
+      "owners": [
+        [
+          24,
+          93,
+          4737260,
+          10800496,
+          60,
+          19,
+          10798216
+        ]
+      ],
+      "free_start": 10799060,
+      "free_bytes": 1436,
+      "payload": "4c5a4d31e80800003c001300e0c4a40804c5a4082cc5a40854c5a4087cc5a408a4c5a408e4c5a4081cc6a40860c6a408a0c6a408dcc6a40808c7a4083cc7a40878c7a408a0c7a408bcc7a408bcc7a408bcc7a408bcc7a408107800001b7b16798001f00156a013f0011f7c167240012049f001f03100010070160000107800000672167b16796001f0015e60027013f0017c16701672f840012049f001f03120010000001078000001721672167b1679200186f0017c16a203701df01d70bc0001727001f049f031400100001078000021721610017b167916f001017c167816af027a401daff01d702001725001f049f03160011078000022721630017b1679c0017c07167016a2031001201df01df840015041e049f031800100001078000022721650017b167980017c08167016780007af02793a167a001de01d600172c0011f0a17be16bd0001bf100506c10001200dbe161e177080350000001078000022721670017b167940017c09167016782009af021005687ad01d800172c0011f17bd54164001061001be400d1e178090350000001078000022721690017b167900017c021670167816792001af5a0230077a901da00172c0011f0017bd16be16bd06bd01062407694225070009481610011e17903500000010780000207216b0017b167c167009167816794001af025009707a501dc001d0411f17bd1680000106bd061e077142241f07000916bf00111e1780903500000010780000207216d0017016781679976001af02700b7a101dd001e03f001f17bf16bd162417006942844271421b070469422517bd00111e178090350010780000227216d0017816798001af4602900d7a1670d001e03f1f0017bd16bd161e1771704250015011903510780000207216d0011203a2035806175917a203a0014015706016c001e03f1f17be16bd04161e17714250011f1760bd1011a03b10780000207216d001a203a2036006176117a20390015015706016c001e03f1f17241769094284427100016c021005018342694225171ea03b00000010780000247216d001a20390016c02a5700b1200037016d00169400183f0010d160e160f2017f001107800003069167001f0010d160e166e0fa017f00171e001f001f001107800003f71167001f001f001f001f001f00180f0010000",
+      "former50": false,
+      "references": [
+        {
+          "site": 7780283,
+          "word": 212125019,
+          "classification": "exact_typed_data",
+          "source_present": true,
+          "live_present": true,
+          "origins": [
+            {
+              "start": 7779868,
+              "end": 7781229,
+              "proof_module": "known_bdpcm_sample_data_within_native_S_logical_bound",
+              "sha256": "fe2d350884a5e50ef3e234f0616293dd770b6c6d46b37f973e50febd8233bd43",
+              "source": true
+            }
+          ]
+        },
+        {
+          "site": 10800508,
+          "word": 145015944,
+          "classification": "native_layout_data_pointer",
+          "source_present": true,
+          "live_present": true,
+          "origins": []
+        },
+        {
+          "site": 15842935,
+          "word": 145016844,
+          "classification": "exact_typed_data",
+          "source_present": true,
+          "live_present": false,
+          "origins": [
+            {
+              "start": 15828704,
+              "end": 15862304,
+              "proof_module": "gba_tool.legacy_static_icon_compaction3",
+              "sha256": "98f350b6705cf28f263bcfb0cf7d8d3dea043a186fe717b2917feda10d51aef9",
+              "source": true
+            }
+          ]
+        },
+        {
+          "site": 17908631,
+          "word": 145016844,
+          "classification": "exact_typed_data",
+          "source_present": false,
+          "live_present": true,
+          "origins": [
+            {
+              "start": 17894400,
+              "end": 17931360,
+              "proof_module": "live_validated_scalar_table",
+              "sha256": "01844869accd0c89ee06f5da3fe826c1449f01a63672cf42a30709fec57c6dd4",
+              "source": false
+            }
+          ]
+        },
+        {
+          "site": 22476501,
+          "word": 145017992,
+          "classification": "exact_typed_data",
+          "source_present": true,
+          "live_present": true,
+          "origins": [
+            {
+              "start": 22474524,
+              "end": 22476704,
+              "proof_module": "complete_original_lz_graphics",
+              "sha256": "47600ba49b936e488c830e461f550a1b56395234f2a9d961fcee88e05433335d",
+              "source": true
+            }
+          ]
+        },
+        {
+          "site": 23122402,
+          "word": 212125711,
+          "classification": "exact_typed_data",
+          "source_present": true,
+          "live_present": true,
+          "origins": [
+            {
+              "start": 23122362,
+              "end": 23122419,
+              "proof_module": "complete_original_dex_body",
+              "sha256": "09c3dbacee5b8e5d14df2673d31a07b90a1fa740929b2b9259ee8d9cbf249435",
+              "source": true
+            }
+          ]
+        }
+      ],
+      "owner_data": [
+        {
+          "start": 4737260,
+          "end": 4737288,
+          "sha256": "b21bac8a03903aea252848f82327da3e0f8f67946ac27a75fdb442532cb138ab",
+          "source": true
+        },
+        {
+          "start": 10800496,
+          "end": 10800520,
+          "sha256": "9b02ab5c6f44e94ffe4b980eb1967994f92b1f8bbf85831598dc430933a0bfa6",
+          "source": true
+        }
+      ],
+      "new_payload_sha256": "00ad9c818b4d62cf6f8b5bead1aa5e37808da17f1f83b57fb131e40c851b59ea",
+      "quick_view": {
+        "map": [
+          24,
+          93
+        ],
+        "free_bytes": 1436,
+        "start": "0xa4c7d4",
+        "end": "0xa4cd70"
+      }
+    },
+    {
+      "start": 10776616,
+      "end": 10779454,
+      "width": 43,
+      "height": 33,
+      "sha256": "f2134feaa669472562fdc65f49d62a4ae87ff8a981564321fbea78dd47bd238b",
+      "owners": [
+        [
+          34,
+          57,
+          10776580,
+          10779456,
+          43,
+          33,
+          10776616
+        ]
+      ],
+      "free_start": 10778204,
+      "free_bytes": 1250,
+      "payload": "4c5a4d31160b00002b002100b870a408cc70a408ec70a4081071a4083871a4085471a4088071a408ac71a408dc71a4080c72a4084072a4087472a408a072a408c872a4080073a4083473a4083473a4085c73a4089873a408d873a4080874a4083874a4086c74a4089c74a408cc74a4080075a4083075a4086875a4089875a408c475a408f075a4081876a4084076a408105600003e11169001f001f001f001f001000000105600000611161b1619e001f0010b06160c160d16f017f0011c0016111600001056000001111612161b1619c00183f0011316140215e017f001001c1610161116000000105600001311161200010132b001f0010194329532963202802982f0010316021610000111001600105600001311161200010132f001f0016803e027f0211000011116001056000010111612000101320132001b161916040204023a1916f001f001f0011c204510001610161116000010560000101116120001013201320012161b1604020402381916d001f001f0011c16108020451e171f171116105600001011161200010132013286100711321132f001f0011f221602c02b10161000458f003387172717111600000010560000101116120001013201329610071132500102800bf00f2711160216b0111016102045002617101611160000001056000010111612000101320132801007113211321b1619e00001f001f001040204021923161c20351016101045200700111600105600001011161200010132013288100711321100071b16196016f001f001040204021c23161020351016101045200700111600105600001011161200010132013286100711321132300f70011f311602600ff0011016101035c02007600f161056000011111612000101320220070d11321132300f700127800d8ef00110161010352007600f161056000011111612000101320220070811321132300f01321b00161916040204021968161001f0011c2025101610e010351007700f160000105600001011161200010132013284100711321132700f1b1600040204021916191688f0011c16102025101610a0203510900f16105600001011161200010132013287100711321132b00f3001f0011c10161010252007e00f160000105600001011161200010132013284100711321132d00f1b1640194001040204021916471c201510161010251007800f0002161e171f17111600000010560000101116120001021601328e10071132111007000d900f1b2016192001040204021c221610201510161020251080800f03168f3387172700171116000010560000101116120001021601328f10071132111007000dd00f50011d10161010152007d00f1f0011202617000f16001056000010111612000102160132bf3007111007000d200f000d500f50011c10161010152007d00f271680400f16000010560000101116120001031601328e10071132111007000db00f02c10011100102161016102015f0000710131007f00f1600000010560000101116120001013201328d10071132110007f00f020011831001021610161020150007e010131007f00f160010560000101116120001013201328d10071132110007f00f020001230732100510161020150007e010251007f00f1600105600001011161200011f1601328e10071132111007000d700f09832001583259165a400b10151c10161010252007e00f16000010560000101116120001271601328f10071132111007000d500f30018ef00110161010252007900f1e00171f17111600105600001011161200010132013284100711321132200f02011c022142b001f0011025101670102035000700458f33871700271711160000105600001011161200010132013285100711321132200f421001c7f001f001101610203500072045202617000f16000010560000101116120001013201328310071132113209a001f001c4f001103510161000451f16801007111600105600001011161200010132013287100711321132f001f001f001001016101603162716801007111600000010560000101116120001013201023321427001f0016216d013f001040102021610000111160000001056000010111612000101020142c17001f00102161142075017c0f001701b021016101611001600105600000c11164716f001f00158161c59165a0017f001f01b111600",
+      "former50": false,
+      "references": [
+        {
+          "site": 5505091,
+          "word": 178550024,
+          "classification": "exact_typed_data",
+          "source_present": true,
+          "live_present": true,
+          "origins": [
+            {
+              "start": 5505072,
+              "end": 5505096,
+              "proof_module": "unaligned_word_crosses_native_sprite_template_fields",
+              "sha256": "335387d66e3a1b281586809ff8ff1fc7d6d41f0a878e52a0ad588af822447947",
+              "source": true
+            }
+          ]
+        },
+        {
+          "site": 10779468,
+          "word": 144994344,
+          "classification": "native_layout_data_pointer",
+          "source_present": true,
+          "live_present": true,
+          "origins": []
+        },
+        {
+          "site": 18683047,
+          "word": 144996904,
+          "classification": "exact_typed_data",
+          "source_present": true,
+          "live_present": true,
+          "origins": [
+            {
+              "start": 18681528,
+              "end": 18683518,
+              "proof_module": "known_lz_image_data",
+              "sha256": "4ac00c23ba41e24fcd69364731b06dbb85cbb2bafa7ca4acb9ff266bdc16da0d",
+              "source": true
+            }
+          ]
+        },
+        {
+          "site": 19571148,
+          "word": 144996287,
+          "classification": "exact_typed_data",
+          "source_present": true,
+          "live_present": true,
+          "origins": [
+            {
+              "start": 19570056,
+              "end": 19571634,
+              "proof_module": "known_lz_image_data",
+              "sha256": "7476bc6f22ef1264ed763cf2ab145d51d88cd6ddc072b8f997ccda8eb678a2de",
+              "source": true
+            }
+          ]
+        },
+        {
+          "site": 25318028,
+          "word": 144996037,
+          "classification": "exact_typed_data",
+          "source_present": true,
+          "live_present": true,
+          "origins": [
+            {
+              "start": 25318028,
+              "end": 25318033,
+              "proof_module": "word_crosses_native_script_commands_and_scalar",
+              "sha256": "2ff0316a051c46ddd67dee5fc91970f731bdcba620db04e4aa337c9b58439016",
+              "source": true
+            }
+          ]
+        }
+      ],
+      "owner_data": [
+        {
+          "start": 10776580,
+          "end": 10776608,
+          "sha256": "07fa532fb0aa10368495bb5ee207bf7c588b1cff2cdd83a8acde412cc51547f6",
+          "source": true
+        },
+        {
+          "start": 10779456,
+          "end": 10779480,
+          "sha256": "7022c8f6c2642cb273a0dd5758ec00decc6b0693ed7acd0b235fcf690338481e",
+          "source": true
+        }
+      ],
+      "new_payload_sha256": "366feb6b1868bf593ed092039a965ce09384e35a6c197618e40f5a122bbc6449",
+      "quick_view": {
+        "map": [
+          34,
+          57
+        ],
+        "free_bytes": 1250,
+        "start": "0xa4765c",
+        "end": "0xa47b3e"
+      }
+    },
+    {
+      "start": 10792948,
+      "end": 10795398,
+      "width": 35,
+      "height": 35,
+      "sha256": "5fa1ae5ef3abd376f3a804b38824e8d80376bfc633348e7d383a2804e32cb15c",
+      "owners": [
+        [
+          34,
+          59,
+          10792912,
+          10795400,
+          35,
+          35,
+          10792948
+        ]
+      ],
+      "free_start": 10794196,
+      "free_bytes": 1202,
+      "payload": "4c5a4d3192090000230023008cb0a4089cb0a408b4b0a408d8b0a408fcb0a40820b1a40844b1a40868b1a4088cb1a408acb1a408acb1a408c8b1a408e4b1a40804b2a40824b2a40844b2a40864b2a40884b2a408a0b2a408b8b2a408d0b2a408f0b2a40810b3a40834b3a40858b3a4087cb3a408a0b3a408c4b3a408ecb3a40818b4a4083cb4a40860b4a40880b4a4089cb4a408bcb4a408104600003c2917b001f001f001f00100104600003029179001f0012d172e17602fc017f00100000010460000181c17292001f0011d172c00171c17351736033798000b21177029f029000000104600000222171c172917f0011d00172017341722172143331001201721177029f029001046000001221722171c1729c001141d1720000121001b2133861001201730177029f0291046000022221710011c172980011d291720200121001921331001e0100b7029f02900001046000022221730011c172940011d291720400121001721331001e0100b7029f02900001046000022221750011c172900011d291720600121001521331001e0100b7029f02900001046000020221770011c171d1720a7800121001321331001000b802780f02900104600002a2217900120a0012100112178331001000b8027f0290000104600002a2217900120a00130001121463310012017218027f0290010460000142a1722800120800128170329172a1721331001100bc07029f02900104600000529172a1722600120600113281729400196333009702980f02900001046000001291729172a172240014420400128172960019633e0300b7029f0291046000022291710012a172220012089200128172980019633300dc07029f0291046000022291730012a1722000120890001281729a0019633300fc07029f0291046000020291750012a17221720331728000fb0019633d011f029001046000020291770012a1728172998e0019633d013f029001046000021291770011d1721331001c8f001f0011c1790391046000020291750011d1720172170331001f001f00122171c1780703b0000001046000020291730011d17201728c8400bf0019633d0112a172220171c600d001046000020291710011d172017289c000521331001f001f0011c17022a1722171c17303f1046000000291729171d1720174e28200521331001f001f0012206171c172a1710051041104600000129171d1720172840054329000196332917d001f001062a1722171c3005000d10460000021d172017281730052986200196332917f001f0012a081722171c40050000001046000002201728171d171005299d000721331001f001f0011c002f042a1722171c2005104600000028171d1720172817792900070005a001f00196335009112a171c200522171c0005000010460000001d17201728172917131d1728000321331001f00180f0011c172a171c1729a0000522000700000010460000002017281729171d175328200329c00196333011f001182a171c1003200922171046000001281729171d172840033821331001f001f0011c172a50173003290005000000104600000529171d1728600329e00191f001963310052a171c500380000d000010460000091d172817700321331001c2f001f0011c172a1770030000104600000828171d1750032017215833f0013b0013f00122171c20172a600300104600003025179001f00138173917603ac017f001000000",
+      "former50": false,
+      "references": [
+        {
+          "site": 5505259,
+          "word": 178566408,
+          "classification": "exact_typed_data",
+          "source_present": true,
+          "live_present": true,
+          "origins": [
+            {
+              "start": 5505240,
+              "end": 5505264,
+              "proof_module": "unaligned_word_crosses_native_sprite_template_fields",
+              "sha256": "35164125b3fcfd9e958c3cd336b3b605c4fd1b32fe7763556116c37f2a477de7",
+              "source": true
+            }
+          ]
+        },
+        {
+          "site": 8627183,
+          "word": 145012334,
+          "classification": "exact_typed_data",
+          "source_present": true,
+          "live_present": true,
+          "origins": [
+            {
+              "start": 8626988,
+              "end": 8631108,
+              "proof_module": "known_bdpcm_sample_data_within_native_S_logical_bound",
+              "sha256": "4d742150b23bb03e53ced8f4791e0649eb811b6335908e0af78f619c7881bd79",
+              "source": true
+            }
+          ]
+        },
+        {
+          "site": 10795412,
+          "word": 145010676,
+          "classification": "native_layout_data_pointer",
+          "source_present": true,
+          "live_present": true,
+          "origins": []
+        },
+        {
+          "site": 20426174,
+          "word": 145011012,
+          "classification": "exact_typed_data",
+          "source_present": true,
+          "live_present": true,
+          "origins": [
+            {
+              "start": 20425696,
+              "end": 20426317,
+              "proof_module": "known_lz_image_data",
+              "sha256": "8bb6b25589bd379ba670eab12426601f2e6ce1c61071f896596d5c4fcd0e20bc",
+              "source": true
+            }
+          ]
+        },
+        {
+          "site": 20813790,
+          "word": 145011012,
+          "classification": "exact_typed_data",
+          "source_present": true,
+          "live_present": true,
+          "origins": [
+            {
+              "start": 20813312,
+              "end": 20813933,
+              "proof_module": "complete_original_lz_graphics",
+              "sha256": "8bb6b25589bd379ba670eab12426601f2e6ce1c61071f896596d5c4fcd0e20bc",
+              "source": true
+            }
+          ]
+        }
+      ],
+      "owner_data": [
+        {
+          "start": 10792912,
+          "end": 10792940,
+          "sha256": "9c76404b758f619e93e38883c764071bd3621dbe7065c38a803ccc16cf7e3183",
+          "source": true
+        },
+        {
+          "start": 10795400,
+          "end": 10795424,
+          "sha256": "06f0052ca96cae69757fcf65d19e8d0ba2606239ef70a9f78bdfc43c4e8660fc",
+          "source": true
+        }
+      ],
+      "new_payload_sha256": "111011970d17656ecab6fa133f41b9782431052f7ffec9da2a4a8692c72c60eb",
+      "quick_view": {
+        "map": [
+          34,
+          59
+        ],
+        "free_bytes": 1202,
+        "start": "0xa4b4d4",
+        "end": "0xa4b986"
+      }
+    },
+    {
+      "start": 12183708,
+      "end": 12186524,
+      "width": 44,
+      "height": 32,
+      "sha256": "39a1aecd54a964740fc9a46f282f0202581e40fcb5c20d66da99188226a7e739",
+      "owners": [
+        [
+          35,
+          79,
+          12183672,
+          12186524,
+          44,
+          32,
+          12183708
+        ]
+      ],
+      "free_start": 12185404,
+      "free_bytes": 1120,
+      "payload": "4c5a4d31000b00002c00200028e9b90840e9b90864e9b90898e9b908d4e9b90810eab9084ceab90880eab908b0eab908d8eab90808ebb9083cebb90874ebb908a4ebb908d0ebb90804ecb9081cecb9081cecb90830ecb9084cecb9086cecb9089cecb908ccecb908f8ecb90830edb9086cedb908c4edb90814eeb90864eeb908a4eeb908e0eeb90818efb908105800003cf132f001f001f001f001eb1640f96001ec16001058000022f1321001eb16f9e001ec1c16f1325001f001f0010b1740eb60390a170000001058000020f13210019d16eb16f9806001c916ca16ec169b1c16f1325001f001f0010b17009d16b002b132b202009b160a1700001058000020f13210019d169d163d2033210001b332b53226001727179b169b16f170325001f001f0010b179d1600b842b932ba429b16000a170000001058000020f13210019d169d162100331e171f17c332c50032213321339b169b1c16f1325001f001f0010b17009d16c002c142c202009b160a1700001058000020f1321001f416a7169500162617271721332100339316a616f416f11c16f1325001f001f0010b17209d16003d0321339b16000a170000001058000020f13230019d169d163000172133233321330a15170a175017f1f00116101398f0010b172041003f9b160a00170000001058000024f1323001f4161001e5161ce616e720093017f001eb1660f92001f00113179d1621403310019b160a1700001058000038f1327001f001f0010b17eb0c169616f90001f001a51600213321332c339b16000a17001058000038f1327001f001f0010b179d00163417b332b5322107332b0721333009300b1001002c3334179b160a1700001058000038f1327001f001f0010b179d0016b332bf32bd322100333b072133c332c504329316944270019516009b160a170000001058000038f1327001f001f0010b179d0016bb32bc32bd32930016a616a71695162100339b16f142f142acc0000310019d169b160a1700001058000038f1327001f001f0010b179d0016c332c432c5329b10160a17100d2133a41640f940019e02f916a5168010191058000038f1327001f001f0010b179d0016fb162333fb169b12160a17100d213310012b18072133500110191058000038f1327001f001f001f416f40216e516e616e70007f100160b179d162c1721013321333b07213330010030179b160a17105800003af1328001f001f001169001f4c04001f0010000105800003ef132b001f001f001f001f001000000105800000ef132f132f001f001f001eb3016f94001f001ec16000000105800000ef132f132f001f001f0010b0117eb169616f916f00100ec160a1700105800003cf1320001e001f001f0010b17009d163417bb32bc3200bd322133213365134066200167139b160a17000000105800000ef132f132f001f001f0010b00179d162133c332c40032c532213321339020129110011370139b16000a1700105800000ef132f132f001f001f0010b04179d16213310019316289442100195000f90129200129b160a17001058000011eb16f98001ec16f10001d08013d01d3270010b179d16006513661367139b1600f142ac42f1429d1620213310019b160a17000010580000049d16eb16f94001ec161a9b16f10001901396b01d328070010b179d167113571411701300174210019d1600b332b432b5329b16000a170010580000009d169d16301721338010019b161217f916f9001613179d16651366800001671334171e171f0017c332c5329b169b1416f13270010b002571130457117013a400339e0201f916a516c332c42029000a1700000010580000009d169d1621333d3344210001a416f94001131708711370110001132133082617271710219b169b1016f13270010b179d1600901291129212213300b332b432b5322133c0200100290a170010580000029d169d1621331001b30032b432b53221336520136600017313701170241172200b6713101f9b16089b16f13270010b179d0016931694169516b30032bf32b632c5326580402d9b160a170010580000029d169d1621331001c30032c432c53221337114137011c00113101f9b16089b16f13270010b179d0116a416f916a516703910571157002d9b160a171058000000f416a716951621338310019316a616f48001f00120f13270010b179d166501136613671321333001007113571157117013009b160a17001058000010f1169d0001213323330021330a170a17f116d08001f0013270010b179d16007113571170132133e0303f100d100f9b160a17001058000010f116f40001e516e61616e716f42001f17001f00132b87001f4302f803f9011",
+      "former50": false,
+      "references": [
+        {
+          "site": 8484177,
+          "word": 146402679,
+          "classification": "exact_typed_data",
+          "source_present": true,
+          "live_present": true,
+          "origins": [
+            {
+              "start": 8482728,
+              "end": 8486474,
+              "proof_module": "known_bdpcm_sample_data_within_native_S_logical_bound",
+              "sha256": "899e2f6dcf0d0dd93a5d55ba36b6d04fd04a38c2cfeef4cd3b2f89dd15eda634",
+              "source": true
+            }
+          ]
+        },
+        {
+          "site": 12186536,
+          "word": 146401436,
+          "classification": "native_layout_data_pointer",
+          "source_present": true,
+          "live_present": true,
+          "origins": []
+        },
+        {
+          "site": 14031528,
+          "word": 146401962,
+          "classification": "exact_typed_data",
+          "source_present": true,
+          "live_present": true,
+          "origins": [
+            {
+              "start": 14031448,
+              "end": 14032215,
+              "proof_module": "complete_original_lz_graphics",
+              "sha256": "baff311f32cb15cc1ce65b4a6c07f5f03e11233e4acfd64d6e71170f82de2918",
+              "source": true
+            }
+          ]
+        },
+        {
+          "site": 18831900,
+          "word": 179956518,
+          "classification": "exact_typed_data",
+          "source_present": true,
+          "live_present": false,
+          "origins": [
+            {
+              "start": 18831152,
+              "end": 18832321,
+              "proof_module": "source_rooted_species_graphics",
+              "sha256": "248eb82f8116ba7af43e95e6740e594453d62c0286731def34ce508a2a452a83",
+              "source": true
+            }
+          ]
+        },
+        {
+          "site": 19305637,
+          "word": 146401800,
+          "classification": "exact_typed_data",
+          "source_present": true,
+          "live_present": true,
+          "origins": [
+            {
+              "start": 19304536,
+              "end": 19305897,
+              "proof_module": "complete_original_lz_graphics",
+              "sha256": "226914c3f9ab17657615323e71ea0d3a9c25eadb1345689d300b780862f147d6",
+              "source": true
+            }
+          ]
+        },
+        {
+          "site": 19358946,
+          "word": 146401809,
+          "classification": "exact_typed_data",
+          "source_present": false,
+          "live_present": true,
+          "origins": [
+            {
+              "start": 19357756,
+              "end": 19359240,
+              "proof_module": "live_rooted_front_sprite_344",
+              "sha256": "e29438d3310db1c3ca45e91b24badc80b31ff0fb90f516947627bc4338b12a95",
+              "source": false
+            }
+          ]
+        },
+        {
+          "site": 23260187,
+          "word": 146401800,
+          "classification": "exact_typed_data",
+          "source_present": true,
+          "live_present": true,
+          "origins": [
+            {
+              "start": 23259020,
+              "end": 23260502,
+              "proof_module": "known_lz_image_data",
+              "sha256": "c26c771a5b743c7afa60c72cdedfd6bfc457b1a2a3663fe2471f582fd854a5d7",
+              "source": true
+            }
+          ]
+        }
+      ],
+      "owner_data": [
+        {
+          "start": 12183672,
+          "end": 12183700,
+          "sha256": "566bab3336474d96c752ffcfc0d86a082918fa0e5e08b4df0fcc8f7e939ccf39",
+          "source": true
+        },
+        {
+          "start": 12186524,
+          "end": 12186548,
+          "sha256": "e01ed74867c0877d2d1beea3e185fdb4e47f6fe22c42fb4e20d397f2c30644d5",
+          "source": true
+        }
+      ],
+      "new_payload_sha256": "0012d9bded5a7b96fe6f9deda85f22b0834745bc2c57bcdc469cb9a2ff75777b",
+      "quick_view": {
+        "map": [
+          35,
+          79
+        ],
+        "free_bytes": 1120,
+        "start": "0xb9ef3c",
+        "end": "0xb9f39c"
+      }
+    },
+    {
+      "start": 10991708,
+      "end": 10995208,
+      "width": 50,
+      "height": 35,
+      "sha256": "7eaa5d5d988b33929fa54181078652ddae9c71a54786b980f52b245e7929bfa9",
+      "owners": [
+        [
+          35,
+          45,
+          10991672,
+          10995208,
+          50,
+          35,
+          10991708
+        ]
+      ],
+      "free_start": 10994244,
+      "free_bytes": 964,
+      "payload": "4c5a4d31ac0d000032002300f4b8a70824b9a70860b9a7089cb9a708e4b9a7082cbaa70878baa708c8baa7080cbba70844bba70888bba708c0bba70804bca70848bca70898bca708ecbca7083cbda70880bda708bcbda70804bea7084cbea7088cbea708d8bea70828bfa70878bfa708c8bfa70808c0a70848c0a7088cc0a708c8c0a70810c1a70854c1a70894c1a708e0c1a70820c2a708106400001016040f8001f405f505c0500ff001780494047004157104700001e120097b1011a80005b9c00179a00100001064000005050416040f000116200708d605d705500f6806698420016c060f0430010e0451700001e100037b049400055471600bb9c00179a00100001064000006050405041600013007d40005d5050d3016040f0204060470067120017410060f04500170047b046a941003400971400bb9c0017980a00110640000000e042c3048304930004a304b300530d60500d705ce31cf310f0404060478067b20017c06200f0450013d079404702204e100037b0494200371a8200bb9c00179a0010010640000000f0434045004510400520453040e30d40500d505d605d7051604010604800683068100030a84060f047001700001710d047b04941003000be1200750b9c00179a0010010640000000f042b0458045904005a045b040f04d60500d705e405e50505301005300440010e300f04000206010600060306000f0470047b0494046ae11005400b710005b9c0017980a0010010640000000f0433046004610400620463041604e40501e5050d300d30056001000e300f040f04fa0500fc31fd31fb050f04003d07940470047104447100057b04942003e10450b9c00179a00100000010640000120f04060001013010051b8500030530053010050e000182100b160416040f0001b71031bf31300970047b04189404e1100540037904b9a0c00179a001000000106400000816040530f0010e300f04040f040e3010010d307016100b101720093d079404067b049404710005100979a80005b9c00179a00110640000001e301f300604043068040005100b05200116041620040f40010e300d3016b020070e001910113d079404047b049404e100057904a8100bb9c00179a00100001064000001260427040e300d00012c0e30300b051001000d0f04d44001201f1620090540073d070694047b047900013007b9a0c00179a00110640000000e040e3016040d30110d301600090e300f000541052007160468066920013c6c06301f201b001910013d07007904ce0494047b0454790005b9c00179a001001064000000160416040d30d03102d2310d30160410010f080405300f00076c0470220671200174068100230df00015301b3001102f3d0779040594047b04b9c00179a001106400000007040d30d031c83100c931d2310d300d300007040f0405300f04016804740478067b2001057c0689046a00270f001b06013016040f2001102d168200053d077904b9c001792004ce80010010640000010e300e30d831d9000108da310e30100116040580000370047404800681000682328306840689000472040d300f040fb0001b05000710010e300d30211b04102fb0044507b00104b20416040f60010010640000010f040f04d831d9000120da31100b160405300500300e3070047b0464900001cf3010057d047204230e30101f0d3005000720018000110d301604b010c02310a1c001ba100d20253051000010640000010f040f04d831d9000122da31100b0e300500011609047804792001cf303007107a040f20010d300d30510f400b16200db810a1e00104ba100d30164025043010640000010f040f04d831d9000130da31000b000105300e30300530f001301d0d300d305016200916200bb010c01043a1c001c410cd302027404f0010640000010f040f04d831d9000108da310f0410012530160a0405300700030e40010d3f300e000f301d000d00011009100704b010c010a16001ac049c3007ba100025202730310010640000010f040f04d831d9000108da310f04100116040e09300e3005000116040001f1200f1003001d20010d300d2019010130b010c010a1400165c500095001ba1030250d403310640000010f040f04d831d900010ada310f0410010e300530885001053016000d0f04164404301f0d30014001b81021a110f001c410cd301025c0100130310010640000010f040f04d831d9000108da310f0430016806699020016c06100d0e30053006160416040e000510010140303001b010c010a11010ab10a1c001ba100e300c0f040d301001304f0010640000010f040f04d831d9000108da310f043001700671882001740616000d160405003005300e300f040d50301001012001b010c01048a18001ac043007c410cd0e30160416302b0009104100000010640000010f040f04d831d9000131da31000b200178067b2001007c060530160405301005300e000716040d308010010130b010b110c02a10a16001c54007ab0003ba0d100e30070029500107004f00106400000116041604d831d9000101da3116040f040f000f04800683068100038406200530300116040d30b02310b14001c010a12001f00100c410cd300f040530040e3007040d00030e30400e000f0010640000000e300d30e031cb3100ca31e2310d301604061604b010b10001f001c03010a1a001f001c410cd30000e040f0405300f040107040d3007040f20010010640000000f040e300d30e03100e2310d300e30b01007b110c010a14001f001f00151ab20052d0001c410cd004104160416040500050704040d3007040f200110640000010f040f040e300d0001010e300f04b810a1200165ab3007c00dac041005c5600d80501fc4100f041604cd8a0041160405000505000104e0100100511001000010640000200f041001333334330f02041604b810a1c001c5c0a011f001c410cc30cd300516040e300e00050d00056a0f000b100104000116205d000010640000200f0410013b333c330f02040530b810a12001ac1804a110d001f001c410cc0030cd3001300e300d0230160416040d20070f8000096806690669326910326c32100f000010640000200f0470010e30cb30c32910a16001ab6009ac04d01100c410cc30cd300d304c0100031604000500010e30400100010f0483047006447120017406840057000010640000200f0490012530cb30cc0c30c310a18001f001c41000cc10cd3001300d30500140050d00010e300f04100e3001000589047806447b20017c0674005510640000200f04b0010d300d30cb0230cc30c310a100012d80a001c410cc10cc04cc0104cd100d100e301029620e10012007043016003d16200401000789048006832206810003840674001510640000220f04b0010e300d2001cb2430cc00014c049001cd30600d600110290e30160416d2003310070e2013013010018b1130810430006c048c001500000010640000240f04d0010e3070014c04e74001e019402b040e3007201d7021601d50012029",
+      "former50": false,
+      "references": [
+        {
+          "site": 7095155,
+          "word": 178767151,
+          "classification": "exact_typed_data",
+          "source_present": true,
+          "live_present": true,
+          "origins": [
+            {
+              "start": 7095124,
+              "end": 7100009,
+              "proof_module": "music_pcm_reference_proof",
+              "sha256": "ae6434466cbc3d6727b3a72ac60e62ea98adf8d094061e9810faef25c71aa7bd",
+              "source": true
+            }
+          ]
+        },
+        {
+          "site": 10995220,
+          "word": 145209436,
+          "classification": "native_layout_data_pointer",
+          "source_present": true,
+          "live_present": true,
+          "origins": []
+        },
+        {
+          "site": 15950597,
+          "word": 145211667,
+          "classification": "exact_typed_data",
+          "source_present": true,
+          "live_present": true,
+          "origins": [
+            {
+              "start": 15945584,
+              "end": 15951547,
+              "proof_module": "complete_original_lz_graphics",
+              "sha256": "6738bc66723fe1c8eccf8f8368dcf119720988d784ad05b0bfb6f15c8ebd1a10",
+              "source": true
+            }
+          ]
+        },
+        {
+          "site": 16286061,
+          "word": 145211667,
+          "classification": "exact_typed_data",
+          "source_present": true,
+          "live_present": true,
+          "origins": [
+            {
+              "start": 16281048,
+              "end": 16287011,
+              "proof_module": "complete_original_lz_graphics",
+              "sha256": "6738bc66723fe1c8eccf8f8368dcf119720988d784ad05b0bfb6f15c8ebd1a10",
+              "source": true
+            }
+          ]
+        },
+        {
+          "site": 16415467,
+          "word": 145211667,
+          "classification": "exact_typed_data",
+          "source_present": true,
+          "live_present": true,
+          "origins": [
+            {
+              "start": 16408272,
+              "end": 16441266,
+              "proof_module": "gba_tool.legacy_static_icon_compaction3",
+              "sha256": "8a0beb94628a33066cf55b0eaf35b6d8947f9fd622df917d79162640d7942854",
+              "source": true
+            }
+          ]
+        },
+        {
+          "site": 18806409,
+          "word": 145210231,
+          "classification": "exact_typed_data",
+          "source_present": true,
+          "live_present": false,
+          "origins": [
+            {
+              "start": 18804504,
+              "end": 18806487,
+              "proof_module": "known_lz_image_data",
+              "sha256": "3205613cf6b7822070cd3498ffdc608a1ba31669f30e482054e2a4d9763c0917",
+              "source": true
+            }
+          ]
+        },
+        {
+          "site": 18930888,
+          "word": 178764574,
+          "classification": "exact_typed_data",
+          "source_present": true,
+          "live_present": true,
+          "origins": [
+            {
+              "start": 18929504,
+              "end": 18931507,
+              "proof_module": "known_lz_image_data",
+              "sha256": "450621606cdea21ffa99aab3aa8203a01d32fe3f2bbfcf6bb299bc5ef375553e",
+              "source": true
+            }
+          ]
+        },
+        {
+          "site": 19371451,
+          "word": 145210042,
+          "classification": "exact_typed_data",
+          "source_present": true,
+          "live_present": true,
+          "origins": [
+            {
+              "start": 19370024,
+              "end": 19371997,
+              "proof_module": "known_lz_image_data",
+              "sha256": "61ff0e426226029d27afc18e4ea844dbd0ed819be252357432e03abfce5db3bb",
+              "source": true
+            }
+          ]
+        },
+        {
+          "site": 19611333,
+          "word": 145209915,
+          "classification": "exact_typed_data",
+          "source_present": false,
+          "live_present": true,
+          "origins": [
+            {
+              "start": 19610460,
+              "end": 19611519,
+              "proof_module": "live_rooted_front_sprite_473",
+              "sha256": "fd23ae09874fb0c1acb792dea42555004f67e0aaa7ea06ea9eb90d5be0fd6ded",
+              "source": false
+            }
+          ]
+        },
+        {
+          "site": 19611371,
+          "word": 145210026,
+          "classification": "exact_typed_data",
+          "source_present": true,
+          "live_present": false,
+          "origins": [
+            {
+              "start": 19610460,
+              "end": 19611566,
+              "proof_module": "known_lz_image_data",
+              "sha256": "56380f756a6bbd6defa07bceb3de15bfe6be66020bccbb8a22365c85895d8258",
+              "source": true
+            }
+          ]
+        },
+        {
+          "site": 20993377,
+          "word": 178764544,
+          "classification": "exact_typed_data",
+          "source_present": true,
+          "live_present": true,
+          "origins": [
+            {
+              "start": 20993024,
+              "end": 20993760,
+              "proof_module": "source_rooted_species_graphics",
+              "sha256": "15ba3c293376c2ab05020560e3aecb5215eb4fb49dfff1943f15326257200f1a",
+              "source": true
+            }
+          ]
+        },
+        {
+          "site": 22911883,
+          "word": 178764787,
+          "classification": "exact_typed_data",
+          "source_present": false,
+          "live_present": true,
+          "origins": [
+            {
+              "start": 22909816,
+              "end": 22911997,
+              "proof_module": "live_rooted_front_sprite_115",
+              "sha256": "31b3d9db5c0b55acc2cbceaf1ba2e70c396aca3726c8c3640bef130ef84223d2",
+              "source": false
+            }
+          ]
+        },
+        {
+          "site": 22979864,
+          "word": 145210299,
+          "classification": "exact_typed_data",
+          "source_present": true,
+          "live_present": false,
+          "origins": [
+            {
+              "start": 22979244,
+              "end": 22980470,
+              "proof_module": "known_lz_image_data",
+              "sha256": "c754676866c1fd2ff93278f0c6f336c6fdc1cb5d46656dafeeae6bb0ca55fe0b",
+              "source": true
+            }
+          ]
+        }
+      ],
+      "owner_data": [
+        {
+          "start": 10991672,
+          "end": 10991700,
+          "sha256": "bc95755f7d78a5231855bee36dc20daf08d8221c1770d0811292b2f7cd6a9c9b",
+          "source": true
+        },
+        {
+          "start": 10995208,
+          "end": 10995232,
+          "sha256": "61aaabc3504fa19df5e3c3f6c54a8d2a92cfc97a9c63ffb62913138c325bd34c",
+          "source": true
+        }
+      ],
+      "new_payload_sha256": "653f3ef79f43cd351966dd3970434662dff17edde12c2aa5a8e9a55677ee0106",
+      "quick_view": {
+        "map": [
+          35,
+          45
+        ],
+        "free_bytes": 964,
+        "start": "0xa7c244",
+        "end": "0xa7c608"
+      }
+    },
+    {
+      "start": 11581004,
+      "end": 11583188,
+      "width": 26,
+      "height": 42,
+      "sha256": "299e805acb6673be690a96dfd9b89403ef689dc8d3bc7b576de951a9ebbb21c7",
+      "owners": [
+        [
+          37,
+          90,
+          11580968,
+          11583188,
+          26,
+          42,
+          11581004
+        ]
+      ],
+      "free_start": 11582308,
+      "free_bytes": 880,
+      "payload": "4c5a4d31880800001a002a0000b7b00810b7b00834b7b0085cb7b00884b7b008a4b7b008c4b7b008e8b7b00804b8b00820b8b0083cb8b00858b8b00870b8b0088cb8b008acb8b00858b8b008c8b8b008e4b8b00804b9b00828b9b00848b9b00868b9b00888b9b008a8b9b008c0b9b008d8b9b008f0b9b00804bab0081cbab00834bab0084cbab00868bab00880bab00894bab008acbab008c4bab008d8bab008f0bab00804bbb0081cbbb0083cbbb00854bbb008103400001c7b17898001f001f0017c17103400001282178000018d3370016a1517793310016b4015832007448120017b1789002d103400001082178000018d338d336183000510018017813310013a82171011500150137b002d0000103400001282178000018d3350018300178817891763338934178a001570017b20158a1780102f00103400001382178000018d337001f0014083001f82177b1763331089178a002d103400001382178000018d33b001f00100821782178533863300853380170000103400001182178000018d33830003308d33f00150198217821700771687167f16801700103400001382178000018d331001f00144836019821782400b801700103400001282178000018d33500183c4600bb0138217824019801700103400001282178000018d33f0018388a015821782400f8017000000103400001282178000018d33300183c44009f001821782401b801700103400001382178000018d33b001f0011082178240258017103400001282178000018d33500183c4200bf0018217824019801700103400001082178000018d338d3371830005b001901582178240090080170000103400001282178000018d33d0018388c01382178240118017000000103400001282178000018d33900183c4000fd0018217824015801700103400001282178000018d33100183e2000790019015821782401d80001700001034000010821780000181338133468d000183178d2007f00182201782401b80170000001034000010821780000181338133618d8001f001821782173009008017000000103400000082178017881763333089179001f0018a178217208d33100180170010340000008217881789176333308917b001f0018a178d3380100180170000001034000000821783178d338f323e8d3310075001100dd0075009800017000000103400000c82178d333001f0018317c05007900d80170000103400000b82178d33500183a00b300f80f01d8017000000103400000b82178d3330018300095001c07013f00b801700103400000b82178d33900183c00ff01900801700103400000782178d3383000330059001c05013d01f8017001034000003821783178d33b001f001c01023502780170000103400000b82178d333001830009f0014083e01f80170000103400000182178d338d33830005f03001700db01170158017000000103400000b82178d33700183000db00f80f00b8017000000103400000982178d33b0018317900980f0178017103400000b82178d33700183800db01780701b80170000001034000000821783178d338d33f010051001d00bf0158017103400000982178d3370018317d00b80f00f8017103400000b82178d3310018300073001c0f001b021801700103400000c82178d339001f001831780b0078017103400000782178d3383000330059001c03013f00b801700103400000882178d3370017e17815a3350017e0019900183400f800017000000103400000a82178d3370018120018be030072017f001801710340000387917b001f001f001000000",
+      "former50": true,
+      "references": [
+        {
+          "site": 10129325,
+          "word": 179354368,
+          "classification": "exact_typed_data",
+          "source_present": true,
+          "live_present": true,
+          "origins": [
+            {
+              "start": 10119232,
+              "end": 10133826,
+              "proof_module": "complete_original_lz_graphics",
+              "sha256": "d904c54890c1897fadaeea860b77b6952c49e89be9acafab58bba1b5037cb5e3",
+              "source": true
+            }
+          ]
+        },
+        {
+          "site": 11583200,
+          "word": 145798732,
+          "classification": "native_layout_data_pointer",
+          "source_present": true,
+          "live_present": true,
+          "origins": []
+        },
+        {
+          "site": 20163408,
+          "word": 145800142,
+          "classification": "exact_typed_data",
+          "source_present": true,
+          "live_present": true,
+          "origins": [
+            {
+              "start": 20163376,
+              "end": 20164383,
+              "proof_module": "known_lz_image_data",
+              "sha256": "77cb76304223697b3a607bb4730a5c89b27c9c82fcd2fb82212f9263403b46f9",
+              "source": true
+            }
+          ]
+        }
+      ],
+      "owner_data": [
+        {
+          "start": 11580968,
+          "end": 11580996,
+          "sha256": "f590de11a30ac40adbf10e965494f3c6ba8210d621cde81e02ecf59edf4e9db6",
+          "source": true
+        },
+        {
+          "start": 11583188,
+          "end": 11583212,
+          "sha256": "6a93f75e9d230c2aba9f9e69a5e91f3f06a604f2919882badadf0a2d884a7ff0",
+          "source": true
+        }
+      ],
+      "new_payload_sha256": "17e63b78451ef5f8b15f94338f9f3c11e610f579702efbb873823f1aec3eec10",
+      "quick_view": {
+        "map": [
+          37,
+          90
+        ],
+        "free_bytes": 880,
+        "start": "0xb0bb64",
+        "end": "0xb0bed4"
+      }
+    }
+  ]
+}

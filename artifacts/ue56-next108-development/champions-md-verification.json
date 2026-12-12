@@ -1,0 +1,1085 @@
+{
+  "status": "pass",
+  "editions": {
+    "standard": {
+      "status": "pass",
+      "rom_sha256": "eb08d184c73b67a568feebb811a436e7add79ca42610e4dd44e3e41be222523e",
+      "cases": [
+        {
+          "type": 11,
+          "activated": [
+            "crystal",
+            "mega",
+            "z",
+            "dynamax"
+          ]
+        },
+        {
+          "type": 25,
+          "activated": [
+            "crystal",
+            "mega",
+            "z",
+            "dynamax"
+          ]
+        },
+        {
+          "type": 11,
+          "activated": [
+            "mega",
+            "crystal"
+          ]
+        },
+        {
+          "type": 11,
+          "activated": [
+            "z",
+            "crystal"
+          ]
+        },
+        {
+          "type": 11,
+          "activated": [
+            "dynamax",
+            "crystal"
+          ]
+        },
+        {
+          "type": 11,
+          "activated": [
+            "mega",
+            "z",
+            "dynamax",
+            "crystal"
+          ]
+        },
+        {
+          "type": 25,
+          "activated": [
+            "mega",
+            "crystal"
+          ]
+        },
+        {
+          "type": 25,
+          "activated": [
+            "z",
+            "crystal"
+          ]
+        },
+        {
+          "type": 25,
+          "activated": [
+            "dynamax",
+            "crystal"
+          ]
+        },
+        {
+          "type": 25,
+          "activated": [
+            "mega",
+            "z",
+            "dynamax",
+            "crystal"
+          ]
+        },
+        {
+          "type": 11,
+          "activated": [
+            "z",
+            "crystal",
+            "dynamax",
+            "mega"
+          ]
+        },
+        {
+          "type": 25,
+          "activated": [
+            "dynamax",
+            "mega",
+            "crystal",
+            "z"
+          ]
+        }
+      ],
+      "same_turn_doubles": {
+        "crystal_with_mega": true,
+        "crystal_with_z": true,
+        "crystal_then_dynamax": true
+      },
+      "same_member_still_blocked": true,
+      "user_save_used": false,
+      "champions_md": {
+        "december_balance": {
+          "move_values": {
+            "103": {
+              "accuracy": 100
+            },
+            "157": {
+              "accuracy": 95,
+              "chance": 20
+            },
+            "211": {
+              "accuracy": 100
+            },
+            "319": {
+              "accuracy": 100
+            },
+            "524": {
+              "accuracy": 100
+            }
+          },
+          "ability_programs": [
+            "flash_fire",
+            "stalwart"
+          ]
+        },
+        "toxic_boost": {
+          "ability": 137,
+          "branch": 30798244,
+          "description": 30416053,
+          "physical_power_multiplier": 2
+        },
+        "commander": {
+          "offset": 30791436,
+          "runtime": 33481992,
+          "bytes": 130,
+          "extra_ram": 0
+        },
+        "battle_bond": {
+          "ability": 210,
+          "species": 1011,
+          "command": 30908624,
+          "hook": 30821532,
+          "payload": 33482124,
+          "text": 33482352
+        },
+        "toxic_boost_native": {
+          "poison": 160,
+          "bad_poison": 160,
+          "healthy": 80,
+          "burn": 80,
+          "special_move": 80,
+          "suppressed": 80,
+          "other_ability": 80,
+          "flare_boost": 120
+        },
+        "commander_native": {
+          "status": "pass",
+          "cases": [
+            {
+              "host": 0,
+              "attacker": 1,
+              "kind": 0,
+              "bound": true,
+              "selected": 2,
+              "resolved": 0,
+              "failed": false
+            },
+            {
+              "host": 2,
+              "attacker": 3,
+              "kind": 4,
+              "bound": true,
+              "selected": 0,
+              "resolved": 2,
+              "failed": false
+            },
+            {
+              "host": 1,
+              "attacker": 0,
+              "kind": 0,
+              "bound": true,
+              "selected": 3,
+              "resolved": 1,
+              "failed": false
+            },
+            {
+              "host": 3,
+              "attacker": 2,
+              "kind": 0,
+              "bound": true,
+              "selected": 1,
+              "resolved": 3,
+              "failed": false
+            },
+            {
+              "host": 0,
+              "attacker": 0,
+              "kind": 0,
+              "bound": true,
+              "selected": 2,
+              "resolved": 2,
+              "failed": true
+            },
+            {
+              "host": 2,
+              "attacker": 2,
+              "kind": 0,
+              "bound": true,
+              "selected": 0,
+              "resolved": 0,
+              "failed": true
+            },
+            {
+              "host": 0,
+              "attacker": 1,
+              "kind": 8,
+              "bound": true,
+              "selected": 2,
+              "resolved": 2,
+              "failed": false
+            },
+            {
+              "host": 0,
+              "attacker": 1,
+              "kind": 0,
+              "bound": false,
+              "selected": 2,
+              "resolved": 2,
+              "failed": false
+            }
+          ],
+          "offset": 30791436,
+          "runtime": 33481992,
+          "bytes": 130,
+          "extra_ram": 0
+        },
+        "commander_mgba": {
+          "status": "pass",
+          "cases": [
+            {
+              "attacker": 1,
+              "selected": 2,
+              "resolved": 0,
+              "failed": false,
+              "hp_loss": [
+                2,
+                0,
+                0,
+                0
+              ]
+            },
+            {
+              "attacker": 0,
+              "selected": 2,
+              "resolved": 2,
+              "failed": true,
+              "hp_loss": [
+                0,
+                0,
+                0,
+                0
+              ]
+            }
+          ],
+          "user_save_loaded": false,
+          "user_save_written": false
+        },
+        "battle_bond_native": {
+          "ability": 210,
+          "species": 1011,
+          "command": 30908624,
+          "hook": 30821532,
+          "payload": 33482124,
+          "text": 33482352,
+          "native_cases": "real hit and KO, both sides, once per party slot, capped stats, no form change, rejected nonqualifying knockouts"
+        },
+        "reminder_native": {
+          "status": "pass",
+          "recruit_pairs": 82,
+          "recruit_species": 21,
+          "inherited_pairs": 33,
+          "largest_lesson_menu": 21,
+          "known_move_filtered": true
+        },
+        "description_layout": {
+          "status": "pass",
+          "rom_sha256": "eb08d184c73b67a568feebb811a436e7add79ca42610e4dd44e3e41be222523e",
+          "abilities": {
+            "137": {
+              "field": [
+                [
+                  125,
+                  98,
+                  127,
+                  102
+                ],
+                [
+                  186,
+                  114,
+                  190,
+                  118
+                ]
+              ],
+              "battle": [
+                [
+                  125,
+                  98,
+                  127,
+                  102
+                ],
+                [
+                  186,
+                  114,
+                  190,
+                  118
+                ]
+              ]
+            },
+            "210": {
+              "field": [
+                [
+                  208,
+                  91,
+                  219,
+                  102
+                ],
+                [
+                  210,
+                  114,
+                  214,
+                  118
+                ]
+              ],
+              "battle": [
+                [
+                  208,
+                  91,
+                  219,
+                  102
+                ],
+                [
+                  210,
+                  114,
+                  214,
+                  118
+                ]
+              ]
+            }
+          }
+        }
+      }
+    },
+    "modifier": {
+      "status": "pass",
+      "rom_sha256": "5aad79c4e4eea2aae8e732940acfc124e3e217e09e0995814a723f80d44d0572",
+      "cases": [
+        {
+          "type": 11,
+          "activated": [
+            "crystal",
+            "mega",
+            "z",
+            "dynamax"
+          ]
+        },
+        {
+          "type": 25,
+          "activated": [
+            "crystal",
+            "mega",
+            "z",
+            "dynamax"
+          ]
+        },
+        {
+          "type": 11,
+          "activated": [
+            "mega",
+            "crystal"
+          ]
+        },
+        {
+          "type": 11,
+          "activated": [
+            "z",
+            "crystal"
+          ]
+        },
+        {
+          "type": 11,
+          "activated": [
+            "dynamax",
+            "crystal"
+          ]
+        },
+        {
+          "type": 11,
+          "activated": [
+            "mega",
+            "z",
+            "dynamax",
+            "crystal"
+          ]
+        },
+        {
+          "type": 25,
+          "activated": [
+            "mega",
+            "crystal"
+          ]
+        },
+        {
+          "type": 25,
+          "activated": [
+            "z",
+            "crystal"
+          ]
+        },
+        {
+          "type": 25,
+          "activated": [
+            "dynamax",
+            "crystal"
+          ]
+        },
+        {
+          "type": 25,
+          "activated": [
+            "mega",
+            "z",
+            "dynamax",
+            "crystal"
+          ]
+        },
+        {
+          "type": 11,
+          "activated": [
+            "z",
+            "crystal",
+            "dynamax",
+            "mega"
+          ]
+        },
+        {
+          "type": 25,
+          "activated": [
+            "dynamax",
+            "mega",
+            "crystal",
+            "z"
+          ]
+        }
+      ],
+      "same_turn_doubles": {
+        "crystal_with_mega": true,
+        "crystal_with_z": true,
+        "crystal_then_dynamax": true
+      },
+      "same_member_still_blocked": true,
+      "user_save_used": false,
+      "champions_md": {
+        "december_balance": {
+          "move_values": {
+            "103": {
+              "accuracy": 100
+            },
+            "157": {
+              "accuracy": 95,
+              "chance": 20
+            },
+            "211": {
+              "accuracy": 100
+            },
+            "319": {
+              "accuracy": 100
+            },
+            "524": {
+              "accuracy": 100
+            }
+          },
+          "ability_programs": [
+            "flash_fire",
+            "stalwart"
+          ]
+        },
+        "toxic_boost": {
+          "ability": 137,
+          "branch": 30798244,
+          "description": 30416053,
+          "physical_power_multiplier": 2
+        },
+        "commander": {
+          "offset": 30791436,
+          "runtime": 33481992,
+          "bytes": 130,
+          "extra_ram": 0
+        },
+        "battle_bond": {
+          "ability": 210,
+          "species": 1011,
+          "command": 30908624,
+          "hook": 30821532,
+          "payload": 33482124,
+          "text": 33482352
+        },
+        "toxic_boost_native": {
+          "poison": 160,
+          "bad_poison": 160,
+          "healthy": 80,
+          "burn": 80,
+          "special_move": 80,
+          "suppressed": 80,
+          "other_ability": 80,
+          "flare_boost": 120
+        },
+        "commander_native": {
+          "status": "pass",
+          "cases": [
+            {
+              "host": 0,
+              "attacker": 1,
+              "kind": 0,
+              "bound": true,
+              "selected": 2,
+              "resolved": 0,
+              "failed": false
+            },
+            {
+              "host": 2,
+              "attacker": 3,
+              "kind": 4,
+              "bound": true,
+              "selected": 0,
+              "resolved": 2,
+              "failed": false
+            },
+            {
+              "host": 1,
+              "attacker": 0,
+              "kind": 0,
+              "bound": true,
+              "selected": 3,
+              "resolved": 1,
+              "failed": false
+            },
+            {
+              "host": 3,
+              "attacker": 2,
+              "kind": 0,
+              "bound": true,
+              "selected": 1,
+              "resolved": 3,
+              "failed": false
+            },
+            {
+              "host": 0,
+              "attacker": 0,
+              "kind": 0,
+              "bound": true,
+              "selected": 2,
+              "resolved": 2,
+              "failed": true
+            },
+            {
+              "host": 2,
+              "attacker": 2,
+              "kind": 0,
+              "bound": true,
+              "selected": 0,
+              "resolved": 0,
+              "failed": true
+            },
+            {
+              "host": 0,
+              "attacker": 1,
+              "kind": 8,
+              "bound": true,
+              "selected": 2,
+              "resolved": 2,
+              "failed": false
+            },
+            {
+              "host": 0,
+              "attacker": 1,
+              "kind": 0,
+              "bound": false,
+              "selected": 2,
+              "resolved": 2,
+              "failed": false
+            }
+          ],
+          "offset": 30791436,
+          "runtime": 33481992,
+          "bytes": 130,
+          "extra_ram": 0
+        },
+        "commander_mgba": {
+          "status": "pass",
+          "cases": [
+            {
+              "attacker": 1,
+              "selected": 2,
+              "resolved": 0,
+              "failed": false,
+              "hp_loss": [
+                2,
+                0,
+                0,
+                0
+              ]
+            },
+            {
+              "attacker": 0,
+              "selected": 2,
+              "resolved": 2,
+              "failed": true,
+              "hp_loss": [
+                0,
+                0,
+                0,
+                0
+              ]
+            }
+          ],
+          "user_save_loaded": false,
+          "user_save_written": false
+        },
+        "battle_bond_native": {
+          "ability": 210,
+          "species": 1011,
+          "command": 30908624,
+          "hook": 30821532,
+          "payload": 33482124,
+          "text": 33482352,
+          "native_cases": "real hit and KO, both sides, once per party slot, capped stats, no form change, rejected nonqualifying knockouts"
+        },
+        "reminder_native": {
+          "status": "pass",
+          "recruit_pairs": 82,
+          "recruit_species": 21,
+          "inherited_pairs": 33,
+          "largest_lesson_menu": 21,
+          "known_move_filtered": true
+        },
+        "description_layout": {
+          "status": "pass",
+          "rom_sha256": "5aad79c4e4eea2aae8e732940acfc124e3e217e09e0995814a723f80d44d0572",
+          "abilities": {
+            "137": {
+              "field": [
+                [
+                  125,
+                  98,
+                  127,
+                  102
+                ],
+                [
+                  186,
+                  114,
+                  190,
+                  118
+                ]
+              ],
+              "battle": [
+                [
+                  125,
+                  98,
+                  127,
+                  102
+                ],
+                [
+                  186,
+                  114,
+                  190,
+                  118
+                ]
+              ]
+            },
+            "210": {
+              "field": [
+                [
+                  208,
+                  91,
+                  219,
+                  102
+                ],
+                [
+                  210,
+                  114,
+                  214,
+                  118
+                ]
+              ],
+              "battle": [
+                [
+                  208,
+                  91,
+                  219,
+                  102
+                ],
+                [
+                  210,
+                  114,
+                  214,
+                  118
+                ]
+              ]
+            }
+          }
+        }
+      }
+    },
+    "permanent": {
+      "status": "pass",
+      "rom_sha256": "958bf97aed2f44ac11852274e29a6ec3900fdd124d66b6f0647f3deb19be2b6c",
+      "cases": [
+        {
+          "type": 11,
+          "activated": [
+            "crystal",
+            "mega",
+            "z",
+            "dynamax"
+          ]
+        },
+        {
+          "type": 25,
+          "activated": [
+            "crystal",
+            "mega",
+            "z",
+            "dynamax"
+          ]
+        },
+        {
+          "type": 11,
+          "activated": [
+            "mega",
+            "crystal"
+          ]
+        },
+        {
+          "type": 11,
+          "activated": [
+            "z",
+            "crystal"
+          ]
+        },
+        {
+          "type": 11,
+          "activated": [
+            "dynamax",
+            "crystal"
+          ]
+        },
+        {
+          "type": 11,
+          "activated": [
+            "mega",
+            "z",
+            "dynamax",
+            "crystal"
+          ]
+        },
+        {
+          "type": 25,
+          "activated": [
+            "mega",
+            "crystal"
+          ]
+        },
+        {
+          "type": 25,
+          "activated": [
+            "z",
+            "crystal"
+          ]
+        },
+        {
+          "type": 25,
+          "activated": [
+            "dynamax",
+            "crystal"
+          ]
+        },
+        {
+          "type": 25,
+          "activated": [
+            "mega",
+            "z",
+            "dynamax",
+            "crystal"
+          ]
+        },
+        {
+          "type": 11,
+          "activated": [
+            "z",
+            "crystal",
+            "dynamax",
+            "mega"
+          ]
+        },
+        {
+          "type": 25,
+          "activated": [
+            "dynamax",
+            "mega",
+            "crystal",
+            "z"
+          ]
+        }
+      ],
+      "same_turn_doubles": {
+        "crystal_with_mega": true,
+        "crystal_with_z": true,
+        "crystal_then_dynamax": true
+      },
+      "same_member_still_blocked": true,
+      "user_save_used": false,
+      "champions_md": {
+        "december_balance": {
+          "move_values": {
+            "103": {
+              "accuracy": 100
+            },
+            "157": {
+              "accuracy": 95,
+              "chance": 20
+            },
+            "211": {
+              "accuracy": 100
+            },
+            "319": {
+              "accuracy": 100
+            },
+            "524": {
+              "accuracy": 100
+            }
+          },
+          "ability_programs": [
+            "flash_fire",
+            "stalwart"
+          ]
+        },
+        "toxic_boost": {
+          "ability": 137,
+          "branch": 30798244,
+          "description": 30416053,
+          "physical_power_multiplier": 2
+        },
+        "commander": {
+          "offset": 30791436,
+          "runtime": 33481992,
+          "bytes": 130,
+          "extra_ram": 0
+        },
+        "battle_bond": {
+          "ability": 210,
+          "species": 1011,
+          "command": 30908624,
+          "hook": 30821532,
+          "payload": 33482124,
+          "text": 33482352
+        },
+        "toxic_boost_native": {
+          "poison": 160,
+          "bad_poison": 160,
+          "healthy": 80,
+          "burn": 80,
+          "special_move": 80,
+          "suppressed": 80,
+          "other_ability": 80,
+          "flare_boost": 120
+        },
+        "commander_native": {
+          "status": "pass",
+          "cases": [
+            {
+              "host": 0,
+              "attacker": 1,
+              "kind": 0,
+              "bound": true,
+              "selected": 2,
+              "resolved": 0,
+              "failed": false
+            },
+            {
+              "host": 2,
+              "attacker": 3,
+              "kind": 4,
+              "bound": true,
+              "selected": 0,
+              "resolved": 2,
+              "failed": false
+            },
+            {
+              "host": 1,
+              "attacker": 0,
+              "kind": 0,
+              "bound": true,
+              "selected": 3,
+              "resolved": 1,
+              "failed": false
+            },
+            {
+              "host": 3,
+              "attacker": 2,
+              "kind": 0,
+              "bound": true,
+              "selected": 1,
+              "resolved": 3,
+              "failed": false
+            },
+            {
+              "host": 0,
+              "attacker": 0,
+              "kind": 0,
+              "bound": true,
+              "selected": 2,
+              "resolved": 2,
+              "failed": true
+            },
+            {
+              "host": 2,
+              "attacker": 2,
+              "kind": 0,
+              "bound": true,
+              "selected": 0,
+              "resolved": 0,
+              "failed": true
+            },
+            {
+              "host": 0,
+              "attacker": 1,
+              "kind": 8,
+              "bound": true,
+              "selected": 2,
+              "resolved": 2,
+              "failed": false
+            },
+            {
+              "host": 0,
+              "attacker": 1,
+              "kind": 0,
+              "bound": false,
+              "selected": 2,
+              "resolved": 2,
+              "failed": false
+            }
+          ],
+          "offset": 30791436,
+          "runtime": 33481992,
+          "bytes": 130,
+          "extra_ram": 0
+        },
+        "commander_mgba": {
+          "status": "pass",
+          "cases": [
+            {
+              "attacker": 1,
+              "selected": 2,
+              "resolved": 0,
+              "failed": false,
+              "hp_loss": [
+                2,
+                0,
+                0,
+                0
+              ]
+            },
+            {
+              "attacker": 0,
+              "selected": 2,
+              "resolved": 2,
+              "failed": true,
+              "hp_loss": [
+                0,
+                0,
+                0,
+                0
+              ]
+            }
+          ],
+          "user_save_loaded": false,
+          "user_save_written": false
+        },
+        "battle_bond_native": {
+          "ability": 210,
+          "species": 1011,
+          "command": 30908624,
+          "hook": 30821532,
+          "payload": 33482124,
+          "text": 33482352,
+          "native_cases": "real hit and KO, both sides, once per party slot, capped stats, no form change, rejected nonqualifying knockouts"
+        },
+        "reminder_native": {
+          "status": "pass",
+          "recruit_pairs": 82,
+          "recruit_species": 21,
+          "inherited_pairs": 33,
+          "largest_lesson_menu": 21,
+          "known_move_filtered": true
+        },
+        "description_layout": {
+          "status": "pass",
+          "rom_sha256": "958bf97aed2f44ac11852274e29a6ec3900fdd124d66b6f0647f3deb19be2b6c",
+          "abilities": {
+            "137": {
+              "field": [
+                [
+                  125,
+                  98,
+                  127,
+                  102
+                ],
+                [
+                  186,
+                  114,
+                  190,
+                  118
+                ]
+              ],
+              "battle": [
+                [
+                  125,
+                  98,
+                  127,
+                  102
+                ],
+                [
+                  186,
+                  114,
+                  190,
+                  118
+                ]
+              ]
+            },
+            "210": {
+              "field": [
+                [
+                  208,
+                  91,
+                  219,
+                  102
+                ],
+                [
+                  210,
+                  114,
+                  214,
+                  118
+                ]
+              ],
+              "battle": [
+                [
+                  208,
+                  91,
+                  219,
+                  102
+                ],
+                [
+                  210,
+                  114,
+                  214,
+                  118
+                ]
+              ]
+            }
+          }
+        }
+      }
+    }
+  }
+}

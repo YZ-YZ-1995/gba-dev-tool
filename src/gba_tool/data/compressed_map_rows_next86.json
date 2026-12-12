@@ -1,0 +1,1594 @@
+{
+  "format": "next86-map-row-1",
+  "source_sha256": "54fcca2edaeb359867d7bd3fc5bd88687e84ea069488be1b0a011bb3eefae6cc",
+  "verified_working_sha256": "c6929c2473424ae61a0e9be75516d89da2baf0e64d1ce03e97edde2c1dd0d826",
+  "parent_manifest_sha256": "646256c6a18c15ea0fc0416b4a055cc6b904e8b2234c793a43360f263fb3136d",
+  "rows": [
+    {
+      "start": 14880996,
+      "end": 14885996,
+      "width": 50,
+      "height": 50,
+      "sha256": "6aebd1e92ce3cb188f46361ea6456ceb402bdbf83ebb463fab8202af9c68ccf2",
+      "owners": [
+        [
+          37,
+          104,
+          14880960,
+          14885996,
+          50,
+          50,
+          14880996
+        ]
+      ],
+      "free_start": 14883964,
+      "free_bytes": 2032,
+      "payload": "4c5a4d318813000032003200b811e308e811e3081c12e3085412e3088c12e308bc12e308ec12e3082013e3084c13e3087413e3089813e308c413e308f013e3081c14e3084414e3087014e308a014e308e814e3082415e3086015e308a015e308dc15e3081816e3085016e3089416e308c816e3081017e3085017e3089017e308cc17e3080c18e3085418e3089c18e308e018e3082419e3085c19e3089c19e308d419e308081ae308441ae3087c1ae308b41ae308e81ae3081c1be308541be308881be308bc1be308f41be308301ce3085c1ce3081064000002d415d515d415f003890214831412152400014008165815700001751576f85007300b7001a01ff0010000001064000002d615d715d615f0038900148914241537152c00152d1570157515760d157d157e5007600b707001d01013402970c0011064000002d415d515d415f003890014891437152d15708b20017d157e7007113001100b19751576101720075f130005c03029c0010000001064000002d615d715d615f0038902148914251570600175011576158c15701150018f300b7d157e20191007200d2015a0101170800100001064000008d415d515d003e415e5001589148914251570802001751576157d157e1f1570110001e0012019f0118001001064000008d615d715d0030114830014911489142515700015751576157d157e1e1570117001f001f0011037708040011064000008d415d515d003e0148900148314121540165801157d157e1570115001638c800bf001751576601f20378040010000001064000008d615d715d00301148982000137112d11704001751c157615200bc011b0017d15307e15c02120011064000008d415d515d00304148988000125117060017d157e6e15300df0118c7019f021200100001064000008d615d715d0030114898f00012511700001f001f001f00108751576156007151064000008d415d515d0030114898e00012511708001f001f001751015761530097d157e15806007150000001064000008d615d715d003041489800001251170117515761c1570111001f001f01b7d15307e15e0210001001064000008d415d515d003e01489800001251170117d157e0e15701170f001401bf0158c6015c021000100001064000008d615d715d003011489880001251170800175157667159009d0018c157009000ba037001064000000d415d515e415e515c0000760038314911489141025117080017d157e15f070098019f001e037001064000000d615d71501300130c010075003891401408914012f111c111d11704001e0f001f001f001751576157000151064000000e415e51501300130c010071003d415d5158914000140891424312431062f111d11702001f0018c4415300775157600095f13e030094011401b7d157e15700015000000106400000401300430016001e01400d615d71589140140088914243110012f111d211170000175157615100787f0017d157e15700950074031802001106400002501301001e014100504000300e415e5158914e014108b4099000102152431002f111c111d117d150f7e1570114001f001f0013031802001106400000ae01401309001040003890014014004400140e000148914573347332408312f111c20011d11706111f001f0018c158c1510070075157615701500001064000021d131f0016915014030010089144e334f33320622243130012f111c20011d3011700001f001751576150870118c15500f7d157e001570151064000021d931f0017101d1413001006915501751172431811001e21457334733300b012f111c111d1170e001087d157e15b01175157600150000001064000021e131f0017101d94130010971012431100107321005024e334f332431500125201170800175157615704011f0017d157e1500001064000008ce31cf315003013001423010072017e141300120101724317001501751170211162431e214100d2f08111d117060017d157e461530097515769009000100001064000008d615d71550030130014230100789140140300189181424315001f0012f111d211170e0017d157e15800980000100001064000008d415d5155003ce31cf0031e415e5158914010840044001000189142440313001283329332a3320243190011116251170044170117011f00175152076154005150000001064000008d615d715900301140100148914e0140140010140044089142431300100303331333233243180a00101284229427011c20001e0017d157e154005151064000008d415d5159003011404041489140140300189142024313001383339173a10332431b0013012311200701170118c157011c01001f0017515761500001064000008d615d715900383146401149114014001401009001215243128332933032a33111624315001700b18251170a001f0017d157e00150000001064000008d415d51590038914014030000100e0148914244031100130333133323388300b5733474009073224023137112d1170a0017518157615900b3005001064000008d615d71590038914ce0031cf31043001308910142431100138333917223a33300b4e334f40093702112c112d11702001751115761530097d157e0009c0700b300500001064000008d415d51590038914d60015d71501300130890114573347332431300120e21410055017511724003137112c112d11700211751576157000077d38157e0007e0015021151064000008d615d71590038914e40015e515013001308900144e334f3324312404310732243150013711042c112d117020017d15087e157011f0017515764015802115001064000008d415d51590038914040030e014831464141200155017511757334700332431243137112c8c20012d1170c001f0017d15007e155015581575151076157000011064000008d615d715900389140101300130891424313001004e334f33243137111c2d11706001f001f00175150176157d157e15700001001064000008d415d51590038914010030013089142431e28000032431501751173708112d11704001751576341570600df0018c401d7d15107e157040010000001064000008d615d71590038914ce0031cf318914243124083137112c20012d11708760017d157e15100df001f001047515761570000100001064000008e415e51590038914d62015d70005243137112d20117040017515761570d8500de0158c201bf0017d157e20157000011064000009e615e715100364143001009114e415e515891400243125117515761523701110017d157e00097001c1d015f001501558157040010000001064000008d615d7151003ce31cf4031100301300130e014008914243125117d15027e1570117011f0018c8ea0177515760027e0116001001064000008d415d5151003d615d7882003831464000112152401314006581570119001187515760011f0017d157e701590234011600100001064000008d615d7151003e415e582200389142431e220032504158c15701190017d15707e0011d001f0235015581540708001001064000008d415d515100301308320146400011215243124003137152c152d15750715761570111001f001a01be0f019200150091064000008d615d71510038314120215243137152c20012d0015751576157d157e1715701130018c00099001701bf07021801920015009001064000008d415d5151003891424023137152d157040017d00157e15701170115f1c1370115001f001f001751510761570c001001064000008d615d7151003891424083125157020017515768720078c1570110001e001f001638c1033202d7d157e7043400100001064000008d415d515100389143700152d15701575157602157d157e1570400b705f1150018c600f5017900b0033301fc0904340010000001064000008d615d71510038914400016581570157d157e2315700001751576100b20070c70117011400fa0178c1574707023303ba0077040190000001064000008d415d51510038914250215751576157040017d3f157e50071017300ff01750135037c03043c0451064000008d615d715100389142503157d157e1570f0018017e0f017f013f013",
+      "references": [
+        {
+          "site": 2621419,
+          "word": 216207614,
+          "source_present": true,
+          "live_present": true,
+          "origins": [
+            {
+              "start": 2621321,
+              "end": 2621500,
+              "sha256": "2a344936c334fac1c822e317c349a89d1e4208c7333ae23432168d02c0a1c9a6",
+              "source": true,
+              "proof_module": "native_rooted_text"
+            },
+            {
+              "start": 2621321,
+              "end": 2621500,
+              "sha256": "2a344936c334fac1c822e317c349a89d1e4208c7333ae23432168d02c0a1c9a6",
+              "source": false,
+              "proof_module": "native_rooted_text"
+            }
+          ],
+          "classification": "exact_typed_data"
+        },
+        {
+          "site": 2721370,
+          "word": 216207593,
+          "source_present": true,
+          "live_present": true,
+          "origins": [
+            {
+              "start": 2721346,
+              "end": 2721390,
+              "proof_module": "native_field_text",
+              "sha256": "852924b299c20bd0b1c98d91ae25128a146be5d7047a4962348c1e14a8c0f0ba",
+              "source": true
+            },
+            {
+              "start": 2721346,
+              "end": 2721390,
+              "proof_module": "native_field_text",
+              "sha256": "852924b299c20bd0b1c98d91ae25128a146be5d7047a4962348c1e14a8c0f0ba",
+              "source": false
+            }
+          ],
+          "classification": "exact_typed_data"
+        },
+        {
+          "site": 2722482,
+          "word": 216207590,
+          "source_present": true,
+          "live_present": true,
+          "origins": [
+            {
+              "start": 2722479,
+              "end": 2722496,
+              "proof_module": "native_field_text",
+              "sha256": "039185ce2e88ba05efc6a0d240b15b8f66467f123e1968801208283e9ba4f6ea",
+              "source": true
+            },
+            {
+              "start": 2722479,
+              "end": 2722496,
+              "proof_module": "native_field_text",
+              "sha256": "039185ce2e88ba05efc6a0d240b15b8f66467f123e1968801208283e9ba4f6ea",
+              "source": false
+            }
+          ],
+          "classification": "exact_typed_data"
+        },
+        {
+          "site": 3539005,
+          "word": 216207905,
+          "source_present": true,
+          "live_present": true,
+          "origins": [
+            {
+              "start": 3536808,
+              "end": 3539869,
+              "proof_module": "native_tileset_lz",
+              "sha256": "c66604264cc828e86a3fed768bdba338dae5199aeb12e97d6e2076161258ee1d",
+              "source": true
+            },
+            {
+              "start": 3536808,
+              "end": 3539869,
+              "proof_module": "native_tileset_lz",
+              "sha256": "c66604264cc828e86a3fed768bdba338dae5199aeb12e97d6e2076161258ee1d",
+              "source": false
+            }
+          ],
+          "classification": "exact_typed_data"
+        },
+        {
+          "site": 3708525,
+          "word": 149098767,
+          "source_present": true,
+          "live_present": true,
+          "origins": [
+            {
+              "start": 3707984,
+              "end": 3710860,
+              "proof_module": "known_tileset_lz_stream_data",
+              "sha256": "cd5b4f239f7eda3fe21dd65904af052abbcd5e95ea9518bd5d8a0662733263c2",
+              "source": true
+            },
+            {
+              "start": 3707984,
+              "end": 3710860,
+              "proof_module": "known_tileset_lz_stream_data",
+              "sha256": "cd5b4f239f7eda3fe21dd65904af052abbcd5e95ea9518bd5d8a0662733263c2",
+              "source": false
+            }
+          ],
+          "classification": "exact_typed_data"
+        },
+        {
+          "site": 5767534,
+          "word": 216207589,
+          "source_present": true,
+          "live_present": true,
+          "origins": [
+            {
+              "start": 5767527,
+              "end": 5767541,
+              "sha256": "c7ea12e7d6354a7bd9dd7a2cfb44badc65be1ce3605c9d54b767963dd272a822",
+              "source": true,
+              "proof_module": "native_rooted_text"
+            },
+            {
+              "start": 5767527,
+              "end": 5767541,
+              "sha256": "c7ea12e7d6354a7bd9dd7a2cfb44badc65be1ce3605c9d54b767963dd272a822",
+              "source": false,
+              "proof_module": "native_rooted_text"
+            }
+          ],
+          "classification": "exact_typed_data"
+        },
+        {
+          "site": 6202263,
+          "word": 216207615,
+          "source_present": true,
+          "live_present": true,
+          "origins": [
+            {
+              "start": 6202260,
+              "end": 6202269,
+              "sha256": "528132262b47c7e76a5846083b729f288db104fc190f2c5c80982d910a8e95f8",
+              "source": true,
+              "proof_module": "word_crosses_complete_native_labels"
+            },
+            {
+              "start": 6202260,
+              "end": 6202269,
+              "sha256": "528132262b47c7e76a5846083b729f288db104fc190f2c5c80982d910a8e95f8",
+              "source": false,
+              "proof_module": "word_crosses_complete_native_labels"
+            }
+          ],
+          "classification": "exact_typed_data"
+        },
+        {
+          "site": 7111802,
+          "word": 216207844,
+          "source_present": true,
+          "live_present": true,
+          "origins": [
+            {
+              "start": 7111512,
+              "end": 7112536,
+              "proof_module": "music_pcm_reference_proof",
+              "sha256": "569b632749bb741cb2f7d26933e63cebed2f4ff8cbba9e4cbb4a940e438250f4",
+              "source": true
+            },
+            {
+              "start": 7111512,
+              "end": 7112536,
+              "proof_module": "music_pcm_reference_proof",
+              "sha256": "569b632749bb741cb2f7d26933e63cebed2f4ff8cbba9e4cbb4a940e438250f4",
+              "source": false
+            }
+          ],
+          "classification": "exact_typed_data"
+        },
+        {
+          "site": 7112093,
+          "word": 182656251,
+          "source_present": true,
+          "live_present": true,
+          "origins": [
+            {
+              "start": 7111512,
+              "end": 7112536,
+              "proof_module": "music_pcm_reference_proof",
+              "sha256": "569b632749bb741cb2f7d26933e63cebed2f4ff8cbba9e4cbb4a940e438250f4",
+              "source": true
+            },
+            {
+              "start": 7111512,
+              "end": 7112536,
+              "proof_module": "music_pcm_reference_proof",
+              "sha256": "569b632749bb741cb2f7d26933e63cebed2f4ff8cbba9e4cbb4a940e438250f4",
+              "source": false
+            }
+          ],
+          "classification": "exact_typed_data"
+        },
+        {
+          "site": 7198248,
+          "word": 216212225,
+          "source_present": true,
+          "live_present": true,
+          "origins": [
+            {
+              "start": 7196972,
+              "end": 7202492,
+              "proof_module": "music_pcm_reference_proof",
+              "sha256": "97d6fd5f30293be1afd0ee48d9c28c94005ff66c53bc74c6a10af12184e6e931",
+              "source": true
+            },
+            {
+              "start": 7196972,
+              "end": 7202492,
+              "proof_module": "music_pcm_reference_proof",
+              "sha256": "97d6fd5f30293be1afd0ee48d9c28c94005ff66c53bc74c6a10af12184e6e931",
+              "source": false
+            }
+          ],
+          "classification": "exact_typed_data"
+        },
+        {
+          "site": 7349166,
+          "word": 149100338,
+          "source_present": true,
+          "live_present": true,
+          "origins": [
+            {
+              "start": 7346720,
+              "end": 7352851,
+              "proof_module": "gba_tool.legacy_static_icon_compaction3",
+              "sha256": "b3d76c84ae1092f82380990dbfb40733a3c26c36f02e963ccf824f02706fb4fc",
+              "source": true
+            },
+            {
+              "start": 7346720,
+              "end": 7352851,
+              "proof_module": "gba_tool.legacy_static_icon_compaction3",
+              "sha256": "b3d76c84ae1092f82380990dbfb40733a3c26c36f02e963ccf824f02706fb4fc",
+              "source": false
+            }
+          ],
+          "classification": "exact_typed_data"
+        },
+        {
+          "site": 7386240,
+          "word": 149099550,
+          "source_present": true,
+          "live_present": true,
+          "origins": [
+            {
+              "start": 7384708,
+              "end": 7396963,
+              "proof_module": "gba_tool.legacy_static_icon_compaction3",
+              "sha256": "0e7db6594d2c3e4d14d903255f36bb06460e591d69ac8e3aa3b42a592845c678",
+              "source": true
+            },
+            {
+              "start": 7384708,
+              "end": 7396963,
+              "proof_module": "gba_tool.legacy_static_icon_compaction3",
+              "sha256": "0e7db6594d2c3e4d14d903255f36bb06460e591d69ac8e3aa3b42a592845c678",
+              "source": false
+            }
+          ],
+          "classification": "exact_typed_data"
+        },
+        {
+          "site": 8113048,
+          "word": 182653858,
+          "source_present": true,
+          "live_present": true,
+          "origins": [
+            {
+              "start": 8109816,
+              "end": 8115327,
+              "proof_module": "audio_icon_reference_proof",
+              "sha256": "460329e70954fbee1728cba34534634109b14e6d334fc0abf5cbcabc7bd9ec3a",
+              "source": true
+            },
+            {
+              "start": 8109816,
+              "end": 8115327,
+              "proof_module": "audio_icon_reference_proof",
+              "sha256": "460329e70954fbee1728cba34534634109b14e6d334fc0abf5cbcabc7bd9ec3a",
+              "source": false
+            }
+          ],
+          "classification": "exact_typed_data"
+        },
+        {
+          "site": 8818831,
+          "word": 182654251,
+          "source_present": true,
+          "live_present": true,
+          "origins": [
+            {
+              "start": 8815720,
+              "end": 8819977,
+              "proof_module": "audio_icon_reference_proof",
+              "sha256": "2d955335f579acebe959f8ee592d4fdabb479bca1b624c19e2a15b91c4d41988",
+              "source": true
+            },
+            {
+              "start": 8815720,
+              "end": 8819977,
+              "proof_module": "audio_icon_reference_proof",
+              "sha256": "2d955335f579acebe959f8ee592d4fdabb479bca1b624c19e2a15b91c4d41988",
+              "source": false
+            }
+          ],
+          "classification": "exact_typed_data"
+        },
+        {
+          "site": 9210693,
+          "word": 216210978,
+          "source_present": true,
+          "live_present": true,
+          "origins": [
+            {
+              "start": 9204524,
+              "end": 9211751,
+              "proof_module": "audio_icon_reference_proof",
+              "sha256": "6e25e0928361cd37c2356f14c917cd844a4588d4c5e4ad36071963c8e211498c",
+              "source": true
+            },
+            {
+              "start": 9204524,
+              "end": 9211751,
+              "proof_module": "audio_icon_reference_proof",
+              "sha256": "6e25e0928361cd37c2356f14c917cd844a4588d4c5e4ad36071963c8e211498c",
+              "source": false
+            }
+          ],
+          "classification": "exact_typed_data"
+        },
+        {
+          "site": 9266331,
+          "word": 182656550,
+          "source_present": true,
+          "live_present": true,
+          "origins": [
+            {
+              "start": 9259560,
+              "end": 9267575,
+              "proof_module": "gba_tool.legacy_static_icon_compaction3",
+              "sha256": "2d8857e14abb240db4017ce8cd0972a500e5d9e592687d4fcb9ae64dff9d59b4",
+              "source": true
+            },
+            {
+              "start": 9259560,
+              "end": 9267575,
+              "proof_module": "gba_tool.legacy_static_icon_compaction3",
+              "sha256": "2d8857e14abb240db4017ce8cd0972a500e5d9e592687d4fcb9ae64dff9d59b4",
+              "source": false
+            }
+          ],
+          "classification": "exact_typed_data"
+        },
+        {
+          "site": 10147231,
+          "word": 216208993,
+          "source_present": true,
+          "live_present": true,
+          "origins": [
+            {
+              "start": 10134820,
+              "end": 10225944,
+              "proof_module": "embedded_package_lz_reference_proof",
+              "sha256": "c66e4e0b5a735ab50163158b2a831a17552e692619a144324f138b02fcc849c8",
+              "source": true
+            },
+            {
+              "start": 10134820,
+              "end": 10225944,
+              "proof_module": "embedded_package_lz_reference_proof",
+              "sha256": "c66e4e0b5a735ab50163158b2a831a17552e692619a144324f138b02fcc849c8",
+              "source": false
+            }
+          ],
+          "classification": "exact_typed_data"
+        },
+        {
+          "site": 12725505,
+          "word": 149103360,
+          "source_present": true,
+          "live_present": true,
+          "origins": [
+            {
+              "start": 12724716,
+              "end": 12725722,
+              "sha256": "81de04372007181faabdbf284121ea9e7c82412c76d5016b8060ae3ceabe1a8f",
+              "source": true,
+              "proof_module": "rooted_full_lz_graphics"
+            },
+            {
+              "start": 12724716,
+              "end": 12725722,
+              "sha256": "81de04372007181faabdbf284121ea9e7c82412c76d5016b8060ae3ceabe1a8f",
+              "source": false,
+              "proof_module": "rooted_full_lz_graphics"
+            }
+          ],
+          "classification": "exact_typed_data"
+        },
+        {
+          "site": 12903317,
+          "word": 216207619,
+          "source_present": true,
+          "live_present": true,
+          "origins": [
+            {
+              "start": 12899236,
+              "end": 12903553,
+              "proof_module": "known_tileset_lz_stream_data",
+              "sha256": "3ce266ad3f1733971fbb902c1cd23dce9a924923ca2aaf1f0614ecbc83c542ea",
+              "source": true
+            },
+            {
+              "start": 12899236,
+              "end": 12903553,
+              "proof_module": "known_tileset_lz_stream_data",
+              "sha256": "3ce266ad3f1733971fbb902c1cd23dce9a924923ca2aaf1f0614ecbc83c542ea",
+              "source": false
+            }
+          ],
+          "classification": "exact_typed_data"
+        },
+        {
+          "site": 13245628,
+          "word": 149098991,
+          "source_present": true,
+          "live_present": true,
+          "origins": [
+            {
+              "start": 13243216,
+              "end": 13249791,
+              "proof_module": "known_tileset_lz_stream_data",
+              "sha256": "30bd9c973516232251b39219159a7c49704ed64e2a2ef6fa77a9d0baa6c7a19e",
+              "source": true
+            },
+            {
+              "start": 13243216,
+              "end": 13249791,
+              "proof_module": "known_tileset_lz_stream_data",
+              "sha256": "30bd9c973516232251b39219159a7c49704ed64e2a2ef6fa77a9d0baa6c7a19e",
+              "source": false
+            }
+          ],
+          "classification": "exact_typed_data"
+        },
+        {
+          "site": 13707468,
+          "word": 216207619,
+          "source_present": true,
+          "live_present": true,
+          "origins": [
+            {
+              "start": 13704976,
+              "end": 13711477,
+              "proof_module": "known_tileset_lz_stream_data",
+              "sha256": "199aaa5d32104cbe4a272ce0acbc0348ea3683a429d833a4e2ad57a845e7aa02",
+              "source": true
+            },
+            {
+              "start": 13704976,
+              "end": 13711477,
+              "proof_module": "known_tileset_lz_stream_data",
+              "sha256": "199aaa5d32104cbe4a272ce0acbc0348ea3683a429d833a4e2ad57a845e7aa02",
+              "source": false
+            }
+          ],
+          "classification": "exact_typed_data"
+        },
+        {
+          "site": 14677734,
+          "word": 149098755,
+          "source_present": true,
+          "live_present": true,
+          "origins": [
+            {
+              "start": 14672292,
+              "end": 14680559,
+              "proof_module": "known_tileset_lz_stream_data",
+              "sha256": "28f06ab21f6715e30d09d5e5f8157ea105fd6d3407a1079b1b2335ae4c7be86f",
+              "source": true
+            },
+            {
+              "start": 14672292,
+              "end": 14680559,
+              "proof_module": "known_tileset_lz_stream_data",
+              "sha256": "28f06ab21f6715e30d09d5e5f8157ea105fd6d3407a1079b1b2335ae4c7be86f",
+              "source": false
+            }
+          ],
+          "classification": "exact_typed_data"
+        },
+        {
+          "site": 14806422,
+          "word": 149102083,
+          "source_present": false,
+          "live_present": true,
+          "origins": [
+            {
+              "start": 14806044,
+              "end": 14806825,
+              "sha256": "9c672c340f127bd8de33ea2567858b64575f5175687403625d40900beff2b1ed",
+              "source": false,
+              "proof_module": "rooted_live_paldea_battle_graphics"
+            }
+          ],
+          "classification": "exact_typed_data"
+        },
+        {
+          "site": 14815850,
+          "word": 216207619,
+          "source_present": true,
+          "live_present": true,
+          "origins": [
+            {
+              "start": 14813140,
+              "end": 14819349,
+              "proof_module": "known_tileset_lz_stream_data",
+              "sha256": "05ed00f627ad56fee864c66fbe41a241b86694d3172a45bb7ac45779ee2a33c7",
+              "source": true
+            },
+            {
+              "start": 14813140,
+              "end": 14819349,
+              "proof_module": "known_tileset_lz_stream_data",
+              "sha256": "05ed00f627ad56fee864c66fbe41a241b86694d3172a45bb7ac45779ee2a33c7",
+              "source": false
+            }
+          ],
+          "classification": "exact_typed_data"
+        },
+        {
+          "site": 14886008,
+          "word": 149098724,
+          "source_present": true,
+          "live_present": true,
+          "origins": [],
+          "classification": "native_layout_data_pointer"
+        },
+        {
+          "site": 16266541,
+          "word": 149099493,
+          "source_present": true,
+          "live_present": true,
+          "origins": [
+            {
+              "start": 16261568,
+              "end": 16269610,
+              "proof_module": "complete_original_lz_graphics",
+              "sha256": "a4b3922efefcc6b3762800cfa18783331e84753aec3f4a88e937d4a49510d2d0",
+              "source": true
+            },
+            {
+              "start": 16261568,
+              "end": 16269610,
+              "proof_module": "complete_original_lz_graphics",
+              "sha256": "a4b3922efefcc6b3762800cfa18783331e84753aec3f4a88e937d4a49510d2d0",
+              "source": false
+            }
+          ],
+          "classification": "exact_typed_data"
+        },
+        {
+          "site": 16309437,
+          "word": 216207619,
+          "source_present": true,
+          "live_present": true,
+          "origins": [
+            {
+              "start": 16304752,
+              "end": 16313805,
+              "proof_module": "known_tileset_lz_stream_data",
+              "sha256": "f4fdfbf73eb830f784ac0e362b386803a56c95d38901eae7c77e50c3a270cd93",
+              "source": true
+            },
+            {
+              "start": 16304752,
+              "end": 16313805,
+              "proof_module": "known_tileset_lz_stream_data",
+              "sha256": "f4fdfbf73eb830f784ac0e362b386803a56c95d38901eae7c77e50c3a270cd93",
+              "source": false
+            }
+          ],
+          "classification": "exact_typed_data"
+        },
+        {
+          "site": 18765371,
+          "word": 149100571,
+          "source_present": true,
+          "live_present": true,
+          "origins": [
+            {
+              "start": 18763372,
+              "end": 18765546,
+              "proof_module": "known_lz_image_data",
+              "sha256": "7395d1631ca0534611589172f5b6c177396f9ace8a4a2d65965ac6e9f68c70c0",
+              "source": true
+            },
+            {
+              "start": 18763372,
+              "end": 18765546,
+              "proof_module": "known_lz_image_data",
+              "sha256": "7395d1631ca0534611589172f5b6c177396f9ace8a4a2d65965ac6e9f68c70c0",
+              "source": false
+            }
+          ],
+          "classification": "exact_typed_data"
+        },
+        {
+          "site": 18952074,
+          "word": 182656223,
+          "source_present": true,
+          "live_present": true,
+          "origins": [
+            {
+              "start": 18950572,
+              "end": 18952230,
+              "proof_module": "source_rooted_species_graphics",
+              "sha256": "908a4b48144e61bef01e95c6cc44a760604bd9fcedd208d1cbb84bae6b8c9042",
+              "source": true
+            },
+            {
+              "start": 18950572,
+              "end": 18952230,
+              "proof_module": "live_rooted_front_sprite_162",
+              "sha256": "908a4b48144e61bef01e95c6cc44a760604bd9fcedd208d1cbb84bae6b8c9042",
+              "source": false
+            }
+          ],
+          "classification": "exact_typed_data"
+        },
+        {
+          "site": 18988682,
+          "word": 149100779,
+          "source_present": true,
+          "live_present": true,
+          "origins": [
+            {
+              "start": 18987792,
+              "end": 18989156,
+              "proof_module": "known_lz_image_data",
+              "sha256": "4111c0673816b549804e0f1502bd97836f8b3fb5b8ada351b887ad1921935a2f",
+              "source": true
+            },
+            {
+              "start": 18987792,
+              "end": 18989156,
+              "proof_module": "known_lz_image_data",
+              "sha256": "4111c0673816b549804e0f1502bd97836f8b3fb5b8ada351b887ad1921935a2f",
+              "source": false
+            }
+          ],
+          "classification": "exact_typed_data"
+        },
+        {
+          "site": 18993717,
+          "word": 149100547,
+          "source_present": true,
+          "live_present": true,
+          "origins": [
+            {
+              "start": 18992308,
+              "end": 18993818,
+              "proof_module": "known_lz_image_data",
+              "sha256": "da671269c70816ff8888659ba3161e069da78a10d339aedc444ce26a13a644ee",
+              "source": true
+            },
+            {
+              "start": 18992308,
+              "end": 18993818,
+              "proof_module": "known_lz_image_data",
+              "sha256": "da671269c70816ff8888659ba3161e069da78a10d339aedc444ce26a13a644ee",
+              "source": false
+            }
+          ],
+          "classification": "exact_typed_data"
+        },
+        {
+          "site": 19013899,
+          "word": 149101960,
+          "source_present": true,
+          "live_present": true,
+          "origins": [
+            {
+              "start": 19012524,
+              "end": 19014001,
+              "proof_module": "known_lz_image_data",
+              "sha256": "c68da1793d6ec9f6f57d9951e92c475043ace7a07c6883936d9ef7d06b9d84d5",
+              "source": true
+            },
+            {
+              "start": 19012524,
+              "end": 19014001,
+              "proof_module": "known_lz_image_data",
+              "sha256": "c68da1793d6ec9f6f57d9951e92c475043ace7a07c6883936d9ef7d06b9d84d5",
+              "source": false
+            }
+          ],
+          "classification": "exact_typed_data"
+        },
+        {
+          "site": 19023280,
+          "word": 182653713,
+          "source_present": true,
+          "live_present": true,
+          "origins": [
+            {
+              "start": 19022844,
+              "end": 19023560,
+              "proof_module": "source_rooted_species_graphics",
+              "sha256": "923729a55dcb093a7e1c9a8e830ca4735e7774ab16f42cdbd39fc8ad88ee5f4a",
+              "source": true
+            },
+            {
+              "start": 19022844,
+              "end": 19023560,
+              "proof_module": "live_rooted_back_sprite_195",
+              "sha256": "923729a55dcb093a7e1c9a8e830ca4735e7774ab16f42cdbd39fc8ad88ee5f4a",
+              "source": false
+            }
+          ],
+          "classification": "exact_typed_data"
+        },
+        {
+          "site": 19141950,
+          "word": 149100714,
+          "source_present": true,
+          "live_present": true,
+          "origins": [
+            {
+              "start": 19140028,
+              "end": 19142153,
+              "proof_module": "known_lz_image_data",
+              "sha256": "e4c6662bce4ce20dd815e01c2095b74e1860bd84d7a407ab6676685d91e07557",
+              "source": true
+            },
+            {
+              "start": 19140028,
+              "end": 19142153,
+              "proof_module": "known_lz_image_data",
+              "sha256": "e4c6662bce4ce20dd815e01c2095b74e1860bd84d7a407ab6676685d91e07557",
+              "source": false
+            }
+          ],
+          "classification": "exact_typed_data"
+        },
+        {
+          "site": 19161418,
+          "word": 149100603,
+          "source_present": true,
+          "live_present": true,
+          "origins": [
+            {
+              "start": 19160608,
+              "end": 19161801,
+              "proof_module": "known_lz_image_data",
+              "sha256": "68b85254b9e2e583ebfe31535dc816214a724d70f74da5639da56a7bac86a49a",
+              "source": true
+            },
+            {
+              "start": 19160608,
+              "end": 19161801,
+              "proof_module": "known_lz_image_data",
+              "sha256": "68b85254b9e2e583ebfe31535dc816214a724d70f74da5639da56a7bac86a49a",
+              "source": false
+            }
+          ],
+          "classification": "exact_typed_data"
+        },
+        {
+          "site": 19183958,
+          "word": 149098747,
+          "source_present": true,
+          "live_present": true,
+          "origins": [
+            {
+              "start": 19182412,
+              "end": 19184594,
+              "proof_module": "known_lz_image_data",
+              "sha256": "9721e62f78a1e41a3abdabfbf2f5f6f87d7b9132052aec3da2fc2bbede979b86",
+              "source": true
+            },
+            {
+              "start": 19182412,
+              "end": 19184594,
+              "proof_module": "known_lz_image_data",
+              "sha256": "9721e62f78a1e41a3abdabfbf2f5f6f87d7b9132052aec3da2fc2bbede979b86",
+              "source": false
+            }
+          ],
+          "classification": "exact_typed_data"
+        },
+        {
+          "site": 19184150,
+          "word": 149100629,
+          "source_present": true,
+          "live_present": true,
+          "origins": [
+            {
+              "start": 19182412,
+              "end": 19184594,
+              "proof_module": "known_lz_image_data",
+              "sha256": "9721e62f78a1e41a3abdabfbf2f5f6f87d7b9132052aec3da2fc2bbede979b86",
+              "source": true
+            },
+            {
+              "start": 19182412,
+              "end": 19184594,
+              "proof_module": "known_lz_image_data",
+              "sha256": "9721e62f78a1e41a3abdabfbf2f5f6f87d7b9132052aec3da2fc2bbede979b86",
+              "source": false
+            }
+          ],
+          "classification": "exact_typed_data"
+        },
+        {
+          "site": 19454167,
+          "word": 149100629,
+          "source_present": true,
+          "live_present": true,
+          "origins": [
+            {
+              "start": 19452548,
+              "end": 19454320,
+              "proof_module": "known_lz_image_data",
+              "sha256": "141d37fe090f0d6455c331a6f0f9a8fd82f8a7a970e25b83b93d7478c27c6811",
+              "source": true
+            },
+            {
+              "start": 19452548,
+              "end": 19454320,
+              "proof_module": "known_lz_image_data",
+              "sha256": "141d37fe090f0d6455c331a6f0f9a8fd82f8a7a970e25b83b93d7478c27c6811",
+              "source": false
+            }
+          ],
+          "classification": "exact_typed_data"
+        },
+        {
+          "site": 19460944,
+          "word": 149098734,
+          "source_present": true,
+          "live_present": false,
+          "origins": [
+            {
+              "start": 19460336,
+              "end": 19461193,
+              "proof_module": "known_lz_image_data",
+              "sha256": "9965f3f0117b2096331ba169691d0fa24b3238a3ade4187c063b1176394c2694",
+              "source": true
+            }
+          ],
+          "classification": "exact_typed_data"
+        },
+        {
+          "site": 19497484,
+          "word": 216210914,
+          "source_present": true,
+          "live_present": true,
+          "origins": [
+            {
+              "start": 19496984,
+              "end": 19499481,
+              "proof_module": "known_lz_image_data",
+              "sha256": "2f3abb8a37193cccef8f24a669763be81ee957425955d3058d29e45ddf18f7eb",
+              "source": true
+            },
+            {
+              "start": 19496984,
+              "end": 19499481,
+              "proof_module": "known_lz_image_data",
+              "sha256": "2f3abb8a37193cccef8f24a669763be81ee957425955d3058d29e45ddf18f7eb",
+              "source": false
+            }
+          ],
+          "classification": "exact_typed_data"
+        },
+        {
+          "site": 19574314,
+          "word": 182657047,
+          "source_present": true,
+          "live_present": true,
+          "origins": [
+            {
+              "start": 19572732,
+              "end": 19574703,
+              "proof_module": "source_rooted_species_graphics",
+              "sha256": "83b4a861414ce35b17fb22f43768cee2f57f02140609a2641a236f3023383017",
+              "source": true
+            },
+            {
+              "start": 19572732,
+              "end": 19574703,
+              "proof_module": "live_rooted_front_sprite_458",
+              "sha256": "83b4a861414ce35b17fb22f43768cee2f57f02140609a2641a236f3023383017",
+              "source": false
+            }
+          ],
+          "classification": "exact_typed_data"
+        },
+        {
+          "site": 19630326,
+          "word": 149100707,
+          "source_present": true,
+          "live_present": true,
+          "origins": [
+            {
+              "start": 19628856,
+              "end": 19630609,
+              "sha256": "f1aa8f92f488fc94ea0a3cc3ff1fafc12be8a6f58cdf7b9dac494e8497aa5e15",
+              "source": true,
+              "proof_module": "complete_original_lz_graphics"
+            },
+            {
+              "start": 19628856,
+              "end": 19630609,
+              "sha256": "f1aa8f92f488fc94ea0a3cc3ff1fafc12be8a6f58cdf7b9dac494e8497aa5e15",
+              "source": false,
+              "proof_module": "complete_original_lz_graphics"
+            }
+          ],
+          "classification": "exact_typed_data"
+        },
+        {
+          "site": 19645228,
+          "word": 149101280,
+          "source_present": true,
+          "live_present": true,
+          "origins": [
+            {
+              "start": 19645016,
+              "end": 19646371,
+              "proof_module": "known_lz_image_data",
+              "sha256": "35522fbd41f2d64375a706587ef0b4b5a72ec094b041ad16212a863d258fcae1",
+              "source": true
+            },
+            {
+              "start": 19645016,
+              "end": 19646371,
+              "proof_module": "known_lz_image_data",
+              "sha256": "35522fbd41f2d64375a706587ef0b4b5a72ec094b041ad16212a863d258fcae1",
+              "source": false
+            }
+          ],
+          "classification": "exact_typed_data"
+        },
+        {
+          "site": 19794539,
+          "word": 149101319,
+          "source_present": true,
+          "live_present": true,
+          "origins": [
+            {
+              "start": 19793752,
+              "end": 19794962,
+              "sha256": "538a12e121a064a1d4e24a32d6199f1d454bffcda0b865f1cd94f471551440b8",
+              "source": true,
+              "proof_module": "complete_original_lz_graphics"
+            },
+            {
+              "start": 19793752,
+              "end": 19794962,
+              "sha256": "538a12e121a064a1d4e24a32d6199f1d454bffcda0b865f1cd94f471551440b8",
+              "source": false,
+              "proof_module": "complete_original_lz_graphics"
+            }
+          ],
+          "classification": "exact_typed_data"
+        },
+        {
+          "site": 19928440,
+          "word": 216210913,
+          "source_present": true,
+          "live_present": true,
+          "origins": [
+            {
+              "start": 19928012,
+              "end": 19930228,
+              "sha256": "52f2192b2befbc403002ee37f7af7530903b1765564a303079fe31f5f7613643",
+              "source": true,
+              "proof_module": "complete_original_lz_graphics"
+            },
+            {
+              "start": 19928012,
+              "end": 19930228,
+              "sha256": "52f2192b2befbc403002ee37f7af7530903b1765564a303079fe31f5f7613643",
+              "source": false,
+              "proof_module": "complete_original_lz_graphics"
+            }
+          ],
+          "classification": "exact_typed_data"
+        },
+        {
+          "site": 19999807,
+          "word": 149099264,
+          "source_present": true,
+          "live_present": true,
+          "origins": [
+            {
+              "start": 19999092,
+              "end": 20000052,
+              "proof_module": "known_lz_image_data",
+              "sha256": "46884551c5db58cfb6bd63d94f62e31a6ab1905addd9e8203b633189277fa434",
+              "source": true
+            },
+            {
+              "start": 19999092,
+              "end": 20000052,
+              "proof_module": "known_lz_image_data",
+              "sha256": "46884551c5db58cfb6bd63d94f62e31a6ab1905addd9e8203b633189277fa434",
+              "source": false
+            }
+          ],
+          "classification": "exact_typed_data"
+        },
+        {
+          "site": 21260020,
+          "word": 216211170,
+          "source_present": true,
+          "live_present": true,
+          "origins": [
+            {
+              "start": 21259744,
+              "end": 21260624,
+              "sha256": "effa008dedcd6407ed816c10d74b761276e02026659aaaf103b7ac9f7b3a822a",
+              "source": true,
+              "proof_module": "complete_original_lz_graphics"
+            },
+            {
+              "start": 21259744,
+              "end": 21260624,
+              "sha256": "effa008dedcd6407ed816c10d74b761276e02026659aaaf103b7ac9f7b3a822a",
+              "source": false,
+              "proof_module": "complete_original_lz_graphics"
+            }
+          ],
+          "classification": "exact_typed_data"
+        },
+        {
+          "site": 21643897,
+          "word": 149103150,
+          "source_present": true,
+          "live_present": true,
+          "origins": [
+            {
+              "start": 21642760,
+              "end": 21644014,
+              "sha256": "76f8e60dfa9ee8236297c06fbd9b8e061d811c85b0f8a1a06145a49d9b569572",
+              "source": true,
+              "proof_module": "complete_original_lz_graphics"
+            },
+            {
+              "start": 21642760,
+              "end": 21644014,
+              "sha256": "76f8e60dfa9ee8236297c06fbd9b8e061d811c85b0f8a1a06145a49d9b569572",
+              "source": false,
+              "proof_module": "complete_original_lz_graphics"
+            }
+          ],
+          "classification": "exact_typed_data"
+        },
+        {
+          "site": 21657263,
+          "word": 216207616,
+          "source_present": true,
+          "live_present": true,
+          "origins": [
+            {
+              "start": 21657080,
+              "end": 21657336,
+              "sha256": "d0553653193b2acea16e512590a91e099990a259c1e67c535b67c98166d02971",
+              "source": true,
+              "proof_module": "rooted_native_256_byte_sprite_sheet"
+            },
+            {
+              "start": 21657080,
+              "end": 21657336,
+              "sha256": "d0553653193b2acea16e512590a91e099990a259c1e67c535b67c98166d02971",
+              "source": false,
+              "proof_module": "rooted_native_256_byte_sprite_sheet"
+            }
+          ],
+          "classification": "exact_typed_data"
+        },
+        {
+          "site": 21970971,
+          "word": 216207616,
+          "source_present": true,
+          "live_present": true,
+          "origins": [
+            {
+              "start": 21970788,
+              "end": 21971044,
+              "sha256": "d0553653193b2acea16e512590a91e099990a259c1e67c535b67c98166d02971",
+              "source": true,
+              "proof_module": "rooted_native_256_byte_sprite_sheet"
+            },
+            {
+              "start": 21970788,
+              "end": 21971044,
+              "sha256": "d0553653193b2acea16e512590a91e099990a259c1e67c535b67c98166d02971",
+              "source": false,
+              "proof_module": "rooted_native_256_byte_sprite_sheet"
+            }
+          ],
+          "classification": "exact_typed_data"
+        },
+        {
+          "site": 22331092,
+          "word": 149102767,
+          "source_present": false,
+          "live_present": true,
+          "origins": [
+            {
+              "start": 22330648,
+              "end": 22331268,
+              "proof_module": "live_rooted_front_sprite_1156",
+              "sha256": "f89dbd37d9858caa6b0f70845b81776cbdc5e2da8fa3bd9ab4cc1104e2c060cb",
+              "source": false
+            }
+          ],
+          "classification": "exact_typed_data"
+        },
+        {
+          "site": 22567874,
+          "word": 149100736,
+          "source_present": false,
+          "live_present": true,
+          "origins": [
+            {
+              "start": 22566308,
+              "end": 22568846,
+              "proof_module": "live_rooted_front_sprite_536",
+              "sha256": "619ac75dd87b8617f9fdb3f19c0ca1a8b8253faa4c6fd104c1ff9a395af32aba",
+              "source": false
+            }
+          ],
+          "classification": "exact_typed_data"
+        },
+        {
+          "site": 22568006,
+          "word": 149100569,
+          "source_present": true,
+          "live_present": false,
+          "origins": [
+            {
+              "start": 22566308,
+              "end": 22569076,
+              "proof_module": "known_lz_image_data",
+              "sha256": "dbdf9258a9fc48122818b64ed9ade5358ffde772c56be1bb211c36470df6f5c0",
+              "source": true
+            }
+          ],
+          "classification": "exact_typed_data"
+        },
+        {
+          "site": 22692195,
+          "word": 149100668,
+          "source_present": true,
+          "live_present": true,
+          "origins": [
+            {
+              "start": 22690180,
+              "end": 22692312,
+              "sha256": "f83d185238f9cfc7204fe51a50e4275353baf143c0e54aec668cfaa6c0ba1b9c",
+              "source": true,
+              "proof_module": "complete_lz_graphics_with_rooted_twin"
+            },
+            {
+              "start": 22690180,
+              "end": 22692312,
+              "sha256": "f83d185238f9cfc7204fe51a50e4275353baf143c0e54aec668cfaa6c0ba1b9c",
+              "source": false,
+              "proof_module": "complete_lz_graphics_with_rooted_twin"
+            }
+          ],
+          "classification": "exact_typed_data"
+        },
+        {
+          "site": 22719247,
+          "word": 149100668,
+          "source_present": true,
+          "live_present": true,
+          "origins": [
+            {
+              "start": 22717232,
+              "end": 22719364,
+              "proof_module": "known_lz_image_data",
+              "sha256": "f83d185238f9cfc7204fe51a50e4275353baf143c0e54aec668cfaa6c0ba1b9c",
+              "source": true
+            },
+            {
+              "start": 22717232,
+              "end": 22719364,
+              "proof_module": "known_lz_image_data",
+              "sha256": "f83d185238f9cfc7204fe51a50e4275353baf143c0e54aec668cfaa6c0ba1b9c",
+              "source": false
+            }
+          ],
+          "classification": "exact_typed_data"
+        },
+        {
+          "site": 23052507,
+          "word": 149098730,
+          "source_present": true,
+          "live_present": true,
+          "origins": [
+            {
+              "start": 23051144,
+              "end": 23053111,
+              "proof_module": "known_lz_image_data",
+              "sha256": "3214d5ee4c7ca7061d5c08da7c9a23e3d0f6ca2e93e8e83bfdee77954868bfe3",
+              "source": true
+            },
+            {
+              "start": 23051144,
+              "end": 23053111,
+              "proof_module": "known_lz_image_data",
+              "sha256": "3214d5ee4c7ca7061d5c08da7c9a23e3d0f6ca2e93e8e83bfdee77954868bfe3",
+              "source": false
+            }
+          ],
+          "classification": "exact_typed_data"
+        },
+        {
+          "site": 23052895,
+          "word": 149100601,
+          "source_present": true,
+          "live_present": true,
+          "origins": [
+            {
+              "start": 23051144,
+              "end": 23053111,
+              "proof_module": "known_lz_image_data",
+              "sha256": "3214d5ee4c7ca7061d5c08da7c9a23e3d0f6ca2e93e8e83bfdee77954868bfe3",
+              "source": true
+            },
+            {
+              "start": 23051144,
+              "end": 23053111,
+              "proof_module": "known_lz_image_data",
+              "sha256": "3214d5ee4c7ca7061d5c08da7c9a23e3d0f6ca2e93e8e83bfdee77954868bfe3",
+              "source": false
+            }
+          ],
+          "classification": "exact_typed_data"
+        },
+        {
+          "site": 23077203,
+          "word": 149098726,
+          "source_present": true,
+          "live_present": true,
+          "origins": [
+            {
+              "start": 23070337,
+              "end": 23098742,
+              "proof_module": "gba_tool.lossless_sprite_tail_batch",
+              "sha256": "0627dcf75f2f1fbdbba22d71c42181738d22a5475e20ce2a06d83a8ed11e0b64",
+              "source": true
+            },
+            {
+              "start": 23070337,
+              "end": 23098742,
+              "proof_module": "gba_tool.lossless_sprite_tail_batch",
+              "sha256": "0627dcf75f2f1fbdbba22d71c42181738d22a5475e20ce2a06d83a8ed11e0b64",
+              "source": false
+            }
+          ],
+          "classification": "exact_typed_data"
+        },
+        {
+          "site": 23087273,
+          "word": 216207589,
+          "source_present": true,
+          "live_present": true,
+          "origins": [
+            {
+              "start": 23070337,
+              "end": 23098742,
+              "proof_module": "gba_tool.lossless_sprite_tail_batch",
+              "sha256": "0627dcf75f2f1fbdbba22d71c42181738d22a5475e20ce2a06d83a8ed11e0b64",
+              "source": true
+            },
+            {
+              "start": 23070337,
+              "end": 23098742,
+              "proof_module": "gba_tool.lossless_sprite_tail_batch",
+              "sha256": "0627dcf75f2f1fbdbba22d71c42181738d22a5475e20ce2a06d83a8ed11e0b64",
+              "source": false
+            }
+          ],
+          "classification": "exact_typed_data"
+        },
+        {
+          "site": 23174191,
+          "word": 216208903,
+          "source_present": false,
+          "live_present": true,
+          "origins": [
+            {
+              "start": 23174184,
+              "end": 23174224,
+              "sha256": "d9f78fbfe77ce571c06f409780352f2a8425ad2a6fed5c747a2852a8c6a0b366",
+              "source": false,
+              "proof_module": "rooted_live_paldea_battle_graphics"
+            }
+          ],
+          "classification": "exact_typed_data"
+        },
+        {
+          "site": 23175823,
+          "word": 149100627,
+          "source_present": true,
+          "live_present": true,
+          "origins": [
+            {
+              "start": 23174936,
+              "end": 23175951,
+              "proof_module": "known_lz_image_data",
+              "sha256": "3696813e52ecdfa6eead625d828968a9a125f8f8a1c2f0cf291eb3a60b2e86b5",
+              "source": true
+            },
+            {
+              "start": 23174936,
+              "end": 23175951,
+              "proof_module": "known_lz_image_data",
+              "sha256": "3696813e52ecdfa6eead625d828968a9a125f8f8a1c2f0cf291eb3a60b2e86b5",
+              "source": false
+            }
+          ],
+          "classification": "exact_typed_data"
+        },
+        {
+          "site": 23180853,
+          "word": 216209061,
+          "source_present": false,
+          "live_present": true,
+          "origins": [
+            {
+              "start": 23180844,
+              "end": 23180884,
+              "proof_module": "live_rooted_shiny_palette_1223",
+              "sha256": "9ceffec24a11c6217f29410951d4b8446e8583c4b873c2bd0da0ce4a238144f5",
+              "source": false
+            }
+          ],
+          "classification": "exact_typed_data"
+        },
+        {
+          "site": 23215299,
+          "word": 216207748,
+          "source_present": false,
+          "live_present": true,
+          "origins": [
+            {
+              "start": 23215292,
+              "end": 23215332,
+              "sha256": "75292d0dda1a3ad89b28792b0c7bd858eeaac86d5196bc55c550f1456693cb66",
+              "source": false,
+              "proof_module": "rooted_live_paldea_battle_graphics"
+            }
+          ],
+          "classification": "exact_typed_data"
+        },
+        {
+          "site": 25258892,
+          "word": 149098726,
+          "source_present": true,
+          "live_present": true,
+          "origins": [
+            {
+              "start": 25258770,
+              "end": 25258901,
+              "sha256": "6fe8d6bc68bcad3614b881b1bdedf319eef4a60a9b452af7b328affd4b340fd8",
+              "source": true,
+              "proof_module": "native_rooted_text"
+            },
+            {
+              "start": 25258770,
+              "end": 25258901,
+              "sha256": "6fe8d6bc68bcad3614b881b1bdedf319eef4a60a9b452af7b328affd4b340fd8",
+              "source": false,
+              "proof_module": "native_rooted_text"
+            }
+          ],
+          "classification": "exact_typed_data"
+        },
+        {
+          "site": 30451715,
+          "word": 216207589,
+          "source_present": true,
+          "live_present": true,
+          "origins": [
+            {
+              "start": 30451712,
+              "end": 30451739,
+              "sha256": "653587294fa53fdc053d0cdcd633eff6009ed7127205ee77ae05fa9ee2b09bfb",
+              "source": true,
+              "proof_module": "native_rooted_text"
+            },
+            {
+              "start": 30451712,
+              "end": 30451739,
+              "sha256": "653587294fa53fdc053d0cdcd633eff6009ed7127205ee77ae05fa9ee2b09bfb",
+              "source": false,
+              "proof_module": "native_rooted_text"
+            }
+          ],
+          "classification": "exact_typed_data"
+        },
+        {
+          "site": 30604174,
+          "word": 216207603,
+          "source_present": true,
+          "live_present": true,
+          "origins": [
+            {
+              "start": 30604150,
+              "end": 30604181,
+              "sha256": "140cf02b1301ee5b28b68e9243fee39a2629d58aec65e21df5e51712b053abd6",
+              "source": true,
+              "proof_module": "native_rooted_text"
+            },
+            {
+              "start": 30604150,
+              "end": 30604181,
+              "sha256": "140cf02b1301ee5b28b68e9243fee39a2629d58aec65e21df5e51712b053abd6",
+              "source": false,
+              "proof_module": "native_rooted_text"
+            }
+          ],
+          "classification": "exact_typed_data"
+        },
+        {
+          "site": 30605562,
+          "word": 216207603,
+          "source_present": true,
+          "live_present": true,
+          "origins": [
+            {
+              "start": 30605523,
+              "end": 30605569,
+              "sha256": "e47b85ac4c3ef6d63202556e9a91688d508ee39eaa1d7df308fd0c6ff3f04c21",
+              "source": true,
+              "proof_module": "native_rooted_text"
+            },
+            {
+              "start": 30605523,
+              "end": 30605569,
+              "sha256": "e47b85ac4c3ef6d63202556e9a91688d508ee39eaa1d7df308fd0c6ff3f04c21",
+              "source": false,
+              "proof_module": "native_rooted_text"
+            }
+          ],
+          "classification": "exact_typed_data"
+        },
+        {
+          "site": 32965203,
+          "word": 216207616,
+          "source_present": true,
+          "live_present": true,
+          "origins": [
+            {
+              "start": 32965016,
+              "end": 32965272,
+              "sha256": "8bea585b04cafdfb7d618aa7b9be352af4d81e62f85dd4dfc4c27869b0b369ef",
+              "source": true,
+              "proof_module": "rooted_native_256_byte_sprite_sheet"
+            },
+            {
+              "start": 32965016,
+              "end": 32965272,
+              "sha256": "8bea585b04cafdfb7d618aa7b9be352af4d81e62f85dd4dfc4c27869b0b369ef",
+              "source": false,
+              "proof_module": "rooted_native_256_byte_sprite_sheet"
+            }
+          ],
+          "classification": "exact_typed_data"
+        },
+        {
+          "site": 32965459,
+          "word": 216207616,
+          "source_present": true,
+          "live_present": true,
+          "origins": [
+            {
+              "start": 32965272,
+              "end": 32965528,
+              "sha256": "64be8c65a24ebc85cde731ff3000ed35a719c40bb862e98acd3ba2c0c3004085",
+              "source": true,
+              "proof_module": "rooted_native_256_byte_sprite_sheet"
+            },
+            {
+              "start": 32965272,
+              "end": 32965528,
+              "sha256": "64be8c65a24ebc85cde731ff3000ed35a719c40bb862e98acd3ba2c0c3004085",
+              "source": false,
+              "proof_module": "rooted_native_256_byte_sprite_sheet"
+            }
+          ],
+          "classification": "exact_typed_data"
+        }
+      ],
+      "owner_data": [
+        {
+          "start": 10831660,
+          "end": 10831664,
+          "sha256": "c5624bfda2513e9657190103fc2441c2321941ff07dc61bd832a98a4dfaf5c1b",
+          "source": true,
+          "proof_module": "native_map_37_104_root"
+        },
+        {
+          "start": 11596628,
+          "end": 11596632,
+          "sha256": "abb4028ae42826fe0d2299543f1a9a5fc645e394cf5e34d3131f6dc7d535879c",
+          "source": true,
+          "proof_module": "native_map_37_104_root"
+        },
+        {
+          "start": 14880960,
+          "end": 14880988,
+          "sha256": "ffc3cf20b3fcb74be76fff1df5d9035fb0bacbcbdffe3ddfb9e33cbf9aeab1ad",
+          "source": true,
+          "proof_module": "native_map_37_104_root"
+        },
+        {
+          "start": 14885996,
+          "end": 14886020,
+          "sha256": "450826ab13d9c054bca87a4740bd03d29c2a6290acf1d67b9ae5db743305a819",
+          "source": true,
+          "proof_module": "native_map_37_104_root"
+        },
+        {
+          "start": 13622796,
+          "end": 13622800,
+          "sha256": "c981adf4ffb8ea752a02dc93755d89a8641663390d1540be412c6a815733a380",
+          "source": true,
+          "proof_module": "native_map_37_104_root"
+        }
+      ],
+      "new_payload_sha256": "cfb6746ea6ac893d7e148fe67c43b6e2c4c7d9c06c1d6e928d303a6142a3d41d",
+      "quick_view": {
+        "map": [
+          37,
+          104
+        ],
+        "start": "0xe31c7c",
+        "end": "0xe3246c",
+        "free_bytes": 2032
+      }
+    }
+  ]
+}

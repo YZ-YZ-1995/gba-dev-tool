@@ -1,0 +1,31 @@
+{
+  "source_sha256": "54fcca2edaeb359867d7bd3fc5bd88687e84ea069488be1b0a011bb3eefae6cc",
+  "output_sha256": "eb08d184c73b67a568feebb811a436e7add79ca42610e4dd44e3e41be222523e",
+  "transactions": 747,
+  "validation": [
+    {
+      "severity": "warning",
+      "message": "egg[339]: 17 entries exceed native 16-move buffer; unchanged source entries are preserved and the engine ignores the excess"
+    },
+    {
+      "severity": "warning",
+      "message": "Species 1199 front_sprite: invalid original asset: Expected a GBA LZ77 0x10 header"
+    },
+    {
+      "severity": "warning",
+      "message": "Species 1199 back_sprite: invalid original asset: Expected a GBA LZ77 0x10 header"
+    },
+    {
+      "severity": "warning",
+      "message": "Species 1199 normal_palette: invalid original asset: Expected a GBA LZ77 0x10 header"
+    },
+    {
+      "severity": "warning",
+      "message": "Species 1199 shiny_palette: invalid original asset: Expected a GBA LZ77 0x10 header"
+    },
+    {
+      "severity": "warning",
+      "message": "Source reverse cry hook points to FF bytes; reverse WAV is an offline sample preview, not verified game playback"
+    }
+  ]
+}

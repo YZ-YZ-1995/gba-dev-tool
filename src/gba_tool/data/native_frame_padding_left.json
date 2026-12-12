@@ -1,0 +1,42 @@
+{
+  "format": "native-frame-padding-extension-1",
+  "source_sha256": "54fcca2edaeb359867d7bd3fc5bd88687e84ea069488be1b0a011bb3eefae6cc",
+  "verified_working_sha256": "b29a1957575239d4969cab6e53c426abbf1dfe69106f6705ff6c6ddcb1f0b37d",
+  "range": [
+    16070408,
+    16070904
+  ],
+  "retained_source_sha256": "1dd7b5aec086135580c588a9e91cb20983cfdb38ce06d49567355c7944980ffc",
+  "references": [
+    {
+      "site": 18873788,
+      "word": 183842826,
+      "source": true,
+      "start": 18872372,
+      "end": 18873996,
+      "kind": "complete_rooted_LZ_stream",
+      "sha256": "d93c7c636cf0bef2450a673370c213bfa1b8218d0a19d38371fac27007bdcb25"
+    },
+    {
+      "site": 18873788,
+      "word": 183842826,
+      "source": false,
+      "start": 18872372,
+      "end": 18873996,
+      "kind": "complete_rooted_LZ_stream",
+      "sha256": "d93c7c636cf0bef2450a673370c213bfa1b8218d0a19d38371fac27007bdcb25"
+    }
+  ],
+  "dependencies": [
+    {
+      "start": 16070400,
+      "end": 16070408,
+      "sha256": "12a3ae445661ce5dee78d0650d33362dec29c4f82af05e7e57fb595bbbacf0ca"
+    },
+    {
+      "start": 16070904,
+      "end": 16070912,
+      "sha256": "12a3ae445661ce5dee78d0650d33362dec29c4f82af05e7e57fb595bbbacf0ca"
+    }
+  ]
+}

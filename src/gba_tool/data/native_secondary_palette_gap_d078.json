@@ -1,0 +1,69 @@
+{
+  "format": "native-secondary-palette-padding-1",
+  "source_sha256": "54fcca2edaeb359867d7bd3fc5bd88687e84ea069488be1b0a011bb3eefae6cc",
+  "verified_working_sha256": "0cf6318ec41d037e7712ef2229f79fe855fb5271eb55539760671327b436bc31",
+  "range": [
+    13662252,
+    13663560
+  ],
+  "fill": [
+    13660520,
+    13663820
+  ],
+  "retained_source_sha256": "1a718d223a73aa69159ae35bf94ca24f3a2574476ba981439254cbb74e84c9bc",
+  "references": [],
+  "dependencies": [
+    {
+      "start": 13660008,
+      "end": 13662252,
+      "sha256": "5cb7721bce23ca80b5a3ccd274d42c84397145b91aca9b2ef5dc1a4e134f1322"
+    },
+    {
+      "start": 13663560,
+      "end": 13663852,
+      "sha256": "5a98eff92653e84f73f7dcd7eec14a75a67c41a55d44b28b7c5c82b9a86f2837"
+    },
+    {
+      "start": 13637900,
+      "end": 13637924,
+      "sha256": "bee573372ca5c8b45741c5e15afe292235083ad72a24776ce42b8700b60b5830"
+    },
+    {
+      "start": 560540,
+      "end": 560560,
+      "sha256": "3d7c07344c3a1750d32ec650fdaecabe33208fc1aa23a00f381e39e94c10efe1"
+    },
+    {
+      "start": 10847348,
+      "end": 10847376,
+      "sha256": "6e993cb20ab6a11b47762e2c876b460679b05d556eeafb3b9bf7197961170748"
+    },
+    {
+      "start": 10850384,
+      "end": 10850408,
+      "sha256": "3dc9834489438f495aec2bfa4c982bdc6d075a454fbc732f7f138631bee3bedd"
+    }
+  ],
+  "loaded_palette": {
+    "descriptor": 13637900,
+    "role": 1,
+    "root_layout": 10850384,
+    "layout_pointer_cell": 10850404,
+    "kind": "loaded_palette",
+    "pointer_cell": 13637908,
+    "start": 13660200,
+    "end": 13660424,
+    "sha256": "fb092930a8e38f0e8b02d20ccb6dcb62c6422fe7ff754928fdb2018137c9d183"
+  },
+  "maps": [
+    [
+      35,
+      10,
+      10847348,
+      10850384,
+      60,
+      25,
+      10847384
+    ]
+  ]
+}

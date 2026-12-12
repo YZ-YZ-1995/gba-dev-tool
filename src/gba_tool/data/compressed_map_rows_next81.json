@@ -1,0 +1,539 @@
+{
+  "format": "next81-map-row-1",
+  "source_sha256": "54fcca2edaeb359867d7bd3fc5bd88687e84ea069488be1b0a011bb3eefae6cc",
+  "verified_working_sha256": "677116cf0e39c352b3333ae9ad4de259544d683865cf28deb248c10196084f54",
+  "parent_manifest_sha256": "646256c6a18c15ea0fc0416b4a055cc6b904e8b2234c793a43360f263fb3136d",
+  "rows": [
+    {
+      "start": 4533912,
+      "end": 4536764,
+      "width": 46,
+      "height": 31,
+      "sha256": "e3cbb4fc172c33d73ea076f13510ad0c3f26654513463b29acc35627b192d8f5",
+      "owners": [
+        [
+          24,
+          44,
+          4735888,
+          4536764,
+          46,
+          31,
+          4533912
+        ]
+      ],
+      "free_start": 4535820,
+      "free_bytes": 944,
+      "payload": "4c5a4d31240b00002e001f00202f45083c2f4508602f4508982f4508d82f4508103045084830450894304508c8304508103145085431450890314508d431450814324508583245089c324508e032450824334508583345088c334508d03345081c344508583445089c344508d83445081c3545085835450884354508b4354508d8354508f4354508105c00000711161b16198001f001f001c0f001f0011c161142000000105c000004111612161120011b165b1980011c2015f0191cf017d0375042100110000700105c0000001b161a161b161916501940070f00031c1611161e181619400900211005a01719e0703150274001101611420510421142100700105c0000001216111612161b16401900011a160132163215013218200d1c00191820157a1b201b20175019400112001501c31031601310161142100110070000105c00000412161116120001013280900150170132181619b140011aa01d30191c161100010c23160a164013401110163011421001100700105c00000012161b161a16121605013208160900010a00091d0132380005d00130210a401916101611200123c011000542c0100110070000105c000000121612161b161a16010132181619161920090201325217013230010824160900010a16100923166211002d3017101611400123c1001d5011201623421120010018161c16000000105c00002412161001013290010816510920010a001710161100015a23000d231009402b08400d11e840135011002d4250011016105c0000001216121623160a160601320816090001100910281611200112000b18161c0516201609423001bb100176f20001000750130a0027503310051666161142100166000b00105c000000121623162216121605013218161900011a2009041c1611161120150132021016101611423001c38c1001f2c3f2100750131216701250331029601710160000105c0000041216111612000101328c90011016112017300b181641190001040219161a9013c24015501318161c161003112042660003114210160000105c0000001216111612162342400940010a1601320816182316111017000b0132182516192001040210051a6013071c1611321b001530132015e00013202d201d101600105c00000023162216231609164009000711421142121605013218161920011a000b90d00150175009101611328e002d42010210016013400110800001000000105c0000041116121611200123160022161142121601328090010816094209420a90601538165017233211320a23320932001b42000102a8101510404b20004d10160000105c0000041b161a161100011b1643191009422342099001000f20114230150a16013201303238000510011016113289300123320900010a163015202016303520162316105c00000412161b161900011a163a1142b001001760011c001d1200160132013252170140321001101611322016142342092001bb1001f2bb70f20007403d001f160000105c0000001216121611161b1648196001040230071a1601023201320236050005100216114223420920010a3a1601301120153001c31001f234c3f20007401110005500105c000000121612161b161a163001327001f00110161142905001121640113218161903160402191619003f5015c05029000716105c0000261216100101325001f00108031609422342116001302d01181604021916192005211c16501510161016302580000716105c0000201216100101320132080b1623420980010a00151001081016114210011b16193e161c000b102d50015037101567040667061016302d20160023161116000000105c00002012161001013201321800161c1611420816095a3210010a201510011000151b04160f161a16300b23421809420a001b30010816237f42001f001d302b0021000f00050001000000105c000024121610010132100110162811420003321001121609404230012342114212167816602100010013901d1b161af060411021204500010000105c00002012161001013201320800162342114218160402021c1611320940010a2016110015234209420abf002510000df001103f1001101f002180204519161c160000105c0000201216100101320132101816114230010009321b16531920011a601512163023f0011823420a00413043181604400210371c161016000000105c000020121610010132013218001604021c161142110b42101603001302000b3001151b161900011a0025109013f520013031104130431900450f0015401000010000105c00002412161001013230011016001142114218161916041a161b161900010402f7000ba01f30011033050011102b3021b0700116002710010000105c0000001216121623420a1600013205320132101623114230010216120013a001f0a01fb01df027100100105c0000001216121611421216220132100118161960011ac0001390010816094223425911400112801df00110161001105c00000012161216114223427709b001f0010023116001d031f02b0010161016000000105c00000712162316097001f001f001e0f001f00100551016000000105c00001f231609c001f001f001f001f001002316000000",
+      "references": [
+        {
+          "site": 4536776,
+          "word": 138751640,
+          "source_present": true,
+          "live_present": true,
+          "origins": [],
+          "classification": "native_layout_data_pointer"
+        },
+        {
+          "site": 6145285,
+          "word": 138753538,
+          "source_present": true,
+          "live_present": true,
+          "origins": [
+            {
+              "start": 6145276,
+              "end": 6145292,
+              "sha256": "94dcc7220b86fc3d68e4ac0539ba698ae41607b72615b06d74d8fcc615213d6a",
+              "source": true,
+              "proof_module": "native_facility_mon_scalar_row"
+            },
+            {
+              "start": 6145276,
+              "end": 6145292,
+              "sha256": "94dcc7220b86fc3d68e4ac0539ba698ae41607b72615b06d74d8fcc615213d6a",
+              "source": false,
+              "proof_module": "native_facility_mon_scalar_row"
+            }
+          ],
+          "classification": "exact_typed_data"
+        },
+        {
+          "site": 7741815,
+          "word": 172307694,
+          "source_present": true,
+          "live_present": true,
+          "origins": [
+            {
+              "start": 7740576,
+              "end": 7743018,
+              "proof_module": "audio_icon_reference_proof",
+              "sha256": "d0de72dcb97c692c6658e05bf23165c923f7202a536b0b016d7e3adfdc7db0c2",
+              "source": true
+            },
+            {
+              "start": 7740576,
+              "end": 7743018,
+              "proof_module": "audio_icon_reference_proof",
+              "sha256": "d0de72dcb97c692c6658e05bf23165c923f7202a536b0b016d7e3adfdc7db0c2",
+              "source": false
+            }
+          ],
+          "classification": "exact_typed_data"
+        },
+        {
+          "site": 8625001,
+          "word": 205862723,
+          "source_present": true,
+          "live_present": true,
+          "origins": [
+            {
+              "start": 8624376,
+              "end": 8626950,
+              "proof_module": "audio_icon_reference_proof",
+              "sha256": "d7b5c315c138d99a2934ff3fe49b163145591aeaa9d031bbb344a770369bff69",
+              "source": true
+            },
+            {
+              "start": 8624376,
+              "end": 8626950,
+              "proof_module": "audio_icon_reference_proof",
+              "sha256": "d7b5c315c138d99a2934ff3fe49b163145591aeaa9d031bbb344a770369bff69",
+              "source": false
+            }
+          ],
+          "classification": "exact_typed_data"
+        },
+        {
+          "site": 9043993,
+          "word": 172307791,
+          "source_present": true,
+          "live_present": true,
+          "origins": [
+            {
+              "start": 9039144,
+              "end": 9046600,
+              "proof_module": "known_bdpcm_sample_data_within_native_S_logical_bound",
+              "sha256": "cf9fa7bf2198e57084bd22067a34188ef6e1253a23a5ca685cf58d8a1e45338e",
+              "source": true
+            },
+            {
+              "start": 9039144,
+              "end": 9046600,
+              "proof_module": "known_bdpcm_sample_data_within_native_S_logical_bound",
+              "sha256": "cf9fa7bf2198e57084bd22067a34188ef6e1253a23a5ca685cf58d8a1e45338e",
+              "source": false
+            }
+          ],
+          "classification": "exact_typed_data"
+        },
+        {
+          "site": 10121592,
+          "word": 138754320,
+          "source_present": true,
+          "live_present": true,
+          "origins": [
+            {
+              "start": 10119232,
+              "end": 10133826,
+              "proof_module": "complete_original_lz_graphics",
+              "sha256": "d904c54890c1897fadaeea860b77b6952c49e89be9acafab58bba1b5037cb5e3",
+              "source": true
+            },
+            {
+              "start": 10119232,
+              "end": 10133826,
+              "proof_module": "complete_original_lz_graphics",
+              "sha256": "d904c54890c1897fadaeea860b77b6952c49e89be9acafab58bba1b5037cb5e3",
+              "source": false
+            }
+          ],
+          "classification": "exact_typed_data"
+        },
+        {
+          "site": 10177538,
+          "word": 205860608,
+          "source_present": true,
+          "live_present": true,
+          "origins": [
+            {
+              "start": 10134820,
+              "end": 10225944,
+              "proof_module": "embedded_package_lz_reference_proof",
+              "sha256": "c66e4e0b5a735ab50163158b2a831a17552e692619a144324f138b02fcc849c8",
+              "source": true
+            },
+            {
+              "start": 10134820,
+              "end": 10225944,
+              "proof_module": "embedded_package_lz_reference_proof",
+              "sha256": "c66e4e0b5a735ab50163158b2a831a17552e692619a144324f138b02fcc849c8",
+              "source": false
+            }
+          ],
+          "classification": "exact_typed_data"
+        },
+        {
+          "site": 14348423,
+          "word": 138751825,
+          "source_present": true,
+          "live_present": true,
+          "origins": [
+            {
+              "start": 14348404,
+              "end": 14348433,
+              "proof_module": "known_item_lz_icon_or_palette_data",
+              "sha256": "89cbeb0b3b6adc20bbae1560722db6c29a13fe4c930dd6516f392c8586652c93",
+              "source": true
+            },
+            {
+              "start": 14348404,
+              "end": 14348433,
+              "proof_module": "known_item_lz_icon_or_palette_data",
+              "sha256": "89cbeb0b3b6adc20bbae1560722db6c29a13fe4c930dd6516f392c8586652c93",
+              "source": false
+            }
+          ],
+          "classification": "exact_typed_data"
+        },
+        {
+          "site": 16300815,
+          "word": 205861137,
+          "source_present": true,
+          "live_present": true,
+          "origins": [
+            {
+              "start": 16295296,
+              "end": 16304750,
+              "proof_module": "known_tileset_lz_stream_data",
+              "sha256": "ec2e552c20c9d719cb8b9b0ce278d886271aba515c5ecc794ebd98999ace28e1",
+              "source": true
+            },
+            {
+              "start": 16295296,
+              "end": 16304750,
+              "proof_module": "known_tileset_lz_stream_data",
+              "sha256": "ec2e552c20c9d719cb8b9b0ce278d886271aba515c5ecc794ebd98999ace28e1",
+              "source": false
+            }
+          ],
+          "classification": "exact_typed_data"
+        },
+        {
+          "site": 18740068,
+          "word": 138754118,
+          "source_present": true,
+          "live_present": true,
+          "origins": [
+            {
+              "start": 18738524,
+              "end": 18740712,
+              "proof_module": "known_lz_image_data",
+              "sha256": "139e886964fd2a5e868e5d9274f62eaa1ba764e0d2d7c6de503ae427b7fb7fb6",
+              "source": true
+            },
+            {
+              "start": 18738524,
+              "end": 18740712,
+              "proof_module": "known_lz_image_data",
+              "sha256": "139e886964fd2a5e868e5d9274f62eaa1ba764e0d2d7c6de503ae427b7fb7fb6",
+              "source": false
+            }
+          ],
+          "classification": "exact_typed_data"
+        },
+        {
+          "site": 18769948,
+          "word": 138753079,
+          "source_present": true,
+          "live_present": true,
+          "origins": [
+            {
+              "start": 18768844,
+              "end": 18770431,
+              "proof_module": "known_lz_image_data",
+              "sha256": "c63f8d2766dc090c0d8b97a53b116d75982f5cd1a4ab010e89953a6cbe637ab7",
+              "source": true
+            },
+            {
+              "start": 18768844,
+              "end": 18770431,
+              "proof_module": "known_lz_image_data",
+              "sha256": "c63f8d2766dc090c0d8b97a53b116d75982f5cd1a4ab010e89953a6cbe637ab7",
+              "source": false
+            }
+          ],
+          "classification": "exact_typed_data"
+        },
+        {
+          "site": 18874828,
+          "word": 138753919,
+          "source_present": true,
+          "live_present": true,
+          "origins": [
+            {
+              "start": 18874800,
+              "end": 18874838,
+              "proof_module": "known_item_lz_icon_or_palette_data",
+              "sha256": "63f51a55ae2a3b774855e9cac0aa68233b6ee88c06920e844022ff11a1113f68",
+              "source": true
+            },
+            {
+              "start": 18874800,
+              "end": 18874838,
+              "proof_module": "known_item_lz_icon_or_palette_data",
+              "sha256": "63f51a55ae2a3b774855e9cac0aa68233b6ee88c06920e844022ff11a1113f68",
+              "source": false
+            }
+          ],
+          "classification": "exact_typed_data"
+        },
+        {
+          "site": 19370727,
+          "word": 205861681,
+          "source_present": true,
+          "live_present": true,
+          "origins": [
+            {
+              "start": 19370024,
+              "end": 19371997,
+              "proof_module": "known_lz_image_data",
+              "sha256": "61ff0e426226029d27afc18e4ea844dbd0ed819be252357432e03abfce5db3bb",
+              "source": true
+            },
+            {
+              "start": 19370024,
+              "end": 19371997,
+              "proof_module": "known_lz_image_data",
+              "sha256": "61ff0e426226029d27afc18e4ea844dbd0ed819be252357432e03abfce5db3bb",
+              "source": false
+            }
+          ],
+          "classification": "exact_typed_data"
+        },
+        {
+          "site": 19604193,
+          "word": 138753918,
+          "source_present": true,
+          "live_present": true,
+          "origins": [
+            {
+              "start": 19603044,
+              "end": 19604266,
+              "proof_module": "known_lz_image_data",
+              "sha256": "f1a714d302eedce2d242467e2394cd320445e29f33971224f4ab4162e93b500e",
+              "source": true
+            },
+            {
+              "start": 19603044,
+              "end": 19604266,
+              "proof_module": "known_lz_image_data",
+              "sha256": "f1a714d302eedce2d242467e2394cd320445e29f33971224f4ab4162e93b500e",
+              "source": false
+            }
+          ],
+          "classification": "exact_typed_data"
+        },
+        {
+          "site": 19791350,
+          "word": 138752820,
+          "source_present": true,
+          "live_present": true,
+          "origins": [
+            {
+              "start": 19790996,
+              "end": 19792937,
+              "proof_module": "known_lz_image_data",
+              "sha256": "7a525ece440a93d92b331df105c1dc58f6c15413cbca9b93dce35d73480a93e1",
+              "source": true
+            },
+            {
+              "start": 19790996,
+              "end": 19792937,
+              "proof_module": "known_lz_image_data",
+              "sha256": "7a525ece440a93d92b331df105c1dc58f6c15413cbca9b93dce35d73480a93e1",
+              "source": false
+            }
+          ],
+          "classification": "exact_typed_data"
+        },
+        {
+          "site": 19863217,
+          "word": 138752341,
+          "source_present": true,
+          "live_present": true,
+          "origins": [
+            {
+              "start": 19862220,
+              "end": 19863429,
+              "proof_module": "known_lz_image_data",
+              "sha256": "00d13bdc95d3225463b1ce646ac5294180287c431c0f938315456d7e75af510a",
+              "source": true
+            },
+            {
+              "start": 19862220,
+              "end": 19863429,
+              "proof_module": "known_lz_image_data",
+              "sha256": "00d13bdc95d3225463b1ce646ac5294180287c431c0f938315456d7e75af510a",
+              "source": false
+            }
+          ],
+          "classification": "exact_typed_data"
+        },
+        {
+          "site": 20276879,
+          "word": 172306176,
+          "source_present": true,
+          "live_present": true,
+          "origins": [
+            {
+              "start": 20276720,
+              "end": 20277309,
+              "proof_module": "source_rooted_species_graphics",
+              "sha256": "0d6f26e60e56db1201a6de78d099258389e75f067e82725a192dbc4df761952b",
+              "source": true
+            },
+            {
+              "start": 20276720,
+              "end": 20277309,
+              "proof_module": "live_rooted_back_sprite_643",
+              "sha256": "0d6f26e60e56db1201a6de78d099258389e75f067e82725a192dbc4df761952b",
+              "source": false
+            }
+          ],
+          "classification": "exact_typed_data"
+        },
+        {
+          "site": 20547743,
+          "word": 172306176,
+          "source_present": true,
+          "live_present": true,
+          "origins": [
+            {
+              "start": 20547584,
+              "end": 20548173,
+              "sha256": "463057a8fc2076a0de9e81b3b9a4caa244c26580cd165ad8f65ca9415e400417",
+              "source": true,
+              "proof_module": "stock_lz_graphics_with_rooted_token_twin"
+            },
+            {
+              "start": 20547584,
+              "end": 20548173,
+              "sha256": "463057a8fc2076a0de9e81b3b9a4caa244c26580cd165ad8f65ca9415e400417",
+              "source": false,
+              "proof_module": "stock_lz_graphics_with_rooted_token_twin"
+            }
+          ],
+          "classification": "exact_typed_data"
+        },
+        {
+          "site": 22340601,
+          "word": 138753058,
+          "source_present": false,
+          "live_present": true,
+          "origins": [
+            {
+              "start": 22340360,
+              "end": 22341881,
+              "sha256": "67d584f086a53a2c4e4503bb99abe0c230b1a59263f3267596c1dda2562acc6b",
+              "source": false,
+              "proof_module": "live_rooted_full_front_sprite"
+            }
+          ],
+          "classification": "exact_typed_data"
+        },
+        {
+          "site": 23051867,
+          "word": 138753026,
+          "source_present": true,
+          "live_present": true,
+          "origins": [
+            {
+              "start": 23051144,
+              "end": 23053111,
+              "proof_module": "known_lz_image_data",
+              "sha256": "3214d5ee4c7ca7061d5c08da7c9a23e3d0f6ca2e93e8e83bfdee77954868bfe3",
+              "source": true
+            },
+            {
+              "start": 23051144,
+              "end": 23053111,
+              "proof_module": "known_lz_image_data",
+              "sha256": "3214d5ee4c7ca7061d5c08da7c9a23e3d0f6ca2e93e8e83bfdee77954868bfe3",
+              "source": false
+            }
+          ],
+          "classification": "exact_typed_data"
+        },
+        {
+          "site": 23151842,
+          "word": 172307882,
+          "source_present": true,
+          "live_present": true,
+          "origins": [
+            {
+              "start": 23150500,
+              "end": 23152205,
+              "proof_module": "source_rooted_species_graphics",
+              "sha256": "1bfd2f5f6c7080411f8d83a92eaaf8eab9a43788ff1d10eb1d41a5d3e832b9cb",
+              "source": true
+            },
+            {
+              "start": 23150500,
+              "end": 23152205,
+              "proof_module": "live_rooted_front_sprite_269",
+              "sha256": "1bfd2f5f6c7080411f8d83a92eaaf8eab9a43788ff1d10eb1d41a5d3e832b9cb",
+              "source": false
+            }
+          ],
+          "classification": "exact_typed_data"
+        }
+      ],
+      "owner_data": [
+        {
+          "start": 10831608,
+          "end": 10831612,
+          "sha256": "03a121d5ae620a2ec0eefdf0e1e0a5d33e6d682de16d01f29f509ddf709c0205",
+          "source": true,
+          "proof_module": "native_map_24_44_root"
+        },
+        {
+          "start": 4743624,
+          "end": 4743628,
+          "sha256": "1ddfc55374bae0fe36dc22b05b9437fac1ebe6fefc5e3ee864e7bd6ceee34037",
+          "source": true,
+          "proof_module": "native_map_24_44_root"
+        },
+        {
+          "start": 4735888,
+          "end": 4735916,
+          "sha256": "3b903c59ef18ccfae667aa90a2975eef62e037bc5ccee3b253a83cf5a6a2aca8",
+          "source": true,
+          "proof_module": "native_map_24_44_root"
+        },
+        {
+          "start": 4536764,
+          "end": 4536788,
+          "sha256": "9bf7db95136eb7769b822dc981c662d58cd44ab1bb657769222e8d66b0d30290",
+          "source": true,
+          "proof_module": "native_map_24_44_root"
+        },
+        {
+          "start": 13620628,
+          "end": 13620632,
+          "sha256": "bb4bd1eafd7cef61790694e1c237aaccab67f469ef2f2509038bd6c7ac7ccdb8",
+          "source": true,
+          "proof_module": "native_map_24_44_root"
+        }
+      ],
+      "new_payload_sha256": "4ecfddb2739121279ade2a7f685178df7ccfb0034831d207abc39fc12c0d9155",
+      "quick_view": {
+        "map": [
+          24,
+          44
+        ],
+        "start": "0x45360c",
+        "end": "0x4539bc",
+        "free_bytes": 944
+      }
+    }
+  ]
+}

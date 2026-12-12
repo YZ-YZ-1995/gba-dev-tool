@@ -1,0 +1,70 @@
+{
+  "format": "native-frame-padding-1",
+  "source_sha256": "54fcca2edaeb359867d7bd3fc5bd88687e84ea069488be1b0a011bb3eefae6cc",
+  "verified_working_sha256": "f9c389c37d25a50e281222e455b32adf1db521b7bccc31bbef36cce034c84793",
+  "range": [
+    16070912,
+    16072212
+  ],
+  "retained_source_sha256": "66b357f0a801f0d8d1a85838814ea1162bc0f1bf5ba10ca5ba6493ef26dc694a",
+  "references": [],
+  "dependencies": [
+    {
+      "start": 16070400,
+      "end": 16070912,
+      "sha256": "9f56cda75fefeab90f6fa5d5ddc9601544b121732c5ecccab32e631060453a5d"
+    },
+    {
+      "start": 16072212,
+      "end": 16072716,
+      "sha256": "c00173cde437c86c96c67f70c1a2514bbe571e4c9649e8f4b36277f9a555380f"
+    },
+    {
+      "start": 16073904,
+      "end": 16075456,
+      "sha256": "069348c08847f394deb3bbff2e725594fda7e4fa297ad7da1e5aa390bda077d8"
+    },
+    {
+      "start": 386774,
+      "end": 386786,
+      "source_sha256": "1326d7d67d304a8c91cfcf2f4214100c503034d193c40262329b735e189bfdca",
+      "sha256": "3dd12df8458a03dcaccc22d8d0ebb45f3b29e73d4d89b9d60a436e1cf4248e98"
+    },
+    {
+      "start": 434424,
+      "end": 434448,
+      "source_sha256": "f3b3fd8ba9d8fbb8266f3f45711b338d20ad04cf756fdfaf66ea170916188509",
+      "sha256": "32946f623005240b43770a7b5390a03c38f9173fd23f7e9930df29ec0b68c444"
+    },
+    {
+      "start": 434456,
+      "end": 434466,
+      "source_sha256": "60ac2c1da51ea1c7aceb1d6dffc978cc276f0b466596943b30a77492b8578642",
+      "sha256": "4db29b090c4d943397eb380ff0a9a2500fc8351686d75a47b45f13f9b32a797d"
+    },
+    {
+      "start": 694886,
+      "end": 694896,
+      "source_sha256": "1a0a9362ebe0e7e08e798081a8a38c888f0edbc9a67dfab13d0b1d8054a19329",
+      "sha256": "502261fdbc650d9241f6a448087bc34787f9381d6993a3972be63460d042b364"
+    },
+    {
+      "start": 1627346,
+      "end": 1627354,
+      "source_sha256": "4ca61592710035143db223db7656f894ab41a2f9def1f196eb86daef368f57a5",
+      "sha256": "5788ce87597e6c998a91b68b9501bfa9d8a708f24d62b68bf3050d7fcccc5604"
+    },
+    {
+      "start": 695000,
+      "end": 695004,
+      "source_sha256": "c15aa26d7a33cc5854a9a3a6c20d7187060a9966e47ace37cbc0691580bcbae2",
+      "sha256": "c15aa26d7a33cc5854a9a3a6c20d7187060a9966e47ace37cbc0691580bcbae2"
+    },
+    {
+      "start": 434452,
+      "end": 434456,
+      "source_sha256": "06c7b089632d50f25dc227523312bbb07b7b0b59eec1102ba3ba9ceecd70fb0d",
+      "sha256": "06c7b089632d50f25dc227523312bbb07b7b0b59eec1102ba3ba9ceecd70fb0d"
+    }
+  ]
+}

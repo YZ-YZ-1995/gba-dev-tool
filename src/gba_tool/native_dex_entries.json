@@ -1,0 +1,847 @@
+{
+  "source_categories": "references/sv-champions/data/01-pokemon.csv",
+  "source_dimensions": "references/ue56-upstream/src/data/pokemon/species_info/gen_*_families.h",
+  "upstream_commit": "201cbf9668b92cf66eabff8ba31aeef5314f6a1a",
+  "rows": [
+    {
+      "number": 906,
+      "name": "新叶喵",
+      "category": "草猫",
+      "height": 4,
+      "weight": 41
+    },
+    {
+      "number": 907,
+      "name": "蒂蕾喵",
+      "category": "草猫",
+      "height": 9,
+      "weight": 122
+    },
+    {
+      "number": 908,
+      "name": "魔幻假面喵",
+      "category": "魔术师",
+      "height": 15,
+      "weight": 312
+    },
+    {
+      "number": 909,
+      "name": "呆火鳄",
+      "category": "火鳄",
+      "height": 4,
+      "weight": 98
+    },
+    {
+      "number": 910,
+      "name": "炙烫鳄",
+      "category": "火鳄",
+      "height": 10,
+      "weight": 307
+    },
+    {
+      "number": 911,
+      "name": "骨纹巨声鳄",
+      "category": "歌手",
+      "height": 16,
+      "weight": 3265
+    },
+    {
+      "number": 912,
+      "name": "润水鸭",
+      "category": "小鸭",
+      "height": 5,
+      "weight": 61
+    },
+    {
+      "number": 913,
+      "name": "涌跃鸭",
+      "category": "习艺",
+      "height": 12,
+      "weight": 215
+    },
+    {
+      "number": 914,
+      "name": "狂欢浪舞鸭",
+      "category": "舞者",
+      "height": 18,
+      "weight": 619
+    },
+    {
+      "number": 915,
+      "name": "爱吃豚",
+      "category": "猪",
+      "height": 5,
+      "weight": 102
+    },
+    {
+      "number": 916,
+      "name": "飘香豚",
+      "category": "猪",
+      "height": 10,
+      "weight": 1200
+    },
+    {
+      "number": 917,
+      "name": "团珠蛛",
+      "category": "线球",
+      "height": 3,
+      "weight": 40
+    },
+    {
+      "number": 918,
+      "name": "操陷蛛",
+      "category": "陷阱",
+      "height": 10,
+      "weight": 165
+    },
+    {
+      "number": 919,
+      "name": "豆蟋蟀",
+      "category": "蝗虫",
+      "height": 2,
+      "weight": 10
+    },
+    {
+      "number": 920,
+      "name": "烈腿蝗",
+      "category": "蝗虫",
+      "height": 10,
+      "weight": 175
+    },
+    {
+      "number": 921,
+      "name": "布拨",
+      "category": "鼠",
+      "height": 3,
+      "weight": 25
+    },
+    {
+      "number": 922,
+      "name": "布土拨",
+      "category": "鼠",
+      "height": 4,
+      "weight": 65
+    },
+    {
+      "number": 923,
+      "name": "巴布土拨",
+      "category": "押掌",
+      "height": 9,
+      "weight": 410
+    },
+    {
+      "number": 924,
+      "name": "一对鼠",
+      "category": "成对",
+      "height": 3,
+      "weight": 18
+    },
+    {
+      "number": 925,
+      "name": "一家鼠",
+      "category": "家族",
+      "height": 3,
+      "weight": 23
+    },
+    {
+      "number": 926,
+      "name": "狗仔包",
+      "category": "小狗",
+      "height": 3,
+      "weight": 109
+    },
+    {
+      "number": 927,
+      "name": "麻花犬",
+      "category": "狗",
+      "height": 5,
+      "weight": 149
+    },
+    {
+      "number": 928,
+      "name": "迷你芙",
+      "category": "橄榄",
+      "height": 3,
+      "weight": 65
+    },
+    {
+      "number": 929,
+      "name": "奥利纽",
+      "category": "橄榄",
+      "height": 6,
+      "weight": 119
+    },
+    {
+      "number": 930,
+      "name": "奥利瓦",
+      "category": "橄榄",
+      "height": 14,
+      "weight": 482
+    },
+    {
+      "number": 931,
+      "name": "怒鹦哥",
+      "category": "鹦鹉",
+      "height": 6,
+      "weight": 24
+    },
+    {
+      "number": 932,
+      "name": "盐石宝",
+      "category": "岩盐",
+      "height": 4,
+      "weight": 160
+    },
+    {
+      "number": 933,
+      "name": "盐石垒",
+      "category": "岩盐",
+      "height": 6,
+      "weight": 1050
+    },
+    {
+      "number": 934,
+      "name": "盐石巨灵",
+      "category": "岩盐",
+      "height": 23,
+      "weight": 2400
+    },
+    {
+      "number": 935,
+      "name": "炭小侍",
+      "category": "小火星",
+      "height": 6,
+      "weight": 105
+    },
+    {
+      "number": 936,
+      "name": "红莲铠骑",
+      "category": "火战士",
+      "height": 15,
+      "weight": 850
+    },
+    {
+      "number": 937,
+      "name": "苍炎刃鬼",
+      "category": "火剑士",
+      "height": 16,
+      "weight": 620
+    },
+    {
+      "number": 938,
+      "name": "光蚪仔",
+      "category": "电蝌蚪",
+      "height": 3,
+      "weight": 4
+    },
+    {
+      "number": 939,
+      "name": "电肚蛙",
+      "category": "电蛙",
+      "height": 12,
+      "weight": 1130
+    },
+    {
+      "number": 940,
+      "name": "电海燕",
+      "category": "海燕",
+      "height": 4,
+      "weight": 36
+    },
+    {
+      "number": 941,
+      "name": "大电海燕",
+      "category": "军舰鸟",
+      "height": 14,
+      "weight": 386
+    },
+    {
+      "number": 942,
+      "name": "偶叫獒",
+      "category": "小辈",
+      "height": 5,
+      "weight": 160
+    },
+    {
+      "number": 943,
+      "name": "獒教父",
+      "category": "大佬",
+      "height": 11,
+      "weight": 610
+    },
+    {
+      "number": 944,
+      "name": "滋汁鼹",
+      "category": "毒鼠",
+      "height": 2,
+      "weight": 7
+    },
+    {
+      "number": 945,
+      "name": "涂标客",
+      "category": "毒猴",
+      "height": 7,
+      "weight": 272
+    },
+    {
+      "number": 946,
+      "name": "纳噬草",
+      "category": "滚草",
+      "height": 6,
+      "weight": 6
+    },
+    {
+      "number": 947,
+      "name": "怖纳噬草",
+      "category": "滚草",
+      "height": 12,
+      "weight": 60
+    },
+    {
+      "number": 948,
+      "name": "原野水母",
+      "category": "木耳",
+      "height": 9,
+      "weight": 330
+    },
+    {
+      "number": 949,
+      "name": "陆地水母",
+      "category": "木耳",
+      "height": 19,
+      "weight": 580
+    },
+    {
+      "number": 950,
+      "name": "毛崖蟹",
+      "category": "埋伏",
+      "height": 13,
+      "weight": 790
+    },
+    {
+      "number": 951,
+      "name": "热辣娃",
+      "category": "热辣",
+      "height": 3,
+      "weight": 30
+    },
+    {
+      "number": 952,
+      "name": "狠辣椒",
+      "category": "热辣",
+      "height": 9,
+      "weight": 150
+    },
+    {
+      "number": 953,
+      "name": "虫滚泥",
+      "category": "滚动",
+      "height": 2,
+      "weight": 10
+    },
+    {
+      "number": 954,
+      "name": "虫甲圣",
+      "category": "滚动",
+      "height": 3,
+      "weight": 35
+    },
+    {
+      "number": 955,
+      "name": "飘飘雏",
+      "category": "褶边",
+      "height": 2,
+      "weight": 15
+    },
+    {
+      "number": 956,
+      "name": "超能艳鸵",
+      "category": "鸵鸟",
+      "height": 19,
+      "weight": 900
+    },
+    {
+      "number": 957,
+      "name": "小锻匠",
+      "category": "锤炼",
+      "height": 4,
+      "weight": 89
+    },
+    {
+      "number": 958,
+      "name": "巧锻匠",
+      "category": "锤子",
+      "height": 7,
+      "weight": 591
+    },
+    {
+      "number": 959,
+      "name": "巨锻匠",
+      "category": "锤子",
+      "height": 7,
+      "weight": 1128
+    },
+    {
+      "number": 960,
+      "name": "海地鼠",
+      "category": "糯鳗",
+      "height": 12,
+      "weight": 18
+    },
+    {
+      "number": 961,
+      "name": "三海地鼠",
+      "category": "糯鳗",
+      "height": 12,
+      "weight": 54
+    },
+    {
+      "number": 962,
+      "name": "下石鸟",
+      "category": "掉东西",
+      "height": 15,
+      "weight": 429
+    },
+    {
+      "number": 963,
+      "name": "波普海豚",
+      "category": "海豚",
+      "height": 13,
+      "weight": 602
+    },
+    {
+      "number": 964,
+      "name": "海豚侠",
+      "category": "海豚",
+      "height": 13,
+      "weight": 602
+    },
+    {
+      "number": 965,
+      "name": "噗隆隆",
+      "category": "单汽缸",
+      "height": 10,
+      "weight": 350
+    },
+    {
+      "number": 966,
+      "name": "普隆隆姆",
+      "category": "多汽缸",
+      "height": 18,
+      "weight": 1200
+    },
+    {
+      "number": 967,
+      "name": "摩托蜥",
+      "category": "坐骑",
+      "height": 16,
+      "weight": 630
+    },
+    {
+      "number": 968,
+      "name": "拖拖蚓",
+      "category": "蚯蚓",
+      "height": 25,
+      "weight": 3100
+    },
+    {
+      "number": 969,
+      "name": "晶光芽",
+      "category": "矿石",
+      "height": 7,
+      "weight": 80
+    },
+    {
+      "number": 970,
+      "name": "晶光花",
+      "category": "矿石",
+      "height": 15,
+      "weight": 450
+    },
+    {
+      "number": 971,
+      "name": "墓仔狗",
+      "category": "鬼犬",
+      "height": 6,
+      "weight": 350
+    },
+    {
+      "number": 972,
+      "name": "墓扬犬",
+      "category": "鬼犬",
+      "height": 20,
+      "weight": 150
+    },
+    {
+      "number": 973,
+      "name": "缠红鹤",
+      "category": "同步",
+      "height": 16,
+      "weight": 370
+    },
+    {
+      "number": 974,
+      "name": "走鲸",
+      "category": "陆鲸",
+      "height": 12,
+      "weight": 450
+    },
+    {
+      "number": 975,
+      "name": "浩大鲸",
+      "category": "陆鲸",
+      "height": 45,
+      "weight": 7000
+    },
+    {
+      "number": 976,
+      "name": "轻身鳕",
+      "category": "卸除",
+      "height": 25,
+      "weight": 900
+    },
+    {
+      "number": 977,
+      "name": "吃吼霸",
+      "category": "大鲶",
+      "height": 120,
+      "weight": 2200
+    },
+    {
+      "number": 978,
+      "name": "米立龙",
+      "category": "拟态",
+      "height": 3,
+      "weight": 80
+    },
+    {
+      "number": 979,
+      "name": "弃世猴",
+      "category": "愤怒猴",
+      "height": 12,
+      "weight": 560
+    },
+    {
+      "number": 980,
+      "name": "土王",
+      "category": "刺鱼",
+      "height": 18,
+      "weight": 2230
+    },
+    {
+      "number": 981,
+      "name": "奇麒麟",
+      "category": "长颈",
+      "height": 32,
+      "weight": 1600
+    },
+    {
+      "number": 982,
+      "name": "土龙节节",
+      "category": "地蛇",
+      "height": 36,
+      "weight": 392
+    },
+    {
+      "number": 983,
+      "name": "仆刀将军",
+      "category": "大刀",
+      "height": 20,
+      "weight": 1200
+    },
+    {
+      "number": 984,
+      "name": "雄伟牙",
+      "category": "悖谬",
+      "height": 22,
+      "weight": 3200
+    },
+    {
+      "number": 985,
+      "name": "吼叫尾",
+      "category": "悖谬",
+      "height": 12,
+      "weight": 80
+    },
+    {
+      "number": 986,
+      "name": "猛恶菇",
+      "category": "悖谬",
+      "height": 12,
+      "weight": 210
+    },
+    {
+      "number": 987,
+      "name": "振翼发",
+      "category": "悖谬",
+      "height": 14,
+      "weight": 40
+    },
+    {
+      "number": 988,
+      "name": "爬地翅",
+      "category": "悖谬",
+      "height": 32,
+      "weight": 920
+    },
+    {
+      "number": 989,
+      "name": "沙铁皮",
+      "category": "悖谬",
+      "height": 23,
+      "weight": 600
+    },
+    {
+      "number": 990,
+      "name": "铁辙迹",
+      "category": "悖谬",
+      "height": 9,
+      "weight": 2400
+    },
+    {
+      "number": 991,
+      "name": "铁包袱",
+      "category": "悖谬",
+      "height": 6,
+      "weight": 110
+    },
+    {
+      "number": 992,
+      "name": "铁臂膀",
+      "category": "悖谬",
+      "height": 18,
+      "weight": 3807
+    },
+    {
+      "number": 993,
+      "name": "铁脖颈",
+      "category": "悖谬",
+      "height": 13,
+      "weight": 1110
+    },
+    {
+      "number": 994,
+      "name": "铁毒蛾",
+      "category": "悖谬",
+      "height": 12,
+      "weight": 360
+    },
+    {
+      "number": 995,
+      "name": "铁荆棘",
+      "category": "悖谬",
+      "height": 16,
+      "weight": 3030
+    },
+    {
+      "number": 996,
+      "name": "凉脊龙",
+      "category": "冰鳍",
+      "height": 5,
+      "weight": 170
+    },
+    {
+      "number": 997,
+      "name": "冻脊龙",
+      "category": "冰鳍",
+      "height": 8,
+      "weight": 300
+    },
+    {
+      "number": 998,
+      "name": "戟脊龙",
+      "category": "冰龙",
+      "height": 21,
+      "weight": 2100
+    },
+    {
+      "number": 999,
+      "name": "索财灵",
+      "category": "宝箱",
+      "height": 3,
+      "weight": 50
+    },
+    {
+      "number": 1000,
+      "name": "赛富豪",
+      "category": "宝者",
+      "height": 12,
+      "weight": 300
+    },
+    {
+      "number": 1001,
+      "name": "古简蜗",
+      "category": "灾厄",
+      "height": 15,
+      "weight": 742
+    },
+    {
+      "number": 1002,
+      "name": "古剑豹",
+      "category": "灾厄",
+      "height": 19,
+      "weight": 1522
+    },
+    {
+      "number": 1003,
+      "name": "古鼎鹿",
+      "category": "灾厄",
+      "height": 27,
+      "weight": 6997
+    },
+    {
+      "number": 1004,
+      "name": "古玉鱼",
+      "category": "灾厄",
+      "height": 4,
+      "weight": 49
+    },
+    {
+      "number": 1005,
+      "name": "轰鸣月",
+      "category": "悖谬",
+      "height": 20,
+      "weight": 3800
+    },
+    {
+      "number": 1006,
+      "name": "铁武者",
+      "category": "悖谬",
+      "height": 14,
+      "weight": 350
+    },
+    {
+      "number": 1007,
+      "name": "故勒顿",
+      "category": "悖谬",
+      "height": 25,
+      "weight": 3030
+    },
+    {
+      "number": 1008,
+      "name": "密勒顿",
+      "category": "悖谬",
+      "height": 35,
+      "weight": 2400
+    },
+    {
+      "number": 1009,
+      "name": "波荡水",
+      "category": "悖谬",
+      "height": 35,
+      "weight": 2800
+    },
+    {
+      "number": 1010,
+      "name": "铁斑叶",
+      "category": "悖谬",
+      "height": 15,
+      "weight": 1250
+    },
+    {
+      "number": 1011,
+      "name": "裹蜜虫",
+      "category": "糖苹果",
+      "height": 4,
+      "weight": 44
+    },
+    {
+      "number": 1012,
+      "name": "斯魔茶",
+      "category": "抹茶",
+      "height": 1,
+      "weight": 11
+    },
+    {
+      "number": 1013,
+      "name": "来悲粗茶",
+      "category": "抹茶",
+      "height": 2,
+      "weight": 22
+    },
+    {
+      "number": 1014,
+      "name": "够赞狗",
+      "category": "随从",
+      "height": 18,
+      "weight": 920
+    },
+    {
+      "number": 1015,
+      "name": "愿增猿",
+      "category": "随从",
+      "height": 10,
+      "weight": 122
+    },
+    {
+      "number": 1016,
+      "name": "吉雉鸡",
+      "category": "随从",
+      "height": 14,
+      "weight": 301
+    },
+    {
+      "number": 1017,
+      "name": "厄诡椪",
+      "category": "面具",
+      "height": 12,
+      "weight": 398
+    },
+    {
+      "number": 1018,
+      "name": "铝钢桥龙",
+      "category": "合金",
+      "height": 20,
+      "weight": 600
+    },
+    {
+      "number": 1019,
+      "name": "蜜集大蛇",
+      "category": "苹果大蛇",
+      "height": 18,
+      "weight": 930
+    },
+    {
+      "number": 1020,
+      "name": "破空焰",
+      "category": "悖谬",
+      "height": 35,
+      "weight": 5900
+    },
+    {
+      "number": 1021,
+      "name": "猛雷鼓",
+      "category": "悖谬",
+      "height": 52,
+      "weight": 4800
+    },
+    {
+      "number": 1022,
+      "name": "铁磐岩",
+      "category": "悖谬",
+      "height": 15,
+      "weight": 1625
+    },
+    {
+      "number": 1023,
+      "name": "铁头壳",
+      "category": "悖谬",
+      "height": 16,
+      "weight": 1560
+    },
+    {
+      "number": 1024,
+      "name": "太乐巴戈斯",
+      "category": "太晶",
+      "height": 2,
+      "weight": 65
+    },
+    {
+      "number": 1025,
+      "name": "桃歹郎",
+      "category": "支配",
+      "height": 3,
+      "weight": 3
+    }
+  ]
+}

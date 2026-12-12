@@ -1,0 +1,117 @@
+{
+  "format": "native-map-event-padding-1",
+  "source_sha256": "54fcca2edaeb359867d7bd3fc5bd88687e84ea069488be1b0a011bb3eefae6cc",
+  "verified_working_sha256": "b7850115680bcfbd850aef61bf5ea7b513d353ffc946f8748b4b272f1b2e79ee",
+  "range": [
+    10405676,
+    10407448
+  ],
+  "padding": [
+    10403012,
+    10407464
+  ],
+  "retained_source_sha256": "f0649d9873a92635a67813dca7fc590d2405846537e1d9bc72d24b117eaf74ae",
+  "references": [],
+  "dependencies": [
+    {
+      "start": 542864,
+      "end": 542992,
+      "sha256": "2a68bf1c1a49c8e43da03a08ccc706abcb67520c0313bf3834cf6665a27b0a50",
+      "source_sha256": "2a68bf1c1a49c8e43da03a08ccc706abcb67520c0313bf3834cf6665a27b0a50"
+    },
+    {
+      "start": 543580,
+      "end": 543704,
+      "sha256": "cde586887f6cec1fad99b2a6dc7ec6f256a06d6a300b55735d1fdb09231e43e6",
+      "source_sha256": "cde586887f6cec1fad99b2a6dc7ec6f256a06d6a300b55735d1fdb09231e43e6"
+    },
+    {
+      "start": 643076,
+      "end": 643148,
+      "sha256": "bf9f0bc5ba13085af1ecd3266214a699fb10dd6b45663999571c63326114ab53",
+      "source_sha256": "bf9f0bc5ba13085af1ecd3266214a699fb10dd6b45663999571c63326114ab53"
+    },
+    {
+      "start": 643212,
+      "end": 643316,
+      "sha256": "a2831bbfd361d9d5c14cf5c86daa03b9eed385de60db0bf96ede42044c51d7aa",
+      "source_sha256": "a2831bbfd361d9d5c14cf5c86daa03b9eed385de60db0bf96ede42044c51d7aa"
+    },
+    {
+      "start": 643356,
+      "end": 643436,
+      "sha256": "4b4073d59e6310afe776afa45c21a9a4b140ccc98df515802bb1f66d20788753",
+      "source_sha256": "4b4073d59e6310afe776afa45c21a9a4b140ccc98df515802bb1f66d20788753"
+    },
+    {
+      "start": 10401476,
+      "end": 10403012,
+      "sha256": "cd461b26c9406788d5e3f0b5857382db4216981bd1cb34d7ed4b82aa17854443",
+      "source_sha256": "cd461b26c9406788d5e3f0b5857382db4216981bd1cb34d7ed4b82aa17854443"
+    },
+    {
+      "start": 10405668,
+      "end": 10405676,
+      "sha256": "af5570f5a1810b7af78caf4bc70a660f0df51e42baf91d4de5b2328de0e83dfc",
+      "source_sha256": "af5570f5a1810b7af78caf4bc70a660f0df51e42baf91d4de5b2328de0e83dfc"
+    },
+    {
+      "start": 10407448,
+      "end": 10407456,
+      "sha256": "af5570f5a1810b7af78caf4bc70a660f0df51e42baf91d4de5b2328de0e83dfc",
+      "source_sha256": "af5570f5a1810b7af78caf4bc70a660f0df51e42baf91d4de5b2328de0e83dfc"
+    },
+    {
+      "start": 10411088,
+      "end": 10412624,
+      "sha256": "a3c6775d343675dd6342598158b6cb48a77ecdc137566c794aa9a82582d8e052",
+      "source_sha256": "a3c6775d343675dd6342598158b6cb48a77ecdc137566c794aa9a82582d8e052"
+    },
+    {
+      "start": 10831648,
+      "end": 10831652,
+      "sha256": "fbf5edb52ef604d61c4aaa94a2b4959537945816bf1aa10fbd6bc4f39e60e072",
+      "source_sha256": "fbf5edb52ef604d61c4aaa94a2b4959537945816bf1aa10fbd6bc4f39e60e072"
+    },
+    {
+      "start": 10831656,
+      "end": 10831660,
+      "sha256": "7356cf649acefdcaf806277ac6ec212904665706cffc08223b06a874e4e7aabd",
+      "source_sha256": "7356cf649acefdcaf806277ac6ec212904665706cffc08223b06a874e4e7aabd"
+    },
+    {
+      "start": 11501268,
+      "end": 11501272,
+      "sha256": "5904f9a82e458765ce5d96add6ff6fa02a13e34f58735997539ac4d4baa7869b",
+      "source_sha256": "5904f9a82e458765ce5d96add6ff6fa02a13e34f58735997539ac4d4baa7869b"
+    },
+    {
+      "start": 11566584,
+      "end": 11566588,
+      "sha256": "9dd5fe26e920bf3e94702392ecaf9f4f11b7c98901edafd8dd6e83d59ad42c71",
+      "source_sha256": "9dd5fe26e920bf3e94702392ecaf9f4f11b7c98901edafd8dd6e83d59ad42c71"
+    },
+    {
+      "start": 11585036,
+      "end": 11585040,
+      "sha256": "c686670f36d834dd93145b9a204929206e4c158460d41bb5961a1cce88b70b57",
+      "source_sha256": "c686670f36d834dd93145b9a204929206e4c158460d41bb5961a1cce88b70b57"
+    },
+    {
+      "start": 13561636,
+      "end": 13561640,
+      "sha256": "9304dc557f2d44ff02e542bb67e56ab42119ba54a821546ac1570d13bcff1180",
+      "source_sha256": "9304dc557f2d44ff02e542bb67e56ab42119ba54a821546ac1570d13bcff1180"
+    }
+  ],
+  "maps": [
+    [
+      34,
+      76
+    ],
+    [
+      36,
+      73
+    ]
+  ]
+}

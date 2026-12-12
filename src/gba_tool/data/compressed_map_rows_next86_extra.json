@@ -1,0 +1,983 @@
+{
+  "format": "next86-map-row-extra-1",
+  "source_sha256": "54fcca2edaeb359867d7bd3fc5bd88687e84ea069488be1b0a011bb3eefae6cc",
+  "verified_working_sha256": "515518505aae5804a498a14e686e4d9966fa0748f6a67a3ce1a9bdfc98c1187c",
+  "parent_manifest_sha256": "646256c6a18c15ea0fc0416b4a055cc6b904e8b2234c793a43360f263fb3136d",
+  "rows": [
+    {
+      "start": 16353320,
+      "end": 16360392,
+      "width": 52,
+      "height": 68,
+      "sha256": "d7b6f5e4421f9905144e6c8bcdaff3c4993e9d8362bd4db373d07d11c9bb20f5",
+      "owners": [
+        [
+          36,
+          91,
+          13589076,
+          13595776,
+          52,
+          68,
+          16353320
+        ]
+      ],
+      "free_start": 16357348,
+      "free_bytes": 3044,
+      "payload": "4c5a4d31a01b0000340044004489f9086889f9089c89f908c889f908008af908348af908688af908a08af908e08af9082c8bf9087c8bf908bc8bf908088cf908548cf908a88cf908ec8cf9081c8df908488df908708df908988df908c48df908f08df9081c8ef908488ef908708ef908988ef908c48ef908ec8ef908148ff9083c8ff908608ff908888ff908b48ff908e48ff9081490f9083c90f9086c90f9089c90f908cc90f908f890f9082891f9085491f9088491f908b491f908dc91f9080492f9083492f9086c92f908a892f908d892f9082493f9085c93f9089493f908d093f9080894f9084494f9088494f908c894f9080c95f9085495f908a495f908f495f9084496f9089496f908e096f9082097f9086497f908ac97f90810680000202116500118161916153b17194005d001f0011a4039f00180f001221600000010680000101816192001151739160196161e33971641a001782110033009300b4001111638ec00395001f0011a002970012216001068000004201618161920011517003c17ee323d171916d8d001f001158025f0011a1621201638a00f22160010680000002016201618161916006b176c173c33ee320f3d3319325001f001f001f001041a1638161920011a164421000111162200010000106800002020161001f9165b175c0a172132fd000121c001f95c161005430017f001f01511161238161900011a167009228000011068000022201610011816190001150017ec02ed021942197842f001f001f001503d1a1621311638005110011a1622200100000010680000202016300118161932190132ec02ed021932b001011a1621424342214001e0200b8001f015f916381619c820010039162240010010680000222016500141322140014180a0012216214221421812161932100105171005156017300d300bec02ed0206e00011100770171a1622164320162240011068000020201650014132413221003218162e1719162f88000319161a201348022101422142490241321001044932433221400111165c21600b22002ba001001122161011162240010000001068000020201650012132413250003351175217211638001619161a16221641800013580221422142591002413210015932181603ec02ed0219429001302b37110600236001221013000330010000001068000020201650014132213234003235165a172116f90816211622000121324147320005422142101f10010029ff000fd001002b001fb001201300453001001068000020201650014132413258023360172016212001228000012132f9163832198c0001393221200110292142b17001432005102b30162900012f4432100531004d003f1045400100000010680000232016500121324100012009800001f91622163816198540016b176c33300939101f44421001434221600122064022002f3016291644321329163100234132001100474022400100106800002220165001181619000139800009531754172116220016411621164316218600015b175c17000900114194001f214220214270012507104506220031301644324d31204d4132000f003d22400100000010680000222016700118161900013900165b175c17211638351619d001401ff930214210014043200522164606450603221622164132204b000788100d21162240010000106800002320169001181619c001f00188f0011a1622000146064504062216433230494132881013211622400100000010680000232016b0011816198001f00188f0011a1622400146064512062132304741321011f980601b00000010680000232016d0011816192001f00182f0011a164116228001461306213230454132000f801d0010680000212016f00118161916f00180f0011a16221641162291a00121323043413222a01d000000106800003120160001e001181619c0018bf0011a16220001f90005900125433230414132100d416017000000106800003120161001f00118161980018bf0011a162220014300079001252132303f4132100d416017000000106800003120163001f001181619400188f0011a1622400121162280a0015033511752172010164132b01d00106800003120165001f001181619000188f0011a1622600121162280a001343235165a172010164132b01d00106800003620167001f001210001f00122e17001100da00158336017003914064132100d43601700106800003620167001f001210001f00122e07001100db00f322016f8060a1d074132100d11601700106800003420167001f00121400143165c218001227001100db00f32f80106f10620164332100d4041601700106800003620167001f001210001f00122e17001100da0014332f1061039284132100d4160170000106800003520167001f00121c00143200544228001f91622a00143329430394132100d4160170000106800003620167001f001210001f00122c17001c00d38161916392039284332100f436019000000106800003620167001f001210001f00122c57001a00d3816192001390039204132b01d00106800003420167001f001214001431658218001227001800d38321984600139322132b01d000000106800003620167001f001210001f00122c07001400d401741174233222132300130162900012a201622802b106800003620167001f001210001f00122c07001400d48173c163d32144332210001f9000f3016502900012a802b0000106800003120165001f00128162900018af0012a162260012140074900174a332132213243d00003100f30c02b000000106800003120163001f00128162940018af0012a162240014160092168325001300f30a02b000000106800003120161001f001281629800188f0012a162220014116228040012102430221021114162132501130802b0000106800000820162016f001281629c4c001f0012a1622000141164922400121424001022260130153175417411621000910680000212016f00128162916f00180f0012a1622161116228b200138321940011a00115001015b175c17411621000910680000232016d0012816292001f00182f0012a1643162220014172325001200f501516410021218000090010680000232016b0012816298001f00188f0012a1622000111164109321232f900052216700144410001211621000900106800002320169001281629c001f00180f0012a1622164132fa0032fb321232413222581670012130010009106800002d20169001218001f0014300030830162916f0012a164104324132123210052216d060014033210009000000106800002320167001281629c001f001042a1643322100014132194332410001f001221670014421000141164100090010680000212016500128162916f00183f00136164032376017f001162a16226001413001000900001068000023201630012816290001f00183f00136164032378017f001162a1622400141300100090010680000222016100128162960013e061732163f17500ff001360c16403237a017f0012a16582220014130010009000010680000012016201628162980010346173a3247175011f001043616403237800f3e171132163fe02f2a16220001181116411001000900001068000005201628165f20012900010131164132213241200160302011f001361640323781800f46173a324717f027062a16221641300100090000001068000005201621165e2001410001082016413250012216212632fd20012132f001f001302a1629c0012a20533020091068000004201618161900011a164241000120164132500122800019ec02ee02ed021a001621322132301629844001e5022916f0012a1655212001412001110009f9200f2022161039000000106800000420162016210001221612411641000b4132500122c4000d50092132210005301647292001e602294009f001f001202a16103900106800000020162016211641165222000341000b4132500122c6000d5009213221000510073001162916e60229165001d0f001f0012a0039106800000020162016211641160438161a1641000b43325841400122100d4009213221e000050007200bfc3230165fd86001f001295001600d2a1600106800000420162016210001411612221641000b4132500122c7000d500921322100050007200b06433248165e6001f00141c05001800d00106800000120162016411621000315221641100b32500122000d8250092132433222002143c1100b0011503256325630278c0007301629c001f0010010680000002016201621164316044116221641000b4132a8500122400d2100092132f922162200014332222013580a165e165e402b5e001730301629a001f001106800000120162016211641000112221641000b4132500138203239400922162132213832220021100530115632433132563001201930165f0001a0f0012940010000001068000004201620162120012216044116281629000131162041329001221621322126322200214332000320115e9700135e163001221001100bf001a00053562001000010680000042016201621000141160538161a1641000111001123413270012132220013100569221005001bf90009563230011d433241101910110001411003a840055660115e00011068000000201620164116f91644210001221611000b4132062016433241400110092203162132213222001f1005015317541722165e40011afe164120193011410003563c16561005101f30071053161068000004201628162940012a16404110013228163e173210163f1770172132433204221622162100055b17005c17221656324132d4400320192200395620035e165c5e00075e500d100500010000001068000007281629165f0003000180090046173a32471729160131162132433221000104f916221622000d481682100dd2165e16f900034102325e16563222201b567516000b1013000541a00d5e00011068000000f91621165e16433252210001110009213270014100322816361640323722162900012a1622001dd32232410019da32410001568d20015e16221001003b5600031c4116411009700d40050010680000183016292001f001e332e40032291636164032378040112a162132db1641003241325816531754081757165e00015632225016100156100b16411641f01009500d3003000100000010680000042216301629e00131160141324132433221b001b0001122101900055b175c17005e16213256325e16472220015e165610031005d00380000100000010680000012a162216301629400100311621322132433260284011f0012a165317542417220027563210035e161a561622100100075e20035eb060094150070001000000106800000129162a1622164120010243162016213230014346325009413241100560015b00175c17221643325edb002f300322100100075610030047455e0003571641600b5600011068000000291629162a16411647210001111628000df001f001542a002d43600322200156161a5e1641100320015e200f56c0300b000100",
+      "references": [
+        {
+          "site": 72739,
+          "word": 184128503,
+          "source_present": true,
+          "live_present": true,
+          "origins": [
+            {
+              "start": 72738,
+              "end": 72744,
+              "sha256": "09463101481cb19c005a1846b3d977ca2b45f41b01fcac75839a3b2432b47711",
+              "source": true,
+              "proof_module": "unaligned_straddle_of_native_thumb_bl_and_instruction"
+            },
+            {
+              "start": 72738,
+              "end": 72744,
+              "sha256": "09463101481cb19c005a1846b3d977ca2b45f41b01fcac75839a3b2432b47711",
+              "source": false,
+              "proof_module": "unaligned_straddle_of_native_thumb_bl_and_instruction"
+            }
+          ],
+          "classification": "exact_typed_data"
+        },
+        {
+          "site": 200671,
+          "word": 150576112,
+          "source_present": true,
+          "live_present": true,
+          "origins": [
+            {
+              "start": 200670,
+              "end": 200676,
+              "sha256": "e5d5409c63df63c77f83f73528196701c8d6062107f19b983af02158a0129f71",
+              "source": true,
+              "proof_module": "unaligned_straddle_of_native_thumb_bl_and_instruction"
+            },
+            {
+              "start": 200670,
+              "end": 200676,
+              "sha256": "e5d5409c63df63c77f83f73528196701c8d6062107f19b983af02158a0129f71",
+              "source": false,
+              "proof_module": "unaligned_straddle_of_native_thumb_bl_and_instruction"
+            }
+          ],
+          "classification": "exact_typed_data"
+        },
+        {
+          "site": 376289,
+          "word": 150572273,
+          "source_present": true,
+          "live_present": true,
+          "origins": [
+            {
+              "start": 376288,
+              "end": 376294,
+              "sha256": "73fdb3c17b6140ff9825c78f921e7423a8f3b684aff2b3a7e0c3cf08ecfe5838",
+              "source": true,
+              "proof_module": "unaligned_straddle_of_native_thumb_bl_and_instruction"
+            },
+            {
+              "start": 376288,
+              "end": 376294,
+              "sha256": "73fdb3c17b6140ff9825c78f921e7423a8f3b684aff2b3a7e0c3cf08ecfe5838",
+              "source": false,
+              "proof_module": "unaligned_straddle_of_native_thumb_bl_and_instruction"
+            }
+          ],
+          "classification": "exact_typed_data"
+        },
+        {
+          "site": 551931,
+          "word": 184131056,
+          "source_present": true,
+          "live_present": true,
+          "origins": [
+            {
+              "start": 551930,
+              "end": 551936,
+              "sha256": "7f274a24f70fd7d9f4b366603790720e58ef78780cf406fa7c4df4033a0a6a07",
+              "source": true,
+              "proof_module": "unaligned_straddle_of_native_thumb_bl_and_instruction"
+            },
+            {
+              "start": 551930,
+              "end": 551936,
+              "sha256": "7f274a24f70fd7d9f4b366603790720e58ef78780cf406fa7c4df4033a0a6a07",
+              "source": false,
+              "proof_module": "unaligned_straddle_of_native_thumb_bl_and_instruction"
+            }
+          ],
+          "classification": "exact_typed_data"
+        },
+        {
+          "site": 656549,
+          "word": 150571767,
+          "source_present": true,
+          "live_present": true,
+          "origins": [
+            {
+              "start": 656548,
+              "end": 656554,
+              "sha256": "85bb45a3a6670547914c07d31757b48e925ff9b872b949a89c4e8091553cadff",
+              "source": true,
+              "proof_module": "unaligned_straddle_of_native_thumb_bl_and_instruction"
+            },
+            {
+              "start": 656548,
+              "end": 656554,
+              "sha256": "85bb45a3a6670547914c07d31757b48e925ff9b872b949a89c4e8091553cadff",
+              "source": false,
+              "proof_module": "unaligned_straddle_of_native_thumb_bl_and_instruction"
+            }
+          ],
+          "classification": "exact_typed_data"
+        },
+        {
+          "site": 829269,
+          "word": 217681648,
+          "source_present": true,
+          "live_present": true,
+          "origins": [
+            {
+              "start": 829268,
+              "end": 829274,
+              "sha256": "4738bff9d43fdc5dfd5398381c4ea217a1d880477c48ce6f9831a34ab91372dc",
+              "source": true,
+              "proof_module": "unaligned_straddle_of_native_thumb_bl_and_instruction"
+            },
+            {
+              "start": 829268,
+              "end": 829274,
+              "sha256": "4738bff9d43fdc5dfd5398381c4ea217a1d880477c48ce6f9831a34ab91372dc",
+              "source": false,
+              "proof_module": "unaligned_straddle_of_native_thumb_bl_and_instruction"
+            }
+          ],
+          "classification": "exact_typed_data"
+        },
+        {
+          "site": 991939,
+          "word": 184127984,
+          "source_present": true,
+          "live_present": true,
+          "origins": [
+            {
+              "start": 991938,
+              "end": 991944,
+              "sha256": "cc65f821b275ddbd5e4a12b13e9aec6ee057577cf47deb755b8b1d39a3eb2eab",
+              "source": true,
+              "proof_module": "unaligned_straddle_of_native_thumb_bl_and_instruction"
+            },
+            {
+              "start": 991938,
+              "end": 991944,
+              "sha256": "cc65f821b275ddbd5e4a12b13e9aec6ee057577cf47deb755b8b1d39a3eb2eab",
+              "source": false,
+              "proof_module": "unaligned_straddle_of_native_thumb_bl_and_instruction"
+            }
+          ],
+          "classification": "exact_typed_data"
+        },
+        {
+          "site": 1067523,
+          "word": 184129527,
+          "source_present": true,
+          "live_present": true,
+          "origins": [
+            {
+              "start": 1067522,
+              "end": 1067528,
+              "sha256": "9afcd114068ce9b83b5ceb4f4dd8157a50b8c1f99d405a7d4f633fe2c0a0c757",
+              "source": true,
+              "proof_module": "unaligned_straddle_of_native_thumb_bl_and_instruction"
+            },
+            {
+              "start": 1067522,
+              "end": 1067528,
+              "sha256": "9afcd114068ce9b83b5ceb4f4dd8157a50b8c1f99d405a7d4f633fe2c0a0c757",
+              "source": false,
+              "proof_module": "unaligned_straddle_of_native_thumb_bl_and_instruction"
+            }
+          ],
+          "classification": "exact_typed_data"
+        },
+        {
+          "site": 1074623,
+          "word": 150575607,
+          "source_present": true,
+          "live_present": true,
+          "origins": [
+            {
+              "start": 1074622,
+              "end": 1074628,
+              "sha256": "cbe09fec48b5dc77df56a528f9a4bd65486597fc3cef45b4e2db06308bb068b6",
+              "source": true,
+              "proof_module": "unaligned_straddle_of_native_thumb_bl_and_instruction"
+            },
+            {
+              "start": 1074622,
+              "end": 1074628,
+              "sha256": "cbe09fec48b5dc77df56a528f9a4bd65486597fc3cef45b4e2db06308bb068b6",
+              "source": false,
+              "proof_module": "unaligned_straddle_of_native_thumb_bl_and_instruction"
+            }
+          ],
+          "classification": "exact_typed_data"
+        },
+        {
+          "site": 1307789,
+          "word": 217680631,
+          "source_present": true,
+          "live_present": true,
+          "origins": [
+            {
+              "start": 1307788,
+              "end": 1307794,
+              "sha256": "d6d882f8cd9984b6e5237814f98baf4212b6d0aa947dd572be7acd29515a070d",
+              "source": true,
+              "proof_module": "unaligned_straddle_of_native_thumb_bl_and_instruction"
+            },
+            {
+              "start": 1307788,
+              "end": 1307794,
+              "sha256": "d6d882f8cd9984b6e5237814f98baf4212b6d0aa947dd572be7acd29515a070d",
+              "source": false,
+              "proof_module": "unaligned_straddle_of_native_thumb_bl_and_instruction"
+            }
+          ],
+          "classification": "exact_typed_data"
+        },
+        {
+          "site": 1413041,
+          "word": 217684215,
+          "source_present": true,
+          "live_present": true,
+          "origins": [
+            {
+              "start": 1413040,
+              "end": 1413046,
+              "sha256": "92f23c2746cb6f2bd5f2aeb27d898dd8352fc33aa49a6bc376a8a70372618d98",
+              "source": true,
+              "proof_module": "unaligned_straddle_of_native_thumb_bl_and_instruction"
+            },
+            {
+              "start": 1413040,
+              "end": 1413046,
+              "sha256": "92f23c2746cb6f2bd5f2aeb27d898dd8352fc33aa49a6bc376a8a70372618d98",
+              "source": false,
+              "proof_module": "unaligned_straddle_of_native_thumb_bl_and_instruction"
+            }
+          ],
+          "classification": "exact_typed_data"
+        },
+        {
+          "site": 1441529,
+          "word": 184132343,
+          "source_present": true,
+          "live_present": true,
+          "origins": [
+            {
+              "start": 1441528,
+              "end": 1441534,
+              "sha256": "040e1275b1d2e4960e8894459b7c33fcd6bb3515a5750f8509dd5099c5a2504d",
+              "source": true,
+              "proof_module": "unaligned_straddle_of_native_thumb_bl_and_instruction"
+            },
+            {
+              "start": 1441528,
+              "end": 1441534,
+              "sha256": "040e1275b1d2e4960e8894459b7c33fcd6bb3515a5750f8509dd5099c5a2504d",
+              "source": false,
+              "proof_module": "unaligned_straddle_of_native_thumb_bl_and_instruction"
+            }
+          ],
+          "classification": "exact_typed_data"
+        },
+        {
+          "site": 1492289,
+          "word": 184127216,
+          "source_present": true,
+          "live_present": true,
+          "origins": [
+            {
+              "start": 1492288,
+              "end": 1492294,
+              "sha256": "e7fb4fbb1efcf45b2b9789e2b1abe4f576c20715df75f4b43ab85529e4e654a6",
+              "source": true,
+              "proof_module": "unaligned_straddle_of_native_thumb_bl_and_instruction"
+            },
+            {
+              "start": 1492288,
+              "end": 1492294,
+              "sha256": "e7fb4fbb1efcf45b2b9789e2b1abe4f576c20715df75f4b43ab85529e4e654a6",
+              "source": false,
+              "proof_module": "unaligned_straddle_of_native_thumb_bl_and_instruction"
+            }
+          ],
+          "classification": "exact_typed_data"
+        },
+        {
+          "site": 1507657,
+          "word": 217682167,
+          "source_present": true,
+          "live_present": true,
+          "origins": [
+            {
+              "start": 1507576,
+              "end": 1507674,
+              "proof_module": "task_instruction_reference_proof",
+              "sha256": "78fe6eb1375d8f0042e1e0d6c0928e3506cd4c54e3682bdbd2517b16c28f7568",
+              "source": true
+            },
+            {
+              "start": 1507576,
+              "end": 1507674,
+              "proof_module": "task_instruction_reference_proof",
+              "sha256": "78fe6eb1375d8f0042e1e0d6c0928e3506cd4c54e3682bdbd2517b16c28f7568",
+              "source": false
+            }
+          ],
+          "classification": "exact_typed_data"
+        },
+        {
+          "site": 1756767,
+          "word": 150573552,
+          "source_present": true,
+          "live_present": true,
+          "origins": [
+            {
+              "start": 1756766,
+              "end": 1756772,
+              "sha256": "f18f1492c74d860bd6784845b941776db4467fcb61b6f5b2b91ac3f1423f09b5",
+              "source": true,
+              "proof_module": "unaligned_straddle_of_native_thumb_bl_and_instruction"
+            },
+            {
+              "start": 1756766,
+              "end": 1756772,
+              "sha256": "f18f1492c74d860bd6784845b941776db4467fcb61b6f5b2b91ac3f1423f09b5",
+              "source": false,
+              "proof_module": "unaligned_straddle_of_native_thumb_bl_and_instruction"
+            }
+          ],
+          "classification": "exact_typed_data"
+        },
+        {
+          "site": 1830759,
+          "word": 150572534,
+          "source_present": true,
+          "live_present": true,
+          "origins": [
+            {
+              "start": 1830758,
+              "end": 1830764,
+              "sha256": "d5a67ba44949af8e13fc329a62b918e959d026adb1a7ed7d278982f853a39755",
+              "source": true,
+              "proof_module": "unaligned_straddle_of_native_thumb_bl_and_instruction"
+            },
+            {
+              "start": 1830758,
+              "end": 1830764,
+              "sha256": "d5a67ba44949af8e13fc329a62b918e959d026adb1a7ed7d278982f853a39755",
+              "source": false,
+              "proof_module": "unaligned_straddle_of_native_thumb_bl_and_instruction"
+            }
+          ],
+          "classification": "exact_typed_data"
+        },
+        {
+          "site": 1900307,
+          "word": 184131062,
+          "source_present": true,
+          "live_present": true,
+          "origins": [
+            {
+              "start": 1900306,
+              "end": 1900312,
+              "sha256": "c6c37b514e92a4effc674d977fd062e67fb6c986fb8b975ca6a721dee309dcca",
+              "source": true,
+              "proof_module": "unaligned_straddle_of_native_thumb_bl_and_instruction"
+            },
+            {
+              "start": 1900306,
+              "end": 1900312,
+              "sha256": "c6c37b514e92a4effc674d977fd062e67fb6c986fb8b975ca6a721dee309dcca",
+              "source": false,
+              "proof_module": "unaligned_straddle_of_native_thumb_bl_and_instruction"
+            }
+          ],
+          "classification": "exact_typed_data"
+        },
+        {
+          "site": 1930375,
+          "word": 217681398,
+          "source_present": true,
+          "live_present": true,
+          "origins": [
+            {
+              "start": 1930374,
+              "end": 1930380,
+              "sha256": "8f75c7a88fc86c94bd1c4bcce2e9a379cc6fcd3c9f258e53968765dad32fef49",
+              "source": true,
+              "proof_module": "unaligned_straddle_of_native_thumb_bl_and_instruction"
+            },
+            {
+              "start": 1930374,
+              "end": 1930380,
+              "sha256": "8f75c7a88fc86c94bd1c4bcce2e9a379cc6fcd3c9f258e53968765dad32fef49",
+              "source": false,
+              "proof_module": "unaligned_straddle_of_native_thumb_bl_and_instruction"
+            }
+          ],
+          "classification": "exact_typed_data"
+        },
+        {
+          "site": 4923100,
+          "word": 184130041,
+          "source_present": true,
+          "live_present": true,
+          "origins": [
+            {
+              "start": 4922936,
+              "end": 4923192,
+              "sha256": "38f262d8974213f2585da84d120cf9bd7395eb37a640dd88e945a9a0be9455da",
+              "source": true,
+              "proof_module": "native_exact_size_sprite_frame"
+            },
+            {
+              "start": 4922936,
+              "end": 4923192,
+              "sha256": "38f262d8974213f2585da84d120cf9bd7395eb37a640dd88e945a9a0be9455da",
+              "source": false,
+              "proof_module": "native_exact_size_sprite_frame"
+            }
+          ],
+          "classification": "exact_typed_data"
+        },
+        {
+          "site": 4924128,
+          "word": 184130041,
+          "source_present": true,
+          "live_present": true,
+          "origins": [
+            {
+              "start": 4923960,
+              "end": 4924216,
+              "sha256": "3a123f785ea5a63c8afb0e972498d38a0ad7f7ba52f64d3f79897c5f9f2af5e1",
+              "source": true,
+              "proof_module": "native_exact_size_sprite_frame"
+            },
+            {
+              "start": 4923960,
+              "end": 4924216,
+              "sha256": "3a123f785ea5a63c8afb0e972498d38a0ad7f7ba52f64d3f79897c5f9f2af5e1",
+              "source": false,
+              "proof_module": "native_exact_size_sprite_frame"
+            }
+          ],
+          "classification": "exact_typed_data"
+        },
+        {
+          "site": 4924384,
+          "word": 184130041,
+          "source_present": true,
+          "live_present": true,
+          "origins": [
+            {
+              "start": 4924216,
+              "end": 4924472,
+              "sha256": "9983d456fe4bc4ec4c5149f976269ae6807b4c5c4b69d970da8ae7401fff9d00",
+              "source": true,
+              "proof_module": "native_exact_size_sprite_frame"
+            },
+            {
+              "start": 4924216,
+              "end": 4924472,
+              "sha256": "9983d456fe4bc4ec4c5149f976269ae6807b4c5c4b69d970da8ae7401fff9d00",
+              "source": false,
+              "proof_module": "native_exact_size_sprite_frame"
+            }
+          ],
+          "classification": "exact_typed_data"
+        },
+        {
+          "site": 5297983,
+          "word": 150571272,
+          "source_present": true,
+          "live_present": true,
+          "origins": [
+            {
+              "start": 5297980,
+              "end": 5297992,
+              "sha256": "717f2dbc34eecdc0fa8c7ec8cdfd5fe2c8b3439084e6be5315107437c9f7dbf5",
+              "source": true,
+              "proof_module": "unaligned_join_of_native_callback_table_entries"
+            },
+            {
+              "start": 5297980,
+              "end": 5297992,
+              "sha256": "717f2dbc34eecdc0fa8c7ec8cdfd5fe2c8b3439084e6be5315107437c9f7dbf5",
+              "source": false,
+              "proof_module": "unaligned_join_of_native_callback_table_entries"
+            }
+          ],
+          "classification": "exact_typed_data"
+        },
+        {
+          "site": 5297987,
+          "word": 150576392,
+          "source_present": true,
+          "live_present": true,
+          "origins": [
+            {
+              "start": 5297980,
+              "end": 5297992,
+              "sha256": "717f2dbc34eecdc0fa8c7ec8cdfd5fe2c8b3439084e6be5315107437c9f7dbf5",
+              "source": true,
+              "proof_module": "unaligned_join_of_native_callback_table_entries"
+            },
+            {
+              "start": 5297980,
+              "end": 5297992,
+              "sha256": "717f2dbc34eecdc0fa8c7ec8cdfd5fe2c8b3439084e6be5315107437c9f7dbf5",
+              "source": false,
+              "proof_module": "unaligned_join_of_native_callback_table_entries"
+            }
+          ],
+          "classification": "exact_typed_data"
+        },
+        {
+          "site": 8144735,
+          "word": 217680849,
+          "source_present": true,
+          "live_present": true,
+          "origins": [
+            {
+              "start": 8142592,
+              "end": 8145067,
+              "proof_module": "audio_icon_reference_proof",
+              "sha256": "925311be22122f80864276167fdfc9fa8b9e2ad98ae7e6c779cf3b0ef2db9204",
+              "source": true
+            },
+            {
+              "start": 8142592,
+              "end": 8145067,
+              "proof_module": "audio_icon_reference_proof",
+              "sha256": "925311be22122f80864276167fdfc9fa8b9e2ad98ae7e6c779cf3b0ef2db9204",
+              "source": false
+            }
+          ],
+          "classification": "exact_typed_data"
+        },
+        {
+          "site": 8153032,
+          "word": 217685335,
+          "source_present": true,
+          "live_present": true,
+          "origins": [
+            {
+              "start": 8150064,
+              "end": 8155113,
+              "proof_module": "audio_icon_reference_proof",
+              "sha256": "3df24e45a3b323ffeb60f47c4e7e228998c9e6ee67ac6d1ec45269788d7b996a",
+              "source": true
+            },
+            {
+              "start": 8150064,
+              "end": 8155113,
+              "proof_module": "audio_icon_reference_proof",
+              "sha256": "3df24e45a3b323ffeb60f47c4e7e228998c9e6ee67ac6d1ec45269788d7b996a",
+              "source": false
+            }
+          ],
+          "classification": "exact_typed_data"
+        },
+        {
+          "site": 8405150,
+          "word": 217681270,
+          "source_present": true,
+          "live_present": true,
+          "origins": [
+            {
+              "start": 8402512,
+              "end": 8406101,
+              "proof_module": "known_bdpcm_sample_data_within_native_S_logical_bound",
+              "sha256": "86bff9fe3884d0cc793d8896ce87f346662b7df9ed5bd9b57cdc1251a4575d90",
+              "source": true
+            },
+            {
+              "start": 8402512,
+              "end": 8406101,
+              "proof_module": "known_bdpcm_sample_data_within_native_S_logical_bound",
+              "sha256": "86bff9fe3884d0cc793d8896ce87f346662b7df9ed5bd9b57cdc1251a4575d90",
+              "source": false
+            }
+          ],
+          "classification": "exact_typed_data"
+        },
+        {
+          "site": 10135501,
+          "word": 150574576,
+          "source_present": true,
+          "live_present": true,
+          "origins": [
+            {
+              "start": 10134820,
+              "end": 10225944,
+              "proof_module": "embedded_package_lz_reference_proof",
+              "sha256": "c66e4e0b5a735ab50163158b2a831a17552e692619a144324f138b02fcc849c8",
+              "source": true
+            },
+            {
+              "start": 10134820,
+              "end": 10225944,
+              "proof_module": "embedded_package_lz_reference_proof",
+              "sha256": "c66e4e0b5a735ab50163158b2a831a17552e692619a144324f138b02fcc849c8",
+              "source": false
+            }
+          ],
+          "classification": "exact_typed_data"
+        },
+        {
+          "site": 10151105,
+          "word": 217685417,
+          "source_present": true,
+          "live_present": true,
+          "origins": [
+            {
+              "start": 10134820,
+              "end": 10225944,
+              "proof_module": "embedded_package_lz_reference_proof",
+              "sha256": "c66e4e0b5a735ab50163158b2a831a17552e692619a144324f138b02fcc849c8",
+              "source": true
+            },
+            {
+              "start": 10134820,
+              "end": 10225944,
+              "proof_module": "embedded_package_lz_reference_proof",
+              "sha256": "c66e4e0b5a735ab50163158b2a831a17552e692619a144324f138b02fcc849c8",
+              "source": false
+            }
+          ],
+          "classification": "exact_typed_data"
+        },
+        {
+          "site": 10176632,
+          "word": 150574832,
+          "source_present": true,
+          "live_present": true,
+          "origins": [
+            {
+              "start": 10134820,
+              "end": 10225944,
+              "proof_module": "embedded_package_lz_reference_proof",
+              "sha256": "c66e4e0b5a735ab50163158b2a831a17552e692619a144324f138b02fcc849c8",
+              "source": true
+            },
+            {
+              "start": 10134820,
+              "end": 10225944,
+              "proof_module": "embedded_package_lz_reference_proof",
+              "sha256": "c66e4e0b5a735ab50163158b2a831a17552e692619a144324f138b02fcc849c8",
+              "source": false
+            }
+          ],
+          "classification": "exact_typed_data"
+        },
+        {
+          "site": 10179277,
+          "word": 150572611,
+          "source_present": true,
+          "live_present": true,
+          "origins": [
+            {
+              "start": 10134820,
+              "end": 10225944,
+              "proof_module": "embedded_package_lz_reference_proof",
+              "sha256": "c66e4e0b5a735ab50163158b2a831a17552e692619a144324f138b02fcc849c8",
+              "source": true
+            },
+            {
+              "start": 10134820,
+              "end": 10225944,
+              "proof_module": "embedded_package_lz_reference_proof",
+              "sha256": "c66e4e0b5a735ab50163158b2a831a17552e692619a144324f138b02fcc849c8",
+              "source": false
+            }
+          ],
+          "classification": "exact_typed_data"
+        },
+        {
+          "site": 10180830,
+          "word": 217680905,
+          "source_present": true,
+          "live_present": true,
+          "origins": [
+            {
+              "start": 10134820,
+              "end": 10225944,
+              "proof_module": "embedded_package_lz_reference_proof",
+              "sha256": "c66e4e0b5a735ab50163158b2a831a17552e692619a144324f138b02fcc849c8",
+              "source": true
+            },
+            {
+              "start": 10134820,
+              "end": 10225944,
+              "proof_module": "embedded_package_lz_reference_proof",
+              "sha256": "c66e4e0b5a735ab50163158b2a831a17552e692619a144324f138b02fcc849c8",
+              "source": false
+            }
+          ],
+          "classification": "exact_typed_data"
+        },
+        {
+          "site": 10685980,
+          "word": 184129672,
+          "source_present": true,
+          "live_present": true,
+          "origins": [
+            {
+              "start": 10685800,
+              "end": 10686056,
+              "sha256": "f1b93c7fb3f0bc9ef5d2243f0a5dcde146021932932c9a4ef607cc02adfd5cee",
+              "source": true,
+              "proof_module": "native_exact_size_sprite_frame"
+            },
+            {
+              "start": 10685800,
+              "end": 10686056,
+              "sha256": "f1b93c7fb3f0bc9ef5d2243f0a5dcde146021932932c9a4ef607cc02adfd5cee",
+              "source": false,
+              "proof_module": "native_exact_size_sprite_frame"
+            }
+          ],
+          "classification": "exact_typed_data"
+        },
+        {
+          "site": 13595788,
+          "word": 150571048,
+          "source_present": true,
+          "live_present": true,
+          "origins": [],
+          "classification": "native_layout_data_pointer"
+        },
+        {
+          "site": 14674728,
+          "word": 184125666,
+          "source_present": true,
+          "live_present": true,
+          "origins": [
+            {
+              "start": 14672292,
+              "end": 14680559,
+              "proof_module": "known_tileset_lz_stream_data",
+              "sha256": "28f06ab21f6715e30d09d5e5f8157ea105fd6d3407a1079b1b2335ae4c7be86f",
+              "source": true
+            },
+            {
+              "start": 14672292,
+              "end": 14680559,
+              "proof_module": "known_tileset_lz_stream_data",
+              "sha256": "28f06ab21f6715e30d09d5e5f8157ea105fd6d3407a1079b1b2335ae4c7be86f",
+              "source": false
+            }
+          ],
+          "classification": "exact_typed_data"
+        },
+        {
+          "site": 16279124,
+          "word": 150575240,
+          "source_present": true,
+          "live_present": true,
+          "origins": [
+            {
+              "start": 16275764,
+              "end": 16281047,
+              "sha256": "904c2ccf19d5a0d819536a7f3b6985b62c5ee935e6e512dac42dc29eb907f503",
+              "source": true,
+              "proof_module": "complete_rooted_lz_graphics"
+            },
+            {
+              "start": 16275764,
+              "end": 16281047,
+              "sha256": "904c2ccf19d5a0d819536a7f3b6985b62c5ee935e6e512dac42dc29eb907f503",
+              "source": false,
+              "proof_module": "complete_rooted_lz_graphics"
+            }
+          ],
+          "classification": "exact_typed_data"
+        },
+        {
+          "site": 20122227,
+          "word": 184129600,
+          "source_present": true,
+          "live_present": true,
+          "origins": [
+            {
+              "start": 20122048,
+              "end": 20122560,
+              "sha256": "57d470dfd89fda34899c18f07419f892847dc7e50101d83e2338262249acd259",
+              "source": true,
+              "proof_module": "native_exact_size_sprite_frame"
+            },
+            {
+              "start": 20122048,
+              "end": 20122560,
+              "sha256": "57d470dfd89fda34899c18f07419f892847dc7e50101d83e2338262249acd259",
+              "source": false,
+              "proof_module": "native_exact_size_sprite_frame"
+            }
+          ],
+          "classification": "exact_typed_data"
+        },
+        {
+          "site": 20122343,
+          "word": 184129792,
+          "source_present": true,
+          "live_present": true,
+          "origins": [
+            {
+              "start": 20122048,
+              "end": 20122560,
+              "sha256": "57d470dfd89fda34899c18f07419f892847dc7e50101d83e2338262249acd259",
+              "source": true,
+              "proof_module": "native_exact_size_sprite_frame"
+            },
+            {
+              "start": 20122048,
+              "end": 20122560,
+              "sha256": "57d470dfd89fda34899c18f07419f892847dc7e50101d83e2338262249acd259",
+              "source": false,
+              "proof_module": "native_exact_size_sprite_frame"
+            }
+          ],
+          "classification": "exact_typed_data"
+        },
+        {
+          "site": 21290118,
+          "word": 150575263,
+          "source_present": true,
+          "live_present": true,
+          "origins": [
+            {
+              "start": 21289472,
+              "end": 21290131,
+              "sha256": "34fc51a04d6c4bf5ebbf7f95018e651d0bf84c7c4d75795e9a4b6e8ce8181945",
+              "source": true,
+              "proof_module": "bounded_dormant_lz_graphic_token_prefix"
+            },
+            {
+              "start": 21289472,
+              "end": 21290131,
+              "sha256": "34fc51a04d6c4bf5ebbf7f95018e651d0bf84c7c4d75795e9a4b6e8ce8181945",
+              "source": false,
+              "proof_module": "bounded_dormant_lz_graphic_token_prefix"
+            }
+          ],
+          "classification": "exact_typed_data"
+        },
+        {
+          "site": 21417644,
+          "word": 184126104,
+          "source_present": true,
+          "live_present": true,
+          "origins": [
+            {
+              "start": 21417476,
+              "end": 21417732,
+              "sha256": "4c54c74c0bf40f5c666471fb5e1235c3e26edfaa5b6f074c7de4bb5f65f5dae9",
+              "source": true,
+              "proof_module": "native_exact_size_sprite_frame"
+            },
+            {
+              "start": 21417476,
+              "end": 21417732,
+              "sha256": "4c54c74c0bf40f5c666471fb5e1235c3e26edfaa5b6f074c7de4bb5f65f5dae9",
+              "source": false,
+              "proof_module": "native_exact_size_sprite_frame"
+            }
+          ],
+          "classification": "exact_typed_data"
+        },
+        {
+          "site": 21671344,
+          "word": 184125576,
+          "source_present": true,
+          "live_present": true,
+          "origins": [
+            {
+              "start": 21671172,
+              "end": 21671428,
+              "sha256": "b1b3f54aa71e419d4041a7085dc1197651b95fc83bf5dc9b681a01c164a8fb15",
+              "source": true,
+              "proof_module": "native_exact_size_sprite_frame"
+            },
+            {
+              "start": 21671172,
+              "end": 21671428,
+              "sha256": "b1b3f54aa71e419d4041a7085dc1197651b95fc83bf5dc9b681a01c164a8fb15",
+              "source": false,
+              "proof_module": "native_exact_size_sprite_frame"
+            }
+          ],
+          "classification": "exact_typed_data"
+        }
+      ],
+      "owner_data": [
+        {
+          "start": 10831656,
+          "end": 10831660,
+          "sha256": "7356cf649acefdcaf806277ac6ec212904665706cffc08223b06a874e4e7aabd",
+          "source": true,
+          "proof_module": "native_map_36_91_root"
+        },
+        {
+          "start": 11585108,
+          "end": 11585112,
+          "sha256": "61a763ce918653439390e69884dceafb368e68000dac94890b88906a61fd0bfa",
+          "source": true,
+          "proof_module": "native_map_36_91_root"
+        },
+        {
+          "start": 13589076,
+          "end": 13589104,
+          "sha256": "8524e216ec41b59ab656729aaa33eed6a98044094b70006dfcfee0bbc6857985",
+          "source": true,
+          "proof_module": "native_map_36_91_root"
+        },
+        {
+          "start": 13595776,
+          "end": 13595800,
+          "sha256": "5193dc4ea6d0217d8dd643a9f196171dd6ce0c2f7cf46074bdead09e8ac26d3b",
+          "source": true,
+          "proof_module": "native_map_36_91_root"
+        },
+        {
+          "start": 13622140,
+          "end": 13622144,
+          "sha256": "fb36ff0d24f2a36c3bba295c478f0b970b40001a13a3e047e8ba54bd996e6693",
+          "source": true,
+          "proof_module": "native_map_36_91_root"
+        }
+      ],
+      "new_payload_sha256": "f5c9f8311e60aa513da03af96283f49f6e0cf1dfdc917bf10347092002ad442a",
+      "quick_view": {
+        "map": [
+          36,
+          91
+        ],
+        "start": "0xf997e4",
+        "end": "0xf9a3c8",
+        "free_bytes": 3044
+      }
+    }
+  ]
+}

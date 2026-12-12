@@ -1,0 +1,2206 @@
+{
+  "format": "native-shorter-LZ-stock-tail-1",
+  "source_sha256": "54fcca2edaeb359867d7bd3fc5bd88687e84ea069488be1b0a011bb3eefae6cc",
+  "verified_working_sha256": "1ae712c377f5ee04de11b26a7088fe93636ddf086d8c096ebddeddd0ba035fb4",
+  "range": [
+    16160656,
+    16179664
+  ],
+  "retained_source_sha256": "db6775db0027b893c9c93d131f882306d7b818a3703fdf2f0bf060134543c10d",
+  "active_frame_sha256": "0e949ab9af9cb93d7708642374b71686a80c3a4468abc1776af5895ccfc9dab4",
+  "active_frame_consumed": 12046,
+  "references": [
+    {
+      "site": 549291,
+      "word": 183936259,
+      "source": true,
+      "start": 549288,
+      "end": 549296,
+      "kind": "word_crosses_native_instruction_or_distinct_literal_cells",
+      "sha256": "c39fcef7ffbfba8eeff12991590a0c54ee582bc3295d02d471539c8adda551b7"
+    },
+    {
+      "site": 718571,
+      "word": 183939328,
+      "source": true,
+      "start": 718568,
+      "end": 718576,
+      "kind": "word_crosses_native_instruction_or_distinct_literal_cells",
+      "sha256": "5607655901eca5d9fa570ad181098f95bd7af4152c0fd0e081c43609069b7660"
+    },
+    {
+      "site": 718603,
+      "word": 183939328,
+      "source": true,
+      "start": 718600,
+      "end": 718608,
+      "kind": "word_crosses_native_instruction_or_distinct_literal_cells",
+      "sha256": "5607655901eca5d9fa570ad181098f95bd7af4152c0fd0e081c43609069b7660"
+    },
+    {
+      "site": 1039331,
+      "word": 183948547,
+      "source": true,
+      "start": 1039328,
+      "end": 1039336,
+      "kind": "word_crosses_native_instruction_or_distinct_literal_cells",
+      "sha256": "3e0efabea0f9b704069f325617fa1ffa0ce7aee24b7652e0ca17ef22a9e2f490"
+    },
+    {
+      "site": 1245851,
+      "word": 183947296,
+      "source": true,
+      "start": 1245850,
+      "end": 1245856,
+      "kind": "complete_native_Thumb_register_instruction_and_BL",
+      "sha256": "b4c0eeb68cff80dc138a57a7c359b3cb6b3e4cd90ccdd683df1cfdef0d925db0"
+    },
+    {
+      "site": 1260471,
+      "word": 183947299,
+      "source": true,
+      "start": 1260470,
+      "end": 1260476,
+      "kind": "complete_native_Thumb_register_instruction_and_BL",
+      "sha256": "31472cc6e28bbfc53740e17978e663d396d3f1329e0c5563b55aed02802b2beb"
+    },
+    {
+      "site": 1311387,
+      "word": 183943200,
+      "source": true,
+      "start": 1311386,
+      "end": 1311392,
+      "kind": "complete_native_Thumb_register_instruction_and_BL",
+      "sha256": "2b9fae8ec9898740e2fe28f6bf69ad072579f65747ad39a855e9852fb905c74a"
+    },
+    {
+      "site": 1321115,
+      "word": 183942688,
+      "source": true,
+      "start": 1321114,
+      "end": 1321120,
+      "kind": "complete_native_Thumb_register_instruction_and_BL",
+      "sha256": "689735af3e4d5c0f91d2385116dd5e96f233323de4b7ab05568fa292fa211380"
+    },
+    {
+      "site": 1374767,
+      "word": 183940124,
+      "source": true,
+      "start": 1374756,
+      "end": 1374934,
+      "kind": "native_dispatcher_reference_proof",
+      "sha256": "c18dbeefb07e1d2615c451c2fad11e0966cdc378de7db6606f05943a3fac85be"
+    },
+    {
+      "site": 1375799,
+      "word": 183939616,
+      "source": true,
+      "start": 1375798,
+      "end": 1375804,
+      "kind": "complete_native_Thumb_register_instruction_and_BL",
+      "sha256": "0c21d5c331589d25a473e377e3b48f481d29ffef47876f6d0e5d94d73c90642e"
+    },
+    {
+      "site": 1423515,
+      "word": 183936288,
+      "source": true,
+      "start": 1423514,
+      "end": 1423520,
+      "kind": "complete_native_Thumb_register_instruction_and_BL",
+      "sha256": "4dd23a84321185391ef83e0afe32752d45dbcffa584b2d5ada406326a68c7951"
+    },
+    {
+      "site": 1428635,
+      "word": 183936032,
+      "source": true,
+      "start": 1428634,
+      "end": 1428640,
+      "kind": "complete_native_Thumb_register_instruction_and_BL",
+      "sha256": "5272db030a0bb5693b6542985f4d7f704b55aa25f4502a9cde8c10be02ec86cb"
+    },
+    {
+      "site": 1498479,
+      "word": 183944776,
+      "source": true,
+      "start": 1498478,
+      "end": 1498484,
+      "kind": "complete_native_Thumb_register_instruction_and_BL",
+      "sha256": "061e0ce3ae7c8daab573db59b6cb19fea26114a848644bf03e2a62e29efb80c8"
+    },
+    {
+      "site": 1501451,
+      "word": 183944476,
+      "source": true,
+      "start": 1501450,
+      "end": 1501456,
+      "kind": "complete_native_Thumb_register_instruction_and_BL",
+      "sha256": "268138ec12f90ca3afb0d3fc757f6bb89d80dcf7d7851d0552ebb15f9bcd0337"
+    },
+    {
+      "site": 1607247,
+      "word": 183951686,
+      "source": true,
+      "start": 1607246,
+      "end": 1607252,
+      "kind": "complete_native_Thumb_register_instruction_and_BL",
+      "sha256": "307e47e7deb29272a7717bcb342e4ca31178dfb0a3aeca8c669f44ccea22e5be"
+    },
+    {
+      "site": 1616127,
+      "word": 183951137,
+      "source": true,
+      "start": 1616126,
+      "end": 1616132,
+      "kind": "complete_native_Thumb_register_instruction_and_BL",
+      "sha256": "6ae810378f329b6e2703ed30dc7b87a881c6de802d09748d6e05eaa00df48e4c"
+    },
+    {
+      "site": 1634559,
+      "word": 183950114,
+      "source": true,
+      "start": 1634558,
+      "end": 1634564,
+      "kind": "complete_native_Thumb_register_instruction_and_BL",
+      "sha256": "d942fd045c84aaf8e04961cdf8756813d873cf865b835af71f8d0a5c2c20e36f"
+    },
+    {
+      "site": 1734911,
+      "word": 183943713,
+      "source": true,
+      "start": 1734910,
+      "end": 1734916,
+      "kind": "complete_native_Thumb_register_instruction_and_BL",
+      "sha256": "bcc91b5471b14de0bd7056e47f522f78d311f3d39b9cb8bdba78cc118809e4d1"
+    },
+    {
+      "site": 1738567,
+      "word": 183943964,
+      "source": true,
+      "start": 1738566,
+      "end": 1738572,
+      "kind": "complete_native_Thumb_register_instruction_and_BL",
+      "sha256": "f607acb29a1fca1dd75802c35c6f3619fc0345b2bea6b314a18bbc7f2dc0c93e"
+    },
+    {
+      "site": 1744019,
+      "word": 183943494,
+      "source": true,
+      "start": 1744018,
+      "end": 1744024,
+      "kind": "complete_native_Thumb_register_instruction_and_BL",
+      "sha256": "72b9be4ec9b67cbee9953f68d91ea8fbf843c1223161307c0ae598daa746ab35"
+    },
+    {
+      "site": 1777299,
+      "word": 183941148,
+      "source": true,
+      "start": 1777298,
+      "end": 1777304,
+      "kind": "complete_native_Thumb_register_instruction_and_BL",
+      "sha256": "1664d42e31ba8ce2d08d9bb3025de9070cdee326bba2d4fadff359192bedd2c1"
+    },
+    {
+      "site": 1862399,
+      "word": 183935777,
+      "source": true,
+      "start": 1862292,
+      "end": 1862512,
+      "kind": "native_dispatcher_reference_proof",
+      "sha256": "c283b6ae2bf30aec93fcc01935e64343314a5f84c9aafd68f230b6f80d82f1c7"
+    },
+    {
+      "site": 1941911,
+      "word": 183947036,
+      "source": true,
+      "start": 1941910,
+      "end": 1941916,
+      "kind": "complete_native_Thumb_register_instruction_and_BL",
+      "sha256": "17f5767811ee040d6cfd13b0c6e7c3f131104836c2c5e4a180926eb790ce5949"
+    },
+    {
+      "site": 3269969,
+      "word": 183951361,
+      "source": true,
+      "start": 3269965,
+      "end": 3269975,
+      "kind": "indexed_native_item_effect_scalar_fields",
+      "sha256": "b3577ea48417952daa103ad5a46452846785a306c2bc41950b0f39fedd4f0be8"
+    },
+    {
+      "site": 3269979,
+      "word": 183951362,
+      "source": true,
+      "start": 3269975,
+      "end": 3269985,
+      "kind": "indexed_native_item_effect_scalar_fields",
+      "sha256": "dc36b89b898a2cf690458e811c1eee9eea0f1e104faa5d588012480f9f38d53f"
+    },
+    {
+      "site": 3269989,
+      "word": 183951616,
+      "source": true,
+      "start": 3269985,
+      "end": 3269995,
+      "kind": "indexed_native_item_effect_scalar_fields",
+      "sha256": "19d04827f4bd9da70028dfaa53f88da0d2429f100330605b24ab481c11b55492"
+    },
+    {
+      "site": 7124595,
+      "word": 183951616,
+      "source": true,
+      "start": 7122404,
+      "end": 7124661,
+      "kind": "retained_DirectSound_sample_extent",
+      "sha256": "7c5f171def53836c8ef1bb94ad52fc13813755ec4f9c4851574a0cd7fd59f186"
+    },
+    {
+      "site": 7191298,
+      "word": 183949614,
+      "source": true,
+      "start": 7190808,
+      "end": 7196953,
+      "kind": "music_pcm_reference_proof",
+      "sha256": "b4f40b76fce853aef1e11b70440abed089eb5b6ffd237eb54f2e9767a1e2fe55"
+    },
+    {
+      "site": 7223452,
+      "word": 183950520,
+      "source": true,
+      "start": 7222120,
+      "end": 7227569,
+      "kind": "music_pcm_reference_proof",
+      "sha256": "e338b509fcce8d8c37ddfb3c82311cd661ed58a639b9707e4eb69ba2f68e7450"
+    },
+    {
+      "site": 7246302,
+      "word": 183949286,
+      "source": true,
+      "start": 7244276,
+      "end": 7253246,
+      "kind": "music_pcm_reference_proof",
+      "sha256": "b8121b0a162fa4f81ae13db0bee43f71913e5bc8084c640d5524af8da4d2796f"
+    },
+    {
+      "site": 7246742,
+      "word": 183950807,
+      "source": true,
+      "start": 7244276,
+      "end": 7253246,
+      "kind": "music_pcm_reference_proof",
+      "sha256": "b8121b0a162fa4f81ae13db0bee43f71913e5bc8084c640d5524af8da4d2796f"
+    },
+    {
+      "site": 7303989,
+      "word": 183949758,
+      "source": true,
+      "start": 7291220,
+      "end": 7319767,
+      "kind": "music_pcm_reference_proof",
+      "sha256": "bfc8b0f501a55ef5c3c95a44200594f0ddb1cdb1a7c90cb59a658f485ec24dce"
+    },
+    {
+      "site": 7308963,
+      "word": 183949761,
+      "source": true,
+      "start": 7291220,
+      "end": 7319767,
+      "kind": "music_pcm_reference_proof",
+      "sha256": "bfc8b0f501a55ef5c3c95a44200594f0ddb1cdb1a7c90cb59a658f485ec24dce"
+    },
+    {
+      "site": 7353331,
+      "word": 183946168,
+      "source": true,
+      "start": 7352868,
+      "end": 7368136,
+      "kind": "music_pcm_reference_proof",
+      "sha256": "33aa691eb5827178bc6777bd712205e3a93a1359a6b932013207ef8dc8f239c7"
+    },
+    {
+      "site": 7373857,
+      "word": 183950021,
+      "source": true,
+      "start": 7368156,
+      "end": 7376897,
+      "kind": "music_pcm_reference_proof",
+      "sha256": "4d37eae81684702d4181c32d416c4c420f1fea938ddfed12a5390c13d425c604"
+    },
+    {
+      "site": 7379581,
+      "word": 183949255,
+      "source": true,
+      "start": 7376916,
+      "end": 7384688,
+      "kind": "music_pcm_reference_proof",
+      "sha256": "c3422c001f9781eabd2f8d746dc4b5692b071ec09f9311008473d0b67455acb4"
+    },
+    {
+      "site": 7444211,
+      "word": 183950786,
+      "source": true,
+      "start": 7442672,
+      "end": 7448354,
+      "kind": "music_pcm_reference_proof",
+      "sha256": "63e08ff32d42ee0065339da1b3a4dd032889acf445ea28d36f4301e400cd5b62"
+    },
+    {
+      "site": 7469875,
+      "word": 183951820,
+      "source": true,
+      "start": 7467588,
+      "end": 7472603,
+      "kind": "music_pcm_reference_proof",
+      "sha256": "50435c580b06939b43089e858d9aef55368a6ade7b13df9faa6888924220c5b9"
+    },
+    {
+      "site": 7470003,
+      "word": 183951563,
+      "source": true,
+      "start": 7467588,
+      "end": 7472603,
+      "kind": "music_pcm_reference_proof",
+      "sha256": "50435c580b06939b43089e858d9aef55368a6ade7b13df9faa6888924220c5b9"
+    },
+    {
+      "site": 7470131,
+      "word": 183951820,
+      "source": true,
+      "start": 7467588,
+      "end": 7472603,
+      "kind": "music_pcm_reference_proof",
+      "sha256": "50435c580b06939b43089e858d9aef55368a6ade7b13df9faa6888924220c5b9"
+    },
+    {
+      "site": 7470617,
+      "word": 183951565,
+      "source": true,
+      "start": 7467588,
+      "end": 7472603,
+      "kind": "music_pcm_reference_proof",
+      "sha256": "50435c580b06939b43089e858d9aef55368a6ade7b13df9faa6888924220c5b9"
+    },
+    {
+      "site": 7479389,
+      "word": 183951594,
+      "source": true,
+      "start": 7477948,
+      "end": 7480502,
+      "kind": "music_pcm_reference_proof",
+      "sha256": "a36b7a82686aa96cd08a6ae3a89dcac7049da9ca3b3e22d313fbd93e5f09d0a4"
+    },
+    {
+      "site": 7526044,
+      "word": 183951565,
+      "source": true,
+      "start": 7523428,
+      "end": 7528085,
+      "kind": "music_pcm_reference_proof",
+      "sha256": "4f5d7a4e45241639e416636410096e98f5f7b79d48613f5065e35ff20fb0f2a2"
+    },
+    {
+      "site": 7528464,
+      "word": 183950787,
+      "source": true,
+      "start": 7528104,
+      "end": 7532199,
+      "kind": "music_pcm_reference_proof",
+      "sha256": "46c1561103d5a4c3d529117856848b6c59ba9ed2a6530e03cc6599b2b03bb6c9"
+    },
+    {
+      "site": 7760494,
+      "word": 183944567,
+      "source": true,
+      "start": 7756404,
+      "end": 7762608,
+      "kind": "audio_icon_reference_proof",
+      "sha256": "18c8b388d5d24e8f79b27e4e6aede8779c8a4727d1b3c2328634fa133a81f4e7"
+    },
+    {
+      "site": 7940601,
+      "word": 183951102,
+      "source": true,
+      "start": 7935224,
+      "end": 7942319,
+      "kind": "audio_icon_reference_proof",
+      "sha256": "823cba4dbb9b3c827bd366d3e0503b066a32e8d8bb95ab69bf262770a211cf63"
+    },
+    {
+      "site": 7952061,
+      "word": 183950303,
+      "source": true,
+      "start": 7949852,
+      "end": 7954571,
+      "kind": "audio_icon_reference_proof",
+      "sha256": "b9f6fef41927f6629052474eb81ee860415b086b07aa1e6adb5be67fc1d20b7b"
+    },
+    {
+      "site": 8146364,
+      "word": 183941932,
+      "source": true,
+      "start": 8145112,
+      "end": 8150029,
+      "kind": "audio_icon_reference_proof",
+      "sha256": "1039787ab0e4446b2e17890600cd2fdee88aaf4f9a435a2f65211ffbcb70c18b"
+    },
+    {
+      "site": 8148575,
+      "word": 183947502,
+      "source": true,
+      "start": 8145112,
+      "end": 8150029,
+      "kind": "audio_icon_reference_proof",
+      "sha256": "1039787ab0e4446b2e17890600cd2fdee88aaf4f9a435a2f65211ffbcb70c18b"
+    },
+    {
+      "site": 8459403,
+      "word": 183943629,
+      "source": true,
+      "start": 8456732,
+      "end": 8460659,
+      "kind": "audio_icon_reference_proof",
+      "sha256": "13e2b6432deccb01ff55ba80384d58b34b6e56b8ade05e84c01e426bd6d9a26c"
+    },
+    {
+      "site": 8662012,
+      "word": 183936810,
+      "source": true,
+      "start": 8661816,
+      "end": 8666469,
+      "kind": "audio_icon_reference_proof",
+      "sha256": "8b0fdf23fe3035ecf041b63311cdf31d3b7a30dacf06297b6c47f321a412d7db"
+    },
+    {
+      "site": 8782313,
+      "word": 183944765,
+      "source": true,
+      "start": 8780632,
+      "end": 8787298,
+      "kind": "audio_icon_reference_proof",
+      "sha256": "2400a6938f35962290684a5000534cff6a3206801c4373304d46f8f77e1e60b7"
+    },
+    {
+      "site": 9280031,
+      "word": 183950274,
+      "source": true,
+      "start": 9274408,
+      "end": 9282437,
+      "kind": "music_pcm_reference_proof",
+      "sha256": "db5eaf009d38646081fd0a264e02d6ccae94cd4d8ea0bbd25ceed61cd5ea74ea"
+    },
+    {
+      "site": 9308678,
+      "word": 183951060,
+      "source": true,
+      "start": 9306632,
+      "end": 9309030,
+      "kind": "music_pcm_reference_proof",
+      "sha256": "606909e93e324ca328928ee8c11e3720a79a86c89a1507b7c03a5bdabe2ba0e6"
+    },
+    {
+      "site": 16425782,
+      "word": 183940609,
+      "source": true,
+      "start": 16408272,
+      "end": 16441266,
+      "kind": "recovery_lz_reference_proof",
+      "sha256": "8a0beb94628a33066cf55b0eaf35b6d8947f9fd622df917d79162640d7942854"
+    },
+    {
+      "site": 16459311,
+      "word": 183940612,
+      "source": true,
+      "start": 16441760,
+      "end": 16474827,
+      "kind": "recovery_lz_reference_proof",
+      "sha256": "858310e3d86fcca8b8088fb1df4145eb10d21d2a86a9d08b376a6dd39e6bd63e"
+    },
+    {
+      "site": 16882264,
+      "word": 183936664,
+      "source": true,
+      "start": 16882152,
+      "end": 16882408,
+      "kind": "retained_native_4bpp_sprite_pixels",
+      "sha256": "248dbe23c0155efed503c2f12c0ce0f7abf796d65d49b04fedd10d878f22debc"
+    },
+    {
+      "site": 19955295,
+      "word": 183950087,
+      "source": true,
+      "start": 19953548,
+      "end": 19955587,
+      "kind": "complete_original_LZ_data",
+      "sha256": "fab38e6def01d1c85a4e3b0d2ec4832fbf95c3a80e1cd3c946c30a66992a715d"
+    },
+    {
+      "site": 1238999,
+      "word": 217503779,
+      "source": true,
+      "start": 1238998,
+      "end": 1239004,
+      "kind": "complete_native_Thumb_register_instruction_and_BL",
+      "sha256": "cf21c709036afd98d2173991624a80ca2021391f20d9acc000c898ad7cd5b3ef"
+    },
+    {
+      "site": 1243431,
+      "word": 217502243,
+      "source": true,
+      "start": 1243430,
+      "end": 1243436,
+      "kind": "complete_native_Thumb_register_instruction_and_BL",
+      "sha256": "423753dfc5325e32a48ed421e5233809fc9a4c1f8c6669fa11b175bf2ecf4bed"
+    },
+    {
+      "site": 1300187,
+      "word": 217500232,
+      "source": true,
+      "start": 1300186,
+      "end": 1300192,
+      "kind": "complete_native_Thumb_register_instruction_and_BL",
+      "sha256": "a278c2ac86eed8b3e10ea1aa8bd51da3a241110d96ba13213f70b71f888c32db"
+    },
+    {
+      "site": 1301379,
+      "word": 217500440,
+      "source": true,
+      "start": 1301378,
+      "end": 1301384,
+      "kind": "complete_native_Thumb_register_instruction_and_BL",
+      "sha256": "c275d7de905c8f8a9e4d91bcdb8b9dd108fd9031d4c9f25a3cd5c0635c641393"
+    },
+    {
+      "site": 1353703,
+      "word": 217495587,
+      "source": true,
+      "start": 1353702,
+      "end": 1353708,
+      "kind": "complete_native_Thumb_register_instruction_and_BL",
+      "sha256": "e3b93531f9f1d518d28292a3dedebb9ce527d6c26e835def299f9cedb818a70b"
+    },
+    {
+      "site": 1496023,
+      "word": 217487651,
+      "source": true,
+      "start": 1496022,
+      "end": 1496028,
+      "kind": "complete_native_Thumb_register_instruction_and_BL",
+      "sha256": "55b47d95ca05a9643a56d1d82861423cf96fd36d04e1f1365d6f02b5c80997c3"
+    },
+    {
+      "site": 1505163,
+      "word": 217487393,
+      "source": true,
+      "start": 1505162,
+      "end": 1505168,
+      "kind": "complete_native_Thumb_register_instruction_and_BL",
+      "sha256": "7e230bfec486496b750cf0b253f17a72f1fb86aebf65760957e5e9934063ab09"
+    },
+    {
+      "site": 1618063,
+      "word": 217505606,
+      "source": true,
+      "start": 1618062,
+      "end": 1618068,
+      "kind": "complete_native_Thumb_register_instruction_and_BL",
+      "sha256": "5d0de6e4de6197155d939bd6393d09a07d67b02731ac973521fd263844d97ee0"
+    },
+    {
+      "site": 1818875,
+      "word": 217493025,
+      "source": true,
+      "start": 1818874,
+      "end": 1818880,
+      "kind": "complete_native_Thumb_register_instruction_and_BL",
+      "sha256": "ea11b1a7bb774d0fc5041ffc9a28895254e56bd51fd6a26058168a84897b5c01"
+    },
+    {
+      "site": 1922175,
+      "word": 217502492,
+      "source": true,
+      "start": 1922174,
+      "end": 1922180,
+      "kind": "complete_native_Thumb_register_instruction_and_BL",
+      "sha256": "0905616eeb7d570eea5483d6580313275cb1882d6e7e995635e6e569e356a0ce"
+    },
+    {
+      "site": 1933203,
+      "word": 217501985,
+      "source": true,
+      "start": 1933202,
+      "end": 1933208,
+      "kind": "complete_native_Thumb_register_instruction_and_BL",
+      "sha256": "ad32270242d216338fa1bfe22bffa96457a17df1bd5fe298e9b2764b59e2e861"
+    },
+    {
+      "site": 7056947,
+      "word": 217504986,
+      "source": true,
+      "start": 7055352,
+      "end": 7061140,
+      "kind": "music_pcm_reference_proof",
+      "sha256": "1c0882471981fc76edfcb6aebeb400503c9b3930373c59d33db9bd51d08c5850"
+    },
+    {
+      "site": 7112736,
+      "word": 217505282,
+      "source": true,
+      "start": 7112556,
+      "end": 7116169,
+      "kind": "music_pcm_reference_proof",
+      "sha256": "b0cc9089363267f4c9b0cfd5459807ffbd8fd2a1abc91d108d14e7bc514ce040"
+    },
+    {
+      "site": 7119611,
+      "word": 217497796,
+      "source": true,
+      "start": 7116188,
+      "end": 7120159,
+      "kind": "potential_music_pcm_reference_proof",
+      "sha256": "9e4a7e569fbd9378024d9e8386370924f412ebec85dd1cf9cdc0d588b6c4481b"
+    },
+    {
+      "site": 7362800,
+      "word": 217501862,
+      "source": true,
+      "start": 7352868,
+      "end": 7368136,
+      "kind": "music_pcm_reference_proof",
+      "sha256": "33aa691eb5827178bc6777bd712205e3a93a1359a6b932013207ef8dc8f239c7"
+    },
+    {
+      "site": 7382291,
+      "word": 217502625,
+      "source": true,
+      "start": 7376916,
+      "end": 7384688,
+      "kind": "music_pcm_reference_proof",
+      "sha256": "c3422c001f9781eabd2f8d746dc4b5692b071ec09f9311008473d0b67455acb4"
+    },
+    {
+      "site": 7469184,
+      "word": 217506252,
+      "source": true,
+      "start": 7467588,
+      "end": 7472603,
+      "kind": "music_pcm_reference_proof",
+      "sha256": "50435c580b06939b43089e858d9aef55368a6ade7b13df9faa6888924220c5b9"
+    },
+    {
+      "site": 7516373,
+      "word": 217503943,
+      "source": true,
+      "start": 7513568,
+      "end": 7523408,
+      "kind": "music_pcm_reference_proof",
+      "sha256": "7e81b268ca1de28abafacea96b30d47b75cafe94184d4dc5d0ad5128f759eea9"
+    },
+    {
+      "site": 7523367,
+      "word": 217504964,
+      "source": true,
+      "start": 7513568,
+      "end": 7523408,
+      "kind": "music_pcm_reference_proof",
+      "sha256": "7e81b268ca1de28abafacea96b30d47b75cafe94184d4dc5d0ad5128f759eea9"
+    },
+    {
+      "site": 7551602,
+      "word": 217505486,
+      "source": true,
+      "start": 7545548,
+      "end": 7553686,
+      "kind": "music_pcm_reference_proof",
+      "sha256": "9d805f6b59b6f7d38f77ec16edcb08382e3f6889eee6ec7b118b979f4bc48c95"
+    },
+    {
+      "site": 7603206,
+      "word": 217499314,
+      "source": true,
+      "start": 7597288,
+      "end": 7604244,
+      "kind": "music_pcm_reference_proof",
+      "sha256": "87d26f8b28b61121dde453ce40d477e37de22c8d2180dec56cf097274a2f9a68"
+    },
+    {
+      "site": 8213524,
+      "word": 217492418,
+      "source": true,
+      "start": 8210688,
+      "end": 8214450,
+      "kind": "audio_icon_reference_proof",
+      "sha256": "2cdc9c8031ec94d2a40a246cd597620064a8f81e5af1cec1823835d72f14fba1"
+    },
+    {
+      "site": 8308404,
+      "word": 217502447,
+      "source": true,
+      "start": 8308208,
+      "end": 8312333,
+      "kind": "audio_icon_reference_proof",
+      "sha256": "a692d6e6887b70b6c7213bd18099c257d6283e5513a957bbb79e98cfab235d0a"
+    },
+    {
+      "site": 8678975,
+      "word": 217502668,
+      "source": true,
+      "start": 8677888,
+      "end": 8687590,
+      "kind": "audio_icon_reference_proof",
+      "sha256": "15c68b6d14432ee8dd09bcefceda92f1b7ea5720e716c3e3273ff0fbe060a128"
+    },
+    {
+      "site": 8921981,
+      "word": 217492044,
+      "source": true,
+      "start": 8920828,
+      "end": 8926702,
+      "kind": "audio_icon_reference_proof",
+      "sha256": "88e77d665c310f01bd2f06eb180fa62b0fb8c0a5eb7a77e9447bb292709dccab"
+    },
+    {
+      "site": 8927010,
+      "word": 217496540,
+      "source": true,
+      "start": 8926748,
+      "end": 8929091,
+      "kind": "audio_icon_reference_proof",
+      "sha256": "f9fd3a1a6833d346fa65e777dc4603080ca7213281fd5ae8dd0ccd615348c7a9"
+    },
+    {
+      "site": 9049812,
+      "word": 217500515,
+      "source": true,
+      "start": 9049616,
+      "end": 9055424,
+      "kind": "audio_icon_reference_proof",
+      "sha256": "46f3eaf89b5bc9bc41b8268a250671c226d103fe8a53fe60b92907b77755b0fc"
+    },
+    {
+      "site": 9061981,
+      "word": 217505313,
+      "source": true,
+      "start": 9057924,
+      "end": 9062709,
+      "kind": "audio_icon_reference_proof",
+      "sha256": "c11e217436429986ef9db639db15cec8f25f39506b012169766ad2851d56bb71"
+    },
+    {
+      "site": 9202701,
+      "word": 217493554,
+      "source": true,
+      "start": 9196136,
+      "end": 9204485,
+      "kind": "audio_icon_reference_proof",
+      "sha256": "1709c85822a7f101ba3a98b07530d9a2e5a86e8ba6f57830c19610864e4d07f2"
+    },
+    {
+      "site": 9260496,
+      "word": 217506253,
+      "source": true,
+      "start": 9259560,
+      "end": 9267575,
+      "kind": "music_pcm_reference_proof",
+      "sha256": "2d8857e14abb240db4017ce8cd0972a500e5d9e592687d4fcb9ae64dff9d59b4"
+    },
+    {
+      "site": 9279136,
+      "word": 217503937,
+      "source": true,
+      "start": 9274408,
+      "end": 9282437,
+      "kind": "music_pcm_reference_proof",
+      "sha256": "db5eaf009d38646081fd0a264e02d6ccae94cd4d8ea0bbd25ceed61cd5ea74ea"
+    },
+    {
+      "site": 9342890,
+      "word": 217503665,
+      "source": true,
+      "start": 9341872,
+      "end": 9344624,
+      "kind": "music_pcm_reference_proof",
+      "sha256": "c5f140bfe94565ee0a21493f95159e3f1ea1dd9f465bf5b1e978e10ac1125585"
+    },
+    {
+      "site": 9349754,
+      "word": 217501598,
+      "source": true,
+      "start": 9348552,
+      "end": 9349935,
+      "kind": "music_pcm_reference_proof",
+      "sha256": "6cd15e780e866202d691cace822ad8a141a22360bac7ed11ae8195be79cc4cb5"
+    },
+    {
+      "site": 1222303,
+      "word": 150394400,
+      "source": true,
+      "start": 1222302,
+      "end": 1222308,
+      "kind": "complete_native_Thumb_register_instruction_and_BL",
+      "sha256": "7de4330410630fc5d21f216a849c0e8787b23581ad2c2e6c2ad8ae600cc6fe6f"
+    },
+    {
+      "site": 1277323,
+      "word": 150392905,
+      "source": true,
+      "start": 1277320,
+      "end": 1277402,
+      "kind": "native_dispatcher_reference_proof",
+      "sha256": "ab3c276dbef190817b47c00b101453799ad3e06f7ac54b429957a953a47b1a3a"
+    },
+    {
+      "site": 1322463,
+      "word": 150389795,
+      "source": true,
+      "start": 1322462,
+      "end": 1322468,
+      "kind": "complete_native_Thumb_register_instruction_and_BL",
+      "sha256": "19b043c3ec122bdf18a9574950fd1ed2b952d9992c0c1b4d5b1108ef6ae23cdb"
+    },
+    {
+      "site": 1393203,
+      "word": 150385187,
+      "source": true,
+      "start": 1393192,
+      "end": 1393262,
+      "kind": "native_dispatcher_reference_proof",
+      "sha256": "dd49c9afe6860bb89b2194d9626a6b1d8b75c11cad336c1bdaec79372faf876a"
+    },
+    {
+      "site": 1470003,
+      "word": 150379553,
+      "source": true,
+      "start": 1470002,
+      "end": 1470008,
+      "kind": "complete_native_Thumb_register_instruction_and_BL",
+      "sha256": "07e24191901f81ea8832fc716c89332fc78122fe6bbf0c255e1bf5c3d68735c8"
+    },
+    {
+      "site": 1828791,
+      "word": 150384640,
+      "source": true,
+      "start": 1828790,
+      "end": 1828796,
+      "kind": "alignment_padding_and_rooted_native_Thumb_BL",
+      "sha256": "e3ce7c144164ccd331ab2ce2f79dafe66bb84c750472c6a1877b7cb1875b47f5"
+    },
+    {
+      "site": 5297955,
+      "word": 150386952,
+      "source": true,
+      "start": 5297952,
+      "end": 5297960,
+      "kind": "word_crosses_native_callback_addresses",
+      "sha256": "325e338bfe321a9ecfcddb1d4d7321ada9f8b5b449bc4c1eae41eed63a1d25e9"
+    },
+    {
+      "site": 7198293,
+      "word": 150396109,
+      "source": true,
+      "start": 7196972,
+      "end": 7202492,
+      "kind": "music_pcm_reference_proof",
+      "sha256": "97d6fd5f30293be1afd0ee48d9c28c94005ff66c53bc74c6a10af12184e6e931"
+    },
+    {
+      "site": 7257029,
+      "word": 150385820,
+      "source": true,
+      "start": 7253264,
+      "end": 7267272,
+      "kind": "music_pcm_reference_proof",
+      "sha256": "34cb8108cb477d65f18796db2ba554b78528c8d82daa0eb67d74a0dff4ab8353"
+    },
+    {
+      "site": 7350091,
+      "word": 150397175,
+      "source": true,
+      "start": 7346720,
+      "end": 7352851,
+      "kind": "music_pcm_reference_proof",
+      "sha256": "b3d76c84ae1092f82380990dbfb40733a3c26c36f02e963ccf824f02706fb4fc"
+    },
+    {
+      "site": 7356965,
+      "word": 150393519,
+      "source": true,
+      "start": 7352868,
+      "end": 7368136,
+      "kind": "music_pcm_reference_proof",
+      "sha256": "33aa691eb5827178bc6777bd712205e3a93a1359a6b932013207ef8dc8f239c7"
+    },
+    {
+      "site": 7382381,
+      "word": 150394548,
+      "source": true,
+      "start": 7376916,
+      "end": 7384688,
+      "kind": "music_pcm_reference_proof",
+      "sha256": "c3422c001f9781eabd2f8d746dc4b5692b071ec09f9311008473d0b67455acb4"
+    },
+    {
+      "site": 7395587,
+      "word": 150391212,
+      "source": true,
+      "start": 7384708,
+      "end": 7396963,
+      "kind": "music_pcm_reference_proof",
+      "sha256": "0e7db6594d2c3e4d14d903255f36bb06460e591d69ac8e3aa3b42a592845c678"
+    },
+    {
+      "site": 7434547,
+      "word": 150392745,
+      "source": true,
+      "start": 7426120,
+      "end": 7436668,
+      "kind": "music_pcm_reference_proof",
+      "sha256": "6948747b2d29dbc2e19ec06a6e83bf137901e8f805bf355b1e7f9ad87ce3eef8"
+    },
+    {
+      "site": 7505686,
+      "word": 150396614,
+      "source": true,
+      "start": 7501372,
+      "end": 7508507,
+      "kind": "music_pcm_reference_proof",
+      "sha256": "2de4afab6f6652873d477c11ecf5235a0c147583de68673a2aaaacce9a8c7a29"
+    },
+    {
+      "site": 7607944,
+      "word": 150395598,
+      "source": true,
+      "start": 7606512,
+      "end": 7611566,
+      "kind": "music_pcm_reference_proof",
+      "sha256": "5d5989e2dc46498e2ffe2c2874a43f4cce8b9c44a0976af4d1add6dd1656105b"
+    },
+    {
+      "site": 8527144,
+      "word": 150395461,
+      "source": true,
+      "start": 8524704,
+      "end": 8530545,
+      "kind": "audio_icon_reference_proof",
+      "sha256": "c5353a31178386cbda07e20b6c5caa0b7147525ef01fd66e79857e660626e878"
+    },
+    {
+      "site": 8527898,
+      "word": 150396757,
+      "source": true,
+      "start": 8524704,
+      "end": 8530545,
+      "kind": "audio_icon_reference_proof",
+      "sha256": "c5353a31178386cbda07e20b6c5caa0b7147525ef01fd66e79857e660626e878"
+    },
+    {
+      "site": 8900812,
+      "word": 150381586,
+      "source": true,
+      "start": 8899692,
+      "end": 8904708,
+      "kind": "audio_icon_reference_proof",
+      "sha256": "84d0ef3cc89bfb6d1d00dffc7da90c73e3d9f5272643330e5736c18ed70ef9a2"
+    },
+    {
+      "site": 9260066,
+      "word": 150389193,
+      "source": true,
+      "start": 9259560,
+      "end": 9267575,
+      "kind": "music_pcm_reference_proof",
+      "sha256": "2d8857e14abb240db4017ce8cd0972a500e5d9e592687d4fcb9ae64dff9d59b4"
+    },
+    {
+      "site": 9281616,
+      "word": 150396617,
+      "source": true,
+      "start": 9274408,
+      "end": 9282437,
+      "kind": "music_pcm_reference_proof",
+      "sha256": "db5eaf009d38646081fd0a264e02d6ccae94cd4d8ea0bbd25ceed61cd5ea74ea"
+    },
+    {
+      "site": 9307449,
+      "word": 150395048,
+      "source": true,
+      "start": 9306632,
+      "end": 9309030,
+      "kind": "music_pcm_reference_proof",
+      "sha256": "606909e93e324ca328928ee8c11e3720a79a86c89a1507b7c03a5bdabe2ba0e6"
+    },
+    {
+      "site": 9310559,
+      "word": 150394306,
+      "source": true,
+      "start": 9309972,
+      "end": 9311924,
+      "kind": "music_pcm_reference_proof",
+      "sha256": "2f0c8dea72ff51f4f7d2642a09d5081035d5cda74458b74b94e4c4916396019c"
+    },
+    {
+      "site": 9401584,
+      "word": 150395598,
+      "source": true,
+      "start": 9400152,
+      "end": 9405206,
+      "kind": "complete_native_DirectSound_sample",
+      "sha256": "212f60b7f25f6cf9bcc6819471c25dfdce8f5d2956daa969e1b50c1a5cd89867"
+    },
+    {
+      "site": 10216166,
+      "word": 150386191,
+      "source": true,
+      "start": 10134820,
+      "end": 10225944,
+      "kind": "embedded_package_lz_reference_proof",
+      "sha256": "c66e4e0b5a735ab50163158b2a831a17552e692619a144324f138b02fcc849c8"
+    },
+    {
+      "site": 16171463,
+      "word": 150390373,
+      "source": true,
+      "start": 16160656,
+      "end": 16179664,
+      "kind": "contained_mapping_word_in_closed_suffix",
+      "sha256": "db6775db0027b893c9c93d131f882306d7b818a3703fdf2f0bf060134543c10d"
+    },
+    {
+      "site": 19257142,
+      "word": 150379599,
+      "source": true,
+      "start": 19255192,
+      "end": 19257272,
+      "kind": "rooted_original_battle_graphics",
+      "sha256": "19a4ba3e6ab9866c707319031f406ae6c099ba0d81b9024e01f8dea563b13300"
+    },
+    {
+      "site": 19473779,
+      "word": 150396415,
+      "source": true,
+      "start": 19472104,
+      "end": 19474523,
+      "kind": "rooted_original_battle_graphics",
+      "sha256": "e0bd81ae49ca28df316cfe0fec0d658f40d97b510a8f98e3abf64e1b85b6ce0b"
+    },
+    {
+      "site": 19699635,
+      "word": 150385500,
+      "source": true,
+      "start": 19698172,
+      "end": 19699900,
+      "kind": "rooted_original_battle_graphics",
+      "sha256": "32300a554e14cd2fb6155dc90ebc1e8faa3cb4a6d0e7280add77027e83d9c3d9"
+    },
+    {
+      "site": 20399336,
+      "word": 150390272,
+      "source": true,
+      "start": 20398912,
+      "end": 20399467,
+      "kind": "rooted_original_battle_graphics",
+      "sha256": "526f49b23c6c798b1c50dac75aa250bb10b87b4775d76a615bee0a06c5403876"
+    },
+    {
+      "site": 20764584,
+      "word": 150390272,
+      "source": true,
+      "start": 20764160,
+      "end": 20764715,
+      "kind": "complete_original_LZ_data",
+      "sha256": "526f49b23c6c798b1c50dac75aa250bb10b87b4775d76a615bee0a06c5403876"
+    },
+    {
+      "site": 549291,
+      "word": 183936259,
+      "source": false,
+      "start": 549288,
+      "end": 549296,
+      "kind": "word_crosses_native_instruction_or_distinct_literal_cells",
+      "sha256": "c39fcef7ffbfba8eeff12991590a0c54ee582bc3295d02d471539c8adda551b7"
+    },
+    {
+      "site": 718571,
+      "word": 183939328,
+      "source": false,
+      "start": 718568,
+      "end": 718576,
+      "kind": "word_crosses_native_instruction_or_distinct_literal_cells",
+      "sha256": "5607655901eca5d9fa570ad181098f95bd7af4152c0fd0e081c43609069b7660"
+    },
+    {
+      "site": 718603,
+      "word": 183939328,
+      "source": false,
+      "start": 718600,
+      "end": 718608,
+      "kind": "word_crosses_native_instruction_or_distinct_literal_cells",
+      "sha256": "5607655901eca5d9fa570ad181098f95bd7af4152c0fd0e081c43609069b7660"
+    },
+    {
+      "site": 1039331,
+      "word": 183948547,
+      "source": false,
+      "start": 1039328,
+      "end": 1039336,
+      "kind": "word_crosses_native_instruction_or_distinct_literal_cells",
+      "sha256": "3e0efabea0f9b704069f325617fa1ffa0ce7aee24b7652e0ca17ef22a9e2f490"
+    },
+    {
+      "site": 1245851,
+      "word": 183947296,
+      "source": false,
+      "start": 1245850,
+      "end": 1245856,
+      "kind": "complete_native_Thumb_register_instruction_and_BL",
+      "sha256": "b4c0eeb68cff80dc138a57a7c359b3cb6b3e4cd90ccdd683df1cfdef0d925db0"
+    },
+    {
+      "site": 1260471,
+      "word": 183947299,
+      "source": false,
+      "start": 1260470,
+      "end": 1260476,
+      "kind": "complete_native_Thumb_register_instruction_and_BL",
+      "sha256": "31472cc6e28bbfc53740e17978e663d396d3f1329e0c5563b55aed02802b2beb"
+    },
+    {
+      "site": 1311387,
+      "word": 183943200,
+      "source": false,
+      "start": 1311386,
+      "end": 1311392,
+      "kind": "complete_native_Thumb_register_instruction_and_BL",
+      "sha256": "2b9fae8ec9898740e2fe28f6bf69ad072579f65747ad39a855e9852fb905c74a"
+    },
+    {
+      "site": 1321115,
+      "word": 183942688,
+      "source": false,
+      "start": 1321114,
+      "end": 1321120,
+      "kind": "complete_native_Thumb_register_instruction_and_BL",
+      "sha256": "689735af3e4d5c0f91d2385116dd5e96f233323de4b7ab05568fa292fa211380"
+    },
+    {
+      "site": 1374767,
+      "word": 183940124,
+      "source": false,
+      "start": 1374756,
+      "end": 1374934,
+      "kind": "native_dispatcher_reference_proof",
+      "sha256": "c18dbeefb07e1d2615c451c2fad11e0966cdc378de7db6606f05943a3fac85be"
+    },
+    {
+      "site": 1375799,
+      "word": 183939616,
+      "source": false,
+      "start": 1375798,
+      "end": 1375804,
+      "kind": "complete_native_Thumb_register_instruction_and_BL",
+      "sha256": "0c21d5c331589d25a473e377e3b48f481d29ffef47876f6d0e5d94d73c90642e"
+    },
+    {
+      "site": 1423515,
+      "word": 183936288,
+      "source": false,
+      "start": 1423514,
+      "end": 1423520,
+      "kind": "complete_native_Thumb_register_instruction_and_BL",
+      "sha256": "4dd23a84321185391ef83e0afe32752d45dbcffa584b2d5ada406326a68c7951"
+    },
+    {
+      "site": 1428635,
+      "word": 183936032,
+      "source": false,
+      "start": 1428634,
+      "end": 1428640,
+      "kind": "complete_native_Thumb_register_instruction_and_BL",
+      "sha256": "5272db030a0bb5693b6542985f4d7f704b55aa25f4502a9cde8c10be02ec86cb"
+    },
+    {
+      "site": 1498479,
+      "word": 183944776,
+      "source": false,
+      "start": 1498478,
+      "end": 1498484,
+      "kind": "complete_native_Thumb_register_instruction_and_BL",
+      "sha256": "061e0ce3ae7c8daab573db59b6cb19fea26114a848644bf03e2a62e29efb80c8"
+    },
+    {
+      "site": 1501451,
+      "word": 183944476,
+      "source": false,
+      "start": 1501450,
+      "end": 1501456,
+      "kind": "complete_native_Thumb_register_instruction_and_BL",
+      "sha256": "268138ec12f90ca3afb0d3fc757f6bb89d80dcf7d7851d0552ebb15f9bcd0337"
+    },
+    {
+      "site": 1607247,
+      "word": 183951686,
+      "source": false,
+      "start": 1607246,
+      "end": 1607252,
+      "kind": "complete_native_Thumb_register_instruction_and_BL",
+      "sha256": "307e47e7deb29272a7717bcb342e4ca31178dfb0a3aeca8c669f44ccea22e5be"
+    },
+    {
+      "site": 1616127,
+      "word": 183951137,
+      "source": false,
+      "start": 1616126,
+      "end": 1616132,
+      "kind": "complete_native_Thumb_register_instruction_and_BL",
+      "sha256": "6ae810378f329b6e2703ed30dc7b87a881c6de802d09748d6e05eaa00df48e4c"
+    },
+    {
+      "site": 1634559,
+      "word": 183950114,
+      "source": false,
+      "start": 1634558,
+      "end": 1634564,
+      "kind": "complete_native_Thumb_register_instruction_and_BL",
+      "sha256": "d942fd045c84aaf8e04961cdf8756813d873cf865b835af71f8d0a5c2c20e36f"
+    },
+    {
+      "site": 1734911,
+      "word": 183943713,
+      "source": false,
+      "start": 1734910,
+      "end": 1734916,
+      "kind": "complete_native_Thumb_register_instruction_and_BL",
+      "sha256": "bcc91b5471b14de0bd7056e47f522f78d311f3d39b9cb8bdba78cc118809e4d1"
+    },
+    {
+      "site": 1738567,
+      "word": 183943964,
+      "source": false,
+      "start": 1738566,
+      "end": 1738572,
+      "kind": "complete_native_Thumb_register_instruction_and_BL",
+      "sha256": "f607acb29a1fca1dd75802c35c6f3619fc0345b2bea6b314a18bbc7f2dc0c93e"
+    },
+    {
+      "site": 1744019,
+      "word": 183943494,
+      "source": false,
+      "start": 1744018,
+      "end": 1744024,
+      "kind": "complete_native_Thumb_register_instruction_and_BL",
+      "sha256": "72b9be4ec9b67cbee9953f68d91ea8fbf843c1223161307c0ae598daa746ab35"
+    },
+    {
+      "site": 1777299,
+      "word": 183941148,
+      "source": false,
+      "start": 1777298,
+      "end": 1777304,
+      "kind": "complete_native_Thumb_register_instruction_and_BL",
+      "sha256": "1664d42e31ba8ce2d08d9bb3025de9070cdee326bba2d4fadff359192bedd2c1"
+    },
+    {
+      "site": 1862399,
+      "word": 183935777,
+      "source": false,
+      "start": 1862292,
+      "end": 1862512,
+      "kind": "native_dispatcher_reference_proof",
+      "sha256": "c283b6ae2bf30aec93fcc01935e64343314a5f84c9aafd68f230b6f80d82f1c7"
+    },
+    {
+      "site": 1941911,
+      "word": 183947036,
+      "source": false,
+      "start": 1941910,
+      "end": 1941916,
+      "kind": "complete_native_Thumb_register_instruction_and_BL",
+      "sha256": "17f5767811ee040d6cfd13b0c6e7c3f131104836c2c5e4a180926eb790ce5949"
+    },
+    {
+      "site": 3269969,
+      "word": 183951361,
+      "source": false,
+      "start": 3269965,
+      "end": 3269975,
+      "kind": "indexed_native_item_effect_scalar_fields",
+      "sha256": "b3577ea48417952daa103ad5a46452846785a306c2bc41950b0f39fedd4f0be8"
+    },
+    {
+      "site": 3269979,
+      "word": 183951362,
+      "source": false,
+      "start": 3269975,
+      "end": 3269985,
+      "kind": "indexed_native_item_effect_scalar_fields",
+      "sha256": "dc36b89b898a2cf690458e811c1eee9eea0f1e104faa5d588012480f9f38d53f"
+    },
+    {
+      "site": 3269989,
+      "word": 183951616,
+      "source": false,
+      "start": 3269985,
+      "end": 3269995,
+      "kind": "indexed_native_item_effect_scalar_fields",
+      "sha256": "19d04827f4bd9da70028dfaa53f88da0d2429f100330605b24ab481c11b55492"
+    },
+    {
+      "site": 7124595,
+      "word": 183951616,
+      "source": false,
+      "start": 7122404,
+      "end": 7124661,
+      "kind": "retained_DirectSound_sample_extent",
+      "sha256": "7c5f171def53836c8ef1bb94ad52fc13813755ec4f9c4851574a0cd7fd59f186"
+    },
+    {
+      "site": 7191298,
+      "word": 183949614,
+      "source": false,
+      "start": 7190808,
+      "end": 7196953,
+      "kind": "music_pcm_reference_proof",
+      "sha256": "b4f40b76fce853aef1e11b70440abed089eb5b6ffd237eb54f2e9767a1e2fe55"
+    },
+    {
+      "site": 7246302,
+      "word": 183949286,
+      "source": false,
+      "start": 7244276,
+      "end": 7253246,
+      "kind": "music_pcm_reference_proof",
+      "sha256": "b8121b0a162fa4f81ae13db0bee43f71913e5bc8084c640d5524af8da4d2796f"
+    },
+    {
+      "site": 7246742,
+      "word": 183950807,
+      "source": false,
+      "start": 7244276,
+      "end": 7253246,
+      "kind": "music_pcm_reference_proof",
+      "sha256": "b8121b0a162fa4f81ae13db0bee43f71913e5bc8084c640d5524af8da4d2796f"
+    },
+    {
+      "site": 7303989,
+      "word": 183949758,
+      "source": false,
+      "start": 7291220,
+      "end": 7319767,
+      "kind": "music_pcm_reference_proof",
+      "sha256": "bfc8b0f501a55ef5c3c95a44200594f0ddb1cdb1a7c90cb59a658f485ec24dce"
+    },
+    {
+      "site": 7308963,
+      "word": 183949761,
+      "source": false,
+      "start": 7291220,
+      "end": 7319767,
+      "kind": "music_pcm_reference_proof",
+      "sha256": "bfc8b0f501a55ef5c3c95a44200594f0ddb1cdb1a7c90cb59a658f485ec24dce"
+    },
+    {
+      "site": 7353331,
+      "word": 183946168,
+      "source": false,
+      "start": 7352868,
+      "end": 7368136,
+      "kind": "music_pcm_reference_proof",
+      "sha256": "33aa691eb5827178bc6777bd712205e3a93a1359a6b932013207ef8dc8f239c7"
+    },
+    {
+      "site": 7373857,
+      "word": 183950021,
+      "source": false,
+      "start": 7368156,
+      "end": 7376897,
+      "kind": "music_pcm_reference_proof",
+      "sha256": "4d37eae81684702d4181c32d416c4c420f1fea938ddfed12a5390c13d425c604"
+    },
+    {
+      "site": 7379581,
+      "word": 183949255,
+      "source": false,
+      "start": 7376916,
+      "end": 7384688,
+      "kind": "music_pcm_reference_proof",
+      "sha256": "c3422c001f9781eabd2f8d746dc4b5692b071ec09f9311008473d0b67455acb4"
+    },
+    {
+      "site": 7469875,
+      "word": 183951820,
+      "source": false,
+      "start": 7467588,
+      "end": 7472603,
+      "kind": "music_pcm_reference_proof",
+      "sha256": "50435c580b06939b43089e858d9aef55368a6ade7b13df9faa6888924220c5b9"
+    },
+    {
+      "site": 7470003,
+      "word": 183951563,
+      "source": false,
+      "start": 7467588,
+      "end": 7472603,
+      "kind": "music_pcm_reference_proof",
+      "sha256": "50435c580b06939b43089e858d9aef55368a6ade7b13df9faa6888924220c5b9"
+    },
+    {
+      "site": 7470131,
+      "word": 183951820,
+      "source": false,
+      "start": 7467588,
+      "end": 7472603,
+      "kind": "music_pcm_reference_proof",
+      "sha256": "50435c580b06939b43089e858d9aef55368a6ade7b13df9faa6888924220c5b9"
+    },
+    {
+      "site": 7470617,
+      "word": 183951565,
+      "source": false,
+      "start": 7467588,
+      "end": 7472603,
+      "kind": "music_pcm_reference_proof",
+      "sha256": "50435c580b06939b43089e858d9aef55368a6ade7b13df9faa6888924220c5b9"
+    },
+    {
+      "site": 7479389,
+      "word": 183951594,
+      "source": false,
+      "start": 7477948,
+      "end": 7480502,
+      "kind": "music_pcm_reference_proof",
+      "sha256": "a36b7a82686aa96cd08a6ae3a89dcac7049da9ca3b3e22d313fbd93e5f09d0a4"
+    },
+    {
+      "site": 7526044,
+      "word": 183951565,
+      "source": false,
+      "start": 7523428,
+      "end": 7528085,
+      "kind": "music_pcm_reference_proof",
+      "sha256": "4f5d7a4e45241639e416636410096e98f5f7b79d48613f5065e35ff20fb0f2a2"
+    },
+    {
+      "site": 7528464,
+      "word": 183950787,
+      "source": false,
+      "start": 7528104,
+      "end": 7532199,
+      "kind": "music_pcm_reference_proof",
+      "sha256": "46c1561103d5a4c3d529117856848b6c59ba9ed2a6530e03cc6599b2b03bb6c9"
+    },
+    {
+      "site": 7760494,
+      "word": 183944567,
+      "source": false,
+      "start": 7756404,
+      "end": 7762608,
+      "kind": "audio_icon_reference_proof",
+      "sha256": "18c8b388d5d24e8f79b27e4e6aede8779c8a4727d1b3c2328634fa133a81f4e7"
+    },
+    {
+      "site": 7940601,
+      "word": 183951102,
+      "source": false,
+      "start": 7935224,
+      "end": 7942319,
+      "kind": "audio_icon_reference_proof",
+      "sha256": "823cba4dbb9b3c827bd366d3e0503b066a32e8d8bb95ab69bf262770a211cf63"
+    },
+    {
+      "site": 7952061,
+      "word": 183950303,
+      "source": false,
+      "start": 7949852,
+      "end": 7954571,
+      "kind": "audio_icon_reference_proof",
+      "sha256": "b9f6fef41927f6629052474eb81ee860415b086b07aa1e6adb5be67fc1d20b7b"
+    },
+    {
+      "site": 8146364,
+      "word": 183941932,
+      "source": false,
+      "start": 8145112,
+      "end": 8150029,
+      "kind": "audio_icon_reference_proof",
+      "sha256": "1039787ab0e4446b2e17890600cd2fdee88aaf4f9a435a2f65211ffbcb70c18b"
+    },
+    {
+      "site": 8148575,
+      "word": 183947502,
+      "source": false,
+      "start": 8145112,
+      "end": 8150029,
+      "kind": "audio_icon_reference_proof",
+      "sha256": "1039787ab0e4446b2e17890600cd2fdee88aaf4f9a435a2f65211ffbcb70c18b"
+    },
+    {
+      "site": 8459403,
+      "word": 183943629,
+      "source": false,
+      "start": 8456732,
+      "end": 8460659,
+      "kind": "audio_icon_reference_proof",
+      "sha256": "13e2b6432deccb01ff55ba80384d58b34b6e56b8ade05e84c01e426bd6d9a26c"
+    },
+    {
+      "site": 8662012,
+      "word": 183936810,
+      "source": false,
+      "start": 8661816,
+      "end": 8666469,
+      "kind": "audio_icon_reference_proof",
+      "sha256": "8b0fdf23fe3035ecf041b63311cdf31d3b7a30dacf06297b6c47f321a412d7db"
+    },
+    {
+      "site": 8782313,
+      "word": 183944765,
+      "source": false,
+      "start": 8780632,
+      "end": 8787298,
+      "kind": "audio_icon_reference_proof",
+      "sha256": "2400a6938f35962290684a5000534cff6a3206801c4373304d46f8f77e1e60b7"
+    },
+    {
+      "site": 9280031,
+      "word": 183950274,
+      "source": false,
+      "start": 9274408,
+      "end": 9282437,
+      "kind": "music_pcm_reference_proof",
+      "sha256": "db5eaf009d38646081fd0a264e02d6ccae94cd4d8ea0bbd25ceed61cd5ea74ea"
+    },
+    {
+      "site": 9308678,
+      "word": 183951060,
+      "source": false,
+      "start": 9306632,
+      "end": 9309030,
+      "kind": "music_pcm_reference_proof",
+      "sha256": "606909e93e324ca328928ee8c11e3720a79a86c89a1507b7c03a5bdabe2ba0e6"
+    },
+    {
+      "site": 16425782,
+      "word": 183940609,
+      "source": false,
+      "start": 16408272,
+      "end": 16441266,
+      "kind": "recovery_lz_reference_proof",
+      "sha256": "8a0beb94628a33066cf55b0eaf35b6d8947f9fd622df917d79162640d7942854"
+    },
+    {
+      "site": 16459311,
+      "word": 183940612,
+      "source": false,
+      "start": 16441760,
+      "end": 16474827,
+      "kind": "recovery_lz_reference_proof",
+      "sha256": "858310e3d86fcca8b8088fb1df4145eb10d21d2a86a9d08b376a6dd39e6bd63e"
+    },
+    {
+      "site": 16882264,
+      "word": 183936664,
+      "source": false,
+      "start": 16882152,
+      "end": 16882408,
+      "kind": "retained_native_4bpp_sprite_pixels",
+      "sha256": "248dbe23c0155efed503c2f12c0ce0f7abf796d65d49b04fedd10d878f22debc"
+    },
+    {
+      "site": 19955295,
+      "word": 183950087,
+      "source": false,
+      "start": 19953548,
+      "end": 19955587,
+      "kind": "complete_original_LZ_data",
+      "sha256": "fab38e6def01d1c85a4e3b0d2ec4832fbf95c3a80e1cd3c946c30a66992a715d"
+    },
+    {
+      "site": 1238999,
+      "word": 217503779,
+      "source": false,
+      "start": 1238998,
+      "end": 1239004,
+      "kind": "complete_native_Thumb_register_instruction_and_BL",
+      "sha256": "cf21c709036afd98d2173991624a80ca2021391f20d9acc000c898ad7cd5b3ef"
+    },
+    {
+      "site": 1243431,
+      "word": 217502243,
+      "source": false,
+      "start": 1243430,
+      "end": 1243436,
+      "kind": "complete_native_Thumb_register_instruction_and_BL",
+      "sha256": "423753dfc5325e32a48ed421e5233809fc9a4c1f8c6669fa11b175bf2ecf4bed"
+    },
+    {
+      "site": 1300187,
+      "word": 217500232,
+      "source": false,
+      "start": 1300186,
+      "end": 1300192,
+      "kind": "complete_native_Thumb_register_instruction_and_BL",
+      "sha256": "a278c2ac86eed8b3e10ea1aa8bd51da3a241110d96ba13213f70b71f888c32db"
+    },
+    {
+      "site": 1301379,
+      "word": 217500440,
+      "source": false,
+      "start": 1301378,
+      "end": 1301384,
+      "kind": "complete_native_Thumb_register_instruction_and_BL",
+      "sha256": "c275d7de905c8f8a9e4d91bcdb8b9dd108fd9031d4c9f25a3cd5c0635c641393"
+    },
+    {
+      "site": 1353703,
+      "word": 217495587,
+      "source": false,
+      "start": 1353702,
+      "end": 1353708,
+      "kind": "complete_native_Thumb_register_instruction_and_BL",
+      "sha256": "e3b93531f9f1d518d28292a3dedebb9ce527d6c26e835def299f9cedb818a70b"
+    },
+    {
+      "site": 1496023,
+      "word": 217487651,
+      "source": false,
+      "start": 1496022,
+      "end": 1496028,
+      "kind": "complete_native_Thumb_register_instruction_and_BL",
+      "sha256": "55b47d95ca05a9643a56d1d82861423cf96fd36d04e1f1365d6f02b5c80997c3"
+    },
+    {
+      "site": 1505163,
+      "word": 217487393,
+      "source": false,
+      "start": 1505162,
+      "end": 1505168,
+      "kind": "complete_native_Thumb_register_instruction_and_BL",
+      "sha256": "7e230bfec486496b750cf0b253f17a72f1fb86aebf65760957e5e9934063ab09"
+    },
+    {
+      "site": 1618063,
+      "word": 217505606,
+      "source": false,
+      "start": 1618062,
+      "end": 1618068,
+      "kind": "complete_native_Thumb_register_instruction_and_BL",
+      "sha256": "5d0de6e4de6197155d939bd6393d09a07d67b02731ac973521fd263844d97ee0"
+    },
+    {
+      "site": 1818875,
+      "word": 217493025,
+      "source": false,
+      "start": 1818874,
+      "end": 1818880,
+      "kind": "complete_native_Thumb_register_instruction_and_BL",
+      "sha256": "ea11b1a7bb774d0fc5041ffc9a28895254e56bd51fd6a26058168a84897b5c01"
+    },
+    {
+      "site": 1922175,
+      "word": 217502492,
+      "source": false,
+      "start": 1922174,
+      "end": 1922180,
+      "kind": "complete_native_Thumb_register_instruction_and_BL",
+      "sha256": "0905616eeb7d570eea5483d6580313275cb1882d6e7e995635e6e569e356a0ce"
+    },
+    {
+      "site": 1933203,
+      "word": 217501985,
+      "source": false,
+      "start": 1933202,
+      "end": 1933208,
+      "kind": "complete_native_Thumb_register_instruction_and_BL",
+      "sha256": "ad32270242d216338fa1bfe22bffa96457a17df1bd5fe298e9b2764b59e2e861"
+    },
+    {
+      "site": 7056947,
+      "word": 217504986,
+      "source": false,
+      "start": 7055352,
+      "end": 7061140,
+      "kind": "music_pcm_reference_proof",
+      "sha256": "1c0882471981fc76edfcb6aebeb400503c9b3930373c59d33db9bd51d08c5850"
+    },
+    {
+      "site": 7119611,
+      "word": 217497796,
+      "source": false,
+      "start": 7116188,
+      "end": 7120159,
+      "kind": "potential_music_pcm_reference_proof",
+      "sha256": "9e4a7e569fbd9378024d9e8386370924f412ebec85dd1cf9cdc0d588b6c4481b"
+    },
+    {
+      "site": 7362800,
+      "word": 217501862,
+      "source": false,
+      "start": 7352868,
+      "end": 7368136,
+      "kind": "music_pcm_reference_proof",
+      "sha256": "33aa691eb5827178bc6777bd712205e3a93a1359a6b932013207ef8dc8f239c7"
+    },
+    {
+      "site": 7382291,
+      "word": 217502625,
+      "source": false,
+      "start": 7376916,
+      "end": 7384688,
+      "kind": "music_pcm_reference_proof",
+      "sha256": "c3422c001f9781eabd2f8d746dc4b5692b071ec09f9311008473d0b67455acb4"
+    },
+    {
+      "site": 7469184,
+      "word": 217506252,
+      "source": false,
+      "start": 7467588,
+      "end": 7472603,
+      "kind": "music_pcm_reference_proof",
+      "sha256": "50435c580b06939b43089e858d9aef55368a6ade7b13df9faa6888924220c5b9"
+    },
+    {
+      "site": 7516373,
+      "word": 217503943,
+      "source": false,
+      "start": 7513568,
+      "end": 7523408,
+      "kind": "music_pcm_reference_proof",
+      "sha256": "7e81b268ca1de28abafacea96b30d47b75cafe94184d4dc5d0ad5128f759eea9"
+    },
+    {
+      "site": 7523367,
+      "word": 217504964,
+      "source": false,
+      "start": 7513568,
+      "end": 7523408,
+      "kind": "music_pcm_reference_proof",
+      "sha256": "7e81b268ca1de28abafacea96b30d47b75cafe94184d4dc5d0ad5128f759eea9"
+    },
+    {
+      "site": 7551602,
+      "word": 217505486,
+      "source": false,
+      "start": 7545548,
+      "end": 7553686,
+      "kind": "music_pcm_reference_proof",
+      "sha256": "9d805f6b59b6f7d38f77ec16edcb08382e3f6889eee6ec7b118b979f4bc48c95"
+    },
+    {
+      "site": 7603206,
+      "word": 217499314,
+      "source": false,
+      "start": 7597288,
+      "end": 7604244,
+      "kind": "music_pcm_reference_proof",
+      "sha256": "87d26f8b28b61121dde453ce40d477e37de22c8d2180dec56cf097274a2f9a68"
+    },
+    {
+      "site": 8213524,
+      "word": 217492418,
+      "source": false,
+      "start": 8210688,
+      "end": 8214450,
+      "kind": "audio_icon_reference_proof",
+      "sha256": "2cdc9c8031ec94d2a40a246cd597620064a8f81e5af1cec1823835d72f14fba1"
+    },
+    {
+      "site": 8308404,
+      "word": 217502447,
+      "source": false,
+      "start": 8308208,
+      "end": 8312333,
+      "kind": "audio_icon_reference_proof",
+      "sha256": "a692d6e6887b70b6c7213bd18099c257d6283e5513a957bbb79e98cfab235d0a"
+    },
+    {
+      "site": 8678975,
+      "word": 217502668,
+      "source": false,
+      "start": 8677888,
+      "end": 8687590,
+      "kind": "audio_icon_reference_proof",
+      "sha256": "15c68b6d14432ee8dd09bcefceda92f1b7ea5720e716c3e3273ff0fbe060a128"
+    },
+    {
+      "site": 8921981,
+      "word": 217492044,
+      "source": false,
+      "start": 8920828,
+      "end": 8926702,
+      "kind": "audio_icon_reference_proof",
+      "sha256": "88e77d665c310f01bd2f06eb180fa62b0fb8c0a5eb7a77e9447bb292709dccab"
+    },
+    {
+      "site": 8927010,
+      "word": 217496540,
+      "source": false,
+      "start": 8926748,
+      "end": 8929091,
+      "kind": "audio_icon_reference_proof",
+      "sha256": "f9fd3a1a6833d346fa65e777dc4603080ca7213281fd5ae8dd0ccd615348c7a9"
+    },
+    {
+      "site": 9049812,
+      "word": 217500515,
+      "source": false,
+      "start": 9049616,
+      "end": 9055424,
+      "kind": "audio_icon_reference_proof",
+      "sha256": "46f3eaf89b5bc9bc41b8268a250671c226d103fe8a53fe60b92907b77755b0fc"
+    },
+    {
+      "site": 9061981,
+      "word": 217505313,
+      "source": false,
+      "start": 9057924,
+      "end": 9062709,
+      "kind": "audio_icon_reference_proof",
+      "sha256": "c11e217436429986ef9db639db15cec8f25f39506b012169766ad2851d56bb71"
+    },
+    {
+      "site": 9202701,
+      "word": 217493554,
+      "source": false,
+      "start": 9196136,
+      "end": 9204485,
+      "kind": "audio_icon_reference_proof",
+      "sha256": "1709c85822a7f101ba3a98b07530d9a2e5a86e8ba6f57830c19610864e4d07f2"
+    },
+    {
+      "site": 9260496,
+      "word": 217506253,
+      "source": false,
+      "start": 9259560,
+      "end": 9267575,
+      "kind": "music_pcm_reference_proof",
+      "sha256": "2d8857e14abb240db4017ce8cd0972a500e5d9e592687d4fcb9ae64dff9d59b4"
+    },
+    {
+      "site": 9279136,
+      "word": 217503937,
+      "source": false,
+      "start": 9274408,
+      "end": 9282437,
+      "kind": "music_pcm_reference_proof",
+      "sha256": "db5eaf009d38646081fd0a264e02d6ccae94cd4d8ea0bbd25ceed61cd5ea74ea"
+    },
+    {
+      "site": 9342890,
+      "word": 217503665,
+      "source": false,
+      "start": 9341872,
+      "end": 9344624,
+      "kind": "music_pcm_reference_proof",
+      "sha256": "c5f140bfe94565ee0a21493f95159e3f1ea1dd9f465bf5b1e978e10ac1125585"
+    },
+    {
+      "site": 9349754,
+      "word": 217501598,
+      "source": false,
+      "start": 9348552,
+      "end": 9349935,
+      "kind": "music_pcm_reference_proof",
+      "sha256": "6cd15e780e866202d691cace822ad8a141a22360bac7ed11ae8195be79cc4cb5"
+    },
+    {
+      "site": 1222303,
+      "word": 150394400,
+      "source": false,
+      "start": 1222302,
+      "end": 1222308,
+      "kind": "complete_native_Thumb_register_instruction_and_BL",
+      "sha256": "7de4330410630fc5d21f216a849c0e8787b23581ad2c2e6c2ad8ae600cc6fe6f"
+    },
+    {
+      "site": 1277323,
+      "word": 150392905,
+      "source": false,
+      "start": 1277320,
+      "end": 1277402,
+      "kind": "native_dispatcher_reference_proof",
+      "sha256": "ab3c276dbef190817b47c00b101453799ad3e06f7ac54b429957a953a47b1a3a"
+    },
+    {
+      "site": 1322463,
+      "word": 150389795,
+      "source": false,
+      "start": 1322462,
+      "end": 1322468,
+      "kind": "complete_native_Thumb_register_instruction_and_BL",
+      "sha256": "19b043c3ec122bdf18a9574950fd1ed2b952d9992c0c1b4d5b1108ef6ae23cdb"
+    },
+    {
+      "site": 1393203,
+      "word": 150385187,
+      "source": false,
+      "start": 1393192,
+      "end": 1393262,
+      "kind": "native_dispatcher_reference_proof",
+      "sha256": "dd49c9afe6860bb89b2194d9626a6b1d8b75c11cad336c1bdaec79372faf876a"
+    },
+    {
+      "site": 1470003,
+      "word": 150379553,
+      "source": false,
+      "start": 1470002,
+      "end": 1470008,
+      "kind": "complete_native_Thumb_register_instruction_and_BL",
+      "sha256": "07e24191901f81ea8832fc716c89332fc78122fe6bbf0c255e1bf5c3d68735c8"
+    },
+    {
+      "site": 1828791,
+      "word": 150384640,
+      "source": false,
+      "start": 1828790,
+      "end": 1828796,
+      "kind": "alignment_padding_and_rooted_native_Thumb_BL",
+      "sha256": "e3ce7c144164ccd331ab2ce2f79dafe66bb84c750472c6a1877b7cb1875b47f5"
+    },
+    {
+      "site": 5297955,
+      "word": 150386952,
+      "source": false,
+      "start": 5297952,
+      "end": 5297960,
+      "kind": "word_crosses_native_callback_addresses",
+      "sha256": "325e338bfe321a9ecfcddb1d4d7321ada9f8b5b449bc4c1eae41eed63a1d25e9"
+    },
+    {
+      "site": 7198293,
+      "word": 150396109,
+      "source": false,
+      "start": 7196972,
+      "end": 7202492,
+      "kind": "music_pcm_reference_proof",
+      "sha256": "97d6fd5f30293be1afd0ee48d9c28c94005ff66c53bc74c6a10af12184e6e931"
+    },
+    {
+      "site": 7257029,
+      "word": 150385820,
+      "source": false,
+      "start": 7253264,
+      "end": 7267272,
+      "kind": "music_pcm_reference_proof",
+      "sha256": "34cb8108cb477d65f18796db2ba554b78528c8d82daa0eb67d74a0dff4ab8353"
+    },
+    {
+      "site": 7350091,
+      "word": 150397175,
+      "source": false,
+      "start": 7346720,
+      "end": 7352851,
+      "kind": "music_pcm_reference_proof",
+      "sha256": "b3d76c84ae1092f82380990dbfb40733a3c26c36f02e963ccf824f02706fb4fc"
+    },
+    {
+      "site": 7356965,
+      "word": 150393519,
+      "source": false,
+      "start": 7352868,
+      "end": 7368136,
+      "kind": "music_pcm_reference_proof",
+      "sha256": "33aa691eb5827178bc6777bd712205e3a93a1359a6b932013207ef8dc8f239c7"
+    },
+    {
+      "site": 7382381,
+      "word": 150394548,
+      "source": false,
+      "start": 7376916,
+      "end": 7384688,
+      "kind": "music_pcm_reference_proof",
+      "sha256": "c3422c001f9781eabd2f8d746dc4b5692b071ec09f9311008473d0b67455acb4"
+    },
+    {
+      "site": 7395587,
+      "word": 150391212,
+      "source": false,
+      "start": 7384708,
+      "end": 7396963,
+      "kind": "music_pcm_reference_proof",
+      "sha256": "0e7db6594d2c3e4d14d903255f36bb06460e591d69ac8e3aa3b42a592845c678"
+    },
+    {
+      "site": 7434547,
+      "word": 150392745,
+      "source": false,
+      "start": 7426120,
+      "end": 7436668,
+      "kind": "music_pcm_reference_proof",
+      "sha256": "6948747b2d29dbc2e19ec06a6e83bf137901e8f805bf355b1e7f9ad87ce3eef8"
+    },
+    {
+      "site": 7505686,
+      "word": 150396614,
+      "source": false,
+      "start": 7501372,
+      "end": 7508507,
+      "kind": "music_pcm_reference_proof",
+      "sha256": "2de4afab6f6652873d477c11ecf5235a0c147583de68673a2aaaacce9a8c7a29"
+    },
+    {
+      "site": 7607944,
+      "word": 150395598,
+      "source": false,
+      "start": 7606512,
+      "end": 7611566,
+      "kind": "music_pcm_reference_proof",
+      "sha256": "5d5989e2dc46498e2ffe2c2874a43f4cce8b9c44a0976af4d1add6dd1656105b"
+    },
+    {
+      "site": 8527144,
+      "word": 150395461,
+      "source": false,
+      "start": 8524704,
+      "end": 8530545,
+      "kind": "audio_icon_reference_proof",
+      "sha256": "c5353a31178386cbda07e20b6c5caa0b7147525ef01fd66e79857e660626e878"
+    },
+    {
+      "site": 8527898,
+      "word": 150396757,
+      "source": false,
+      "start": 8524704,
+      "end": 8530545,
+      "kind": "audio_icon_reference_proof",
+      "sha256": "c5353a31178386cbda07e20b6c5caa0b7147525ef01fd66e79857e660626e878"
+    },
+    {
+      "site": 8900812,
+      "word": 150381586,
+      "source": false,
+      "start": 8899692,
+      "end": 8904708,
+      "kind": "audio_icon_reference_proof",
+      "sha256": "84d0ef3cc89bfb6d1d00dffc7da90c73e3d9f5272643330e5736c18ed70ef9a2"
+    },
+    {
+      "site": 9260066,
+      "word": 150389193,
+      "source": false,
+      "start": 9259560,
+      "end": 9267575,
+      "kind": "music_pcm_reference_proof",
+      "sha256": "2d8857e14abb240db4017ce8cd0972a500e5d9e592687d4fcb9ae64dff9d59b4"
+    },
+    {
+      "site": 9281616,
+      "word": 150396617,
+      "source": false,
+      "start": 9274408,
+      "end": 9282437,
+      "kind": "music_pcm_reference_proof",
+      "sha256": "db5eaf009d38646081fd0a264e02d6ccae94cd4d8ea0bbd25ceed61cd5ea74ea"
+    },
+    {
+      "site": 9307449,
+      "word": 150395048,
+      "source": false,
+      "start": 9306632,
+      "end": 9309030,
+      "kind": "music_pcm_reference_proof",
+      "sha256": "606909e93e324ca328928ee8c11e3720a79a86c89a1507b7c03a5bdabe2ba0e6"
+    },
+    {
+      "site": 9310559,
+      "word": 150394306,
+      "source": false,
+      "start": 9309972,
+      "end": 9311924,
+      "kind": "music_pcm_reference_proof",
+      "sha256": "2f0c8dea72ff51f4f7d2642a09d5081035d5cda74458b74b94e4c4916396019c"
+    },
+    {
+      "site": 9401584,
+      "word": 150395598,
+      "source": false,
+      "start": 9400152,
+      "end": 9405206,
+      "kind": "complete_native_DirectSound_sample",
+      "sha256": "212f60b7f25f6cf9bcc6819471c25dfdce8f5d2956daa969e1b50c1a5cd89867"
+    },
+    {
+      "site": 10216166,
+      "word": 150386191,
+      "source": false,
+      "start": 10134820,
+      "end": 10225944,
+      "kind": "embedded_package_lz_reference_proof",
+      "sha256": "c66e4e0b5a735ab50163158b2a831a17552e692619a144324f138b02fcc849c8"
+    },
+    {
+      "site": 16171463,
+      "word": 150390373,
+      "source": false,
+      "start": 16160656,
+      "end": 16179664,
+      "kind": "contained_mapping_word_in_closed_suffix",
+      "sha256": "db6775db0027b893c9c93d131f882306d7b818a3703fdf2f0bf060134543c10d"
+    },
+    {
+      "site": 19473779,
+      "word": 150396415,
+      "source": false,
+      "start": 19472104,
+      "end": 19474523,
+      "kind": "current_front_sprite_391",
+      "sha256": "e0bd81ae49ca28df316cfe0fec0d658f40d97b510a8f98e3abf64e1b85b6ce0b"
+    },
+    {
+      "site": 19699635,
+      "word": 150385500,
+      "source": false,
+      "start": 19698172,
+      "end": 19699900,
+      "kind": "current_front_sprite_508",
+      "sha256": "32300a554e14cd2fb6155dc90ebc1e8faa3cb4a6d0e7280add77027e83d9c3d9"
+    },
+    {
+      "site": 20399336,
+      "word": 150390272,
+      "source": false,
+      "start": 20398912,
+      "end": 20399467,
+      "kind": "current_front_sprite_714",
+      "sha256": "526f49b23c6c798b1c50dac75aa250bb10b87b4775d76a615bee0a06c5403876"
+    },
+    {
+      "site": 20764584,
+      "word": 150390272,
+      "source": false,
+      "start": 20764160,
+      "end": 20764715,
+      "kind": "complete_original_LZ_data",
+      "sha256": "526f49b23c6c798b1c50dac75aa250bb10b87b4775d76a615bee0a06c5403876"
+    }
+  ],
+  "dependencies": [
+    {
+      "start": 797448,
+      "end": 797452,
+      "sha256": "a5510f655e55af09de04860987163a6b3419f7774f5ae86cd454811d870320c8"
+    },
+    {
+      "start": 797700,
+      "end": 797736,
+      "sha256": "5e8cc5d7c66f650b7f600b203316a7eba6aec0520622d2a30333b5bdf492da36"
+    },
+    {
+      "start": 797770,
+      "end": 797776,
+      "sha256": "54546b76393264801f5e9025457b813b2d902c43c170b2bdf931497f13fd1693"
+    },
+    {
+      "start": 16714448,
+      "end": 16714512,
+      "sha256": "7e3a890249a4d0ce3d684ad76fe51588fa930ab0291c277ae996d25920b0c2a8"
+    },
+    {
+      "start": 16148608,
+      "end": 16160656,
+      "sha256": "adda2c4a924259682469940025ad75a7a385de92f89fb0cae199107c25a3af1f"
+    },
+    {
+      "start": 16179664,
+      "end": 16181133,
+      "sha256": "1947a56de542a961cfb30d0a6104ad118281f9e555ad204f2f5d1259abd0bf6b"
+    }
+  ]
+}

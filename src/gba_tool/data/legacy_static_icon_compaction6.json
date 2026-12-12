@@ -1,0 +1,575 @@
+{
+  "format": "ue56-legacy-icon-batch6-candidates-1",
+  "source_sha256": "54fcca2edaeb359867d7bd3fc5bd88687e84ea069488be1b0a011bb3eefae6cc",
+  "baseline_candidate_sha256": "c45d16d067b70825018c05df5cf545d942d9b86a7285d03b41305c7e35fbe8cd",
+  "baseline_project_sha256": "d4a0012659bf91deaa16dfa9c59de8145085265d26d8bd338f90c47aea60ffa6",
+  "source_icon_table": 15900704,
+  "baseline_icon_table": 24772608,
+  "animation_change": "Only original first icon frame is retained; second-frame animation is removed.",
+  "rows": [
+    {
+      "offset": 18036736,
+      "species": [
+        646
+      ],
+      "live_species": [
+        646
+      ],
+      "source_sha256": "b93535376fcb2450d661451a7284849281f3a9babdbf02da56407e49feaef707",
+      "packed_size": 260,
+      "packed_sha256": "a65c37066534399b14421e309f57f1c2e6d19cd638a1e677cf562f42dc52d3f0",
+      "first_frame_sha256": "0f744e55a8002c5dc7aba626ad8182d6c53646af97cd4f5211c5fe9088ce3a61"
+    },
+    {
+      "offset": 3311616,
+      "species": [
+        1183
+      ],
+      "live_species": [
+        1183
+      ],
+      "source_sha256": "8678ce316fe4564d6db105a15423dc21212245119d5aa2bcd895c35e395631c6",
+      "packed_size": 304,
+      "packed_sha256": "5aa703e056dd0ceae02a45220324ca114f5bcdf4e1867ffa4e4a739a51fce9a6",
+      "first_frame_sha256": "433bffa57d3089479c6838eacb6fb957977e3b3d428625c6180949777029c667"
+    },
+    {
+      "offset": 12548468,
+      "species": [
+        1047
+      ],
+      "live_species": [
+        1047
+      ],
+      "source_sha256": "4ad19cf5032bfef6eef1493a9c979175d67ae12f34bd37bd9b6c743a1acba3ea",
+      "packed_size": 328,
+      "packed_sha256": "e8d0954bf8760b490ae395071b4c665dc7f01933d32440d2092970e54f1c4858",
+      "first_frame_sha256": "dcc22f0e28f816ad28be929039f970273fd528d22c35835baa499049272f0ae0"
+    },
+    {
+      "offset": 18135040,
+      "species": [
+        742
+      ],
+      "live_species": [
+        742
+      ],
+      "source_sha256": "a14f46c7803aa041d5356e02a38e83b70b220fa23aca833d7ffdcc83996e2590",
+      "packed_size": 340,
+      "packed_sha256": "498026276f7fee49294737e708e54984af1e216897329de037f62d7182835f32",
+      "first_frame_sha256": "24a4c737514f5f6a50fdb3736cd826a46eaa481ffc4e3cbd517f47aa11cde7cf"
+    },
+    {
+      "offset": 12538188,
+      "species": [
+        1037
+      ],
+      "live_species": [
+        1037
+      ],
+      "source_sha256": "f1d86a27608c2fbe3c58ebb6a276717d5724204bca7e16e06b260bfc44c4dfed",
+      "packed_size": 356,
+      "packed_sha256": "00ac446a2ad5d7556cb7a1c39ad8c35312db7ec79a58feec5970b7293d5a3212",
+      "first_frame_sha256": "26121ce61af48621e98ed168fa028f9184b22367e50fc4892dad686817c0e2c5"
+    }
+  ],
+  "extra_data": [
+    {
+      "start": 7396980,
+      "end": 7408308,
+      "sha256": "2b8d05dcf9e80aadb564d14e81ca4324ffab8839ccdb1e8d617a67ef4758f4c2"
+    },
+    {
+      "start": 8460700,
+      "end": 8464957,
+      "sha256": "b1cc0d1931118dc37907ec9568ed35717b0cffe557f7fa079613c41f68ebee3c"
+    },
+    {
+      "start": 8839068,
+      "end": 8841147,
+      "sha256": "a48ec774131b775c695a004a7cb775267b2d96b46ff3beca0f5676f9b6429622"
+    },
+    {
+      "start": 9267592,
+      "end": 9274390,
+      "sha256": "9d9b80bcbbda84ed1e1ea8ac343e25e60d135b482fd7272e069bdb85f7a5ea2a"
+    },
+    {
+      "start": 13596048,
+      "end": 13603667,
+      "sha256": "3300b74beb7d409da97fdc7cefbc0c6480ae8bb4a245899d2e91388284f767e4"
+    },
+    {
+      "start": 13695260,
+      "end": 13702065,
+      "sha256": "a6b2db2b63271ca4a5ea4d45e2dfe20186ec31124b15c292363139d764e1ed04"
+    },
+    {
+      "start": 14041568,
+      "end": 14042594,
+      "sha256": "72e44a5ab16dd757ff0d1a5e1e16121131a444637e6e8c119d70510f08f60680"
+    },
+    {
+      "start": 18394408,
+      "end": 18395659,
+      "sha256": "ad8f490365f52d52d62f0f8db734d1f6816a672eda3324b6983306e715b83703"
+    },
+    {
+      "start": 18429668,
+      "end": 18430675,
+      "sha256": "e0040a4c3f2b489fd9d0b8fe5ed9570de8ce163a0e7c9be427895cb54abaae67"
+    },
+    {
+      "start": 22638872,
+      "end": 22640261,
+      "sha256": "e2a53470230eb9b0a63d1ad1a64b1c425ede8865341e726bd2cbe822c2645b1c"
+    },
+    {
+      "start": 23127352,
+      "end": 23128274,
+      "sha256": "34ff7c39a88d32e11806afd10216fbc8de19b01a3cfc45835ee165bde017b2a0"
+    }
+  ],
+  "current_extra_data": [],
+  "exact_words": [],
+  "recovered_bytes": 3532,
+  "raw_owner_bytes": 5120,
+  "packed_bytes": 1588,
+  "full_audit_path": "artifacts\\legacy-icon-compaction5-audit.json",
+  "full_audit_sha256": "429fce45a9e7e255a2fb752ef3d9e225cd8c49a689532e348da2761e30137281",
+  "source_current_incoming": [
+    {
+      "state": "source",
+      "site": 14042161,
+      "value": 146766500,
+      "target_owner": 12548468,
+      "classification": "proved_complete_nonpointer_span",
+      "span": [
+        14041568,
+        14042594
+      ]
+    },
+    {
+      "state": "source",
+      "site": 15904852,
+      "value": 146755916,
+      "target_owner": 12538188,
+      "classification": "exact_native_source_table_cell"
+    },
+    {
+      "state": "source",
+      "site": 15904892,
+      "value": 146766196,
+      "target_owner": 12548468,
+      "classification": "exact_native_source_table_cell"
+    },
+    {
+      "state": "source",
+      "site": 15905436,
+      "value": 137529344,
+      "target_owner": 3311616,
+      "classification": "exact_native_source_table_cell"
+    },
+    {
+      "state": "source",
+      "site": 18394843,
+      "value": 137529480,
+      "target_owner": 3311616,
+      "classification": "proved_complete_nonpointer_span",
+      "span": [
+        18394408,
+        18395659
+      ]
+    },
+    {
+      "state": "source",
+      "site": 18430196,
+      "value": 146756497,
+      "target_owner": 12538188,
+      "classification": "proved_complete_nonpointer_span",
+      "span": [
+        18429668,
+        18430675
+      ]
+    },
+    {
+      "state": "source",
+      "site": 19441153,
+      "value": 146756673,
+      "target_owner": 12538188,
+      "classification": "proved_complete_nonpointer_span",
+      "span": [
+        19440104,
+        19441536
+      ]
+    },
+    {
+      "state": "source",
+      "site": 22556917,
+      "value": 146756104,
+      "target_owner": 12538188,
+      "classification": "proved_complete_nonpointer_span",
+      "span": [
+        22556560,
+        22557600
+      ]
+    },
+    {
+      "state": "source",
+      "site": 13603575,
+      "value": 152254498,
+      "target_owner": 18036736,
+      "classification": "proved_complete_nonpointer_span",
+      "span": [
+        13596048,
+        13603667
+      ]
+    },
+    {
+      "state": "source",
+      "site": 15903288,
+      "value": 152254464,
+      "target_owner": 18036736,
+      "classification": "exact_native_source_table_cell"
+    },
+    {
+      "state": "source",
+      "site": 15903672,
+      "value": 152352768,
+      "target_owner": 18135040,
+      "classification": "exact_native_source_table_cell"
+    },
+    {
+      "state": "source",
+      "site": 21847013,
+      "value": 180310867,
+      "target_owner": 12538188,
+      "classification": "proved_complete_nonpointer_span",
+      "span": [
+        21847008,
+        21847048
+      ]
+    },
+    {
+      "state": "source",
+      "site": 8461160,
+      "value": 185809886,
+      "target_owner": 18036736,
+      "classification": "proved_complete_nonpointer_span",
+      "span": [
+        8460700,
+        8464957
+      ]
+    },
+    {
+      "state": "source",
+      "site": 8840460,
+      "value": 185907792,
+      "target_owner": 18135040,
+      "classification": "proved_complete_nonpointer_span",
+      "span": [
+        8839068,
+        8841147
+      ]
+    },
+    {
+      "state": "source",
+      "site": 9269114,
+      "value": 185808978,
+      "target_owner": 18036736,
+      "classification": "proved_complete_nonpointer_span",
+      "span": [
+        9267592,
+        9274390
+      ]
+    },
+    {
+      "state": "source",
+      "site": 13699471,
+      "value": 185907200,
+      "target_owner": 18135040,
+      "classification": "proved_complete_nonpointer_span",
+      "span": [
+        13695260,
+        13702065
+      ]
+    },
+    {
+      "state": "source",
+      "site": 19692000,
+      "value": 185809676,
+      "target_owner": 18036736,
+      "classification": "proved_complete_nonpointer_span",
+      "span": [
+        19689880,
+        19692313
+      ]
+    },
+    {
+      "state": "source",
+      "site": 22640197,
+      "value": 185908000,
+      "target_owner": 18135040,
+      "classification": "proved_complete_nonpointer_span",
+      "span": [
+        22638872,
+        22640261
+      ]
+    },
+    {
+      "state": "source",
+      "site": 23127883,
+      "value": 185809156,
+      "target_owner": 18036736,
+      "classification": "proved_complete_nonpointer_span",
+      "span": [
+        23127352,
+        23128274
+      ]
+    },
+    {
+      "state": "source",
+      "site": 7404750,
+      "value": 219363387,
+      "target_owner": 18036736,
+      "classification": "proved_complete_nonpointer_span",
+      "span": [
+        7396980,
+        7408308
+      ]
+    },
+    {
+      "state": "current",
+      "site": 14042161,
+      "value": 146766500,
+      "target_owner": 12548468,
+      "classification": "proved_complete_nonpointer_span",
+      "span": [
+        14041568,
+        14042594
+      ]
+    },
+    {
+      "state": "current",
+      "site": 18394843,
+      "value": 137529480,
+      "target_owner": 3311616,
+      "classification": "proved_complete_nonpointer_span",
+      "span": [
+        18394408,
+        18395659
+      ]
+    },
+    {
+      "state": "current",
+      "site": 18430196,
+      "value": 146756497,
+      "target_owner": 12538188,
+      "classification": "proved_complete_nonpointer_span",
+      "span": [
+        18429668,
+        18430675
+      ]
+    },
+    {
+      "state": "current",
+      "site": 19441153,
+      "value": 146756673,
+      "target_owner": 12538188,
+      "classification": "proved_complete_nonpointer_span",
+      "span": [
+        19440104,
+        19441536
+      ]
+    },
+    {
+      "state": "current",
+      "site": 22556917,
+      "value": 146756104,
+      "target_owner": 12538188,
+      "classification": "proved_complete_nonpointer_span",
+      "span": [
+        22556560,
+        22557600
+      ]
+    },
+    {
+      "state": "current",
+      "site": 24776756,
+      "value": 146755916,
+      "target_owner": 12538188,
+      "classification": "exact_current_table_cell"
+    },
+    {
+      "state": "current",
+      "site": 24776796,
+      "value": 146766196,
+      "target_owner": 12548468,
+      "classification": "exact_current_table_cell"
+    },
+    {
+      "state": "current",
+      "site": 24777340,
+      "value": 137529344,
+      "target_owner": 3311616,
+      "classification": "exact_current_table_cell"
+    },
+    {
+      "state": "current",
+      "site": 13603575,
+      "value": 152254498,
+      "target_owner": 18036736,
+      "classification": "proved_complete_nonpointer_span",
+      "span": [
+        13596048,
+        13603667
+      ]
+    },
+    {
+      "state": "current",
+      "site": 24775192,
+      "value": 152254464,
+      "target_owner": 18036736,
+      "classification": "exact_current_table_cell"
+    },
+    {
+      "state": "current",
+      "site": 24775576,
+      "value": 152352768,
+      "target_owner": 18135040,
+      "classification": "exact_current_table_cell"
+    },
+    {
+      "state": "current",
+      "site": 21847013,
+      "value": 180310867,
+      "target_owner": 12538188,
+      "classification": "proved_complete_nonpointer_span",
+      "span": [
+        21847008,
+        21847048
+      ]
+    },
+    {
+      "state": "current",
+      "site": 23239860,
+      "value": 171084553,
+      "target_owner": 3311616,
+      "classification": "proved_complete_nonpointer_span",
+      "span": [
+        23238204,
+        23240134
+      ]
+    },
+    {
+      "state": "current",
+      "site": 8461160,
+      "value": 185809886,
+      "target_owner": 18036736,
+      "classification": "proved_complete_nonpointer_span",
+      "span": [
+        8460700,
+        8464957
+      ]
+    },
+    {
+      "state": "current",
+      "site": 8840460,
+      "value": 185907792,
+      "target_owner": 18135040,
+      "classification": "proved_complete_nonpointer_span",
+      "span": [
+        8839068,
+        8841147
+      ]
+    },
+    {
+      "state": "current",
+      "site": 9269114,
+      "value": 185808978,
+      "target_owner": 18036736,
+      "classification": "proved_complete_nonpointer_span",
+      "span": [
+        9267592,
+        9274390
+      ]
+    },
+    {
+      "state": "current",
+      "site": 13699471,
+      "value": 185907200,
+      "target_owner": 18135040,
+      "classification": "proved_complete_nonpointer_span",
+      "span": [
+        13695260,
+        13702065
+      ]
+    },
+    {
+      "state": "current",
+      "site": 22640197,
+      "value": 185908000,
+      "target_owner": 18135040,
+      "classification": "proved_complete_nonpointer_span",
+      "span": [
+        22638872,
+        22640261
+      ]
+    },
+    {
+      "state": "current",
+      "site": 23127883,
+      "value": 185809156,
+      "target_owner": 18036736,
+      "classification": "proved_complete_nonpointer_span",
+      "span": [
+        23127352,
+        23128274
+      ]
+    },
+    {
+      "state": "current",
+      "site": 7404750,
+      "value": 219363387,
+      "target_owner": 18036736,
+      "classification": "proved_complete_nonpointer_span",
+      "span": [
+        7396980,
+        7408308
+      ]
+    }
+  ],
+  "excluded_batch5_manifest_sha256": "8a6c785f0a4c609ffbfd3d4dc4737d17f582b3d6c2b341995322fef9568eb1e0",
+  "native_ui_execution_proof": "artifacts\\legacy-icon-ui-lz-proof6.json",
+  "native_ui_execution_proof_sha256": "904b287a18ded49a01694da4e058dac8edf8c402bdcbbb2c93e011f354c544b1",
+  "ui_complete_streams_needed": [
+    {
+      "start": 14041568,
+      "end": 14042594,
+      "sha256": "72e44a5ab16dd757ff0d1a5e1e16121131a444637e6e8c119d70510f08f60680"
+    },
+    {
+      "start": 18394408,
+      "end": 18395659,
+      "sha256": "ad8f490365f52d52d62f0f8db734d1f6816a672eda3324b6983306e715b83703"
+    },
+    {
+      "start": 18429668,
+      "end": 18430675,
+      "sha256": "e0040a4c3f2b489fd9d0b8fe5ed9570de8ce163a0e7c9be427895cb54abaae67"
+    },
+    {
+      "start": 22638872,
+      "end": 22640261,
+      "sha256": "e2a53470230eb9b0a63d1ad1a64b1c425ede8865341e726bd2cbe822c2645b1c"
+    },
+    {
+      "start": 23127352,
+      "end": 23128274,
+      "sha256": "34ff7c39a88d32e11806afd10216fbc8de19b01a3cfc45835ee165bde017b2a0"
+    }
+  ],
+  "current_preflight_required": true,
+  "production_ready": false,
+  "scope": "Exactly five additional complete native raw1024 owners, all source/current six-mirror references closed on frozen next23. Fixed native UI93 selected-ID proof supplies only exact consumed complete LZ payloads. Production must rerun current full closure, placement, native icon pixels and undo before installing next24. No new gap/source authorization; all original first512 pixels preserved."
+}

@@ -1,0 +1,78 @@
+{
+  "format": "native-frame-padding-extension-1",
+  "source_sha256": "54fcca2edaeb359867d7bd3fc5bd88687e84ea069488be1b0a011bb3eefae6cc",
+  "verified_working_sha256": "b29a1957575239d4969cab6e53c426abbf1dfe69106f6705ff6c6ddcb1f0b37d",
+  "range": [
+    16072220,
+    16072708
+  ],
+  "retained_source_sha256": "3832cbd77b14dad756b4023ff2d1c056c45c5402bb2682353f45de66cb5278a7",
+  "references": [
+    {
+      "site": 20257079,
+      "word": 150290431,
+      "source": true,
+      "start": 20256832,
+      "end": 20257380,
+      "kind": "complete_rooted_LZ_stream",
+      "sha256": "1a4e921c41c3da73dd9e0c2a395dbd0a76da2dc611b0311f0685e3a2dd31907a"
+    },
+    {
+      "site": 20506359,
+      "word": 150290431,
+      "source": true,
+      "start": 20506112,
+      "end": 20506660,
+      "kind": "exact_copy_of_complete_rooted_LZ_stream",
+      "sha256": "1a4e921c41c3da73dd9e0c2a395dbd0a76da2dc611b0311f0685e3a2dd31907a"
+    },
+    {
+      "site": 21428718,
+      "word": 217398854,
+      "source": true,
+      "start": 21427712,
+      "end": 21429185,
+      "kind": "complete_rooted_LZ_stream",
+      "sha256": "94aaf3342a3f399d476e91bee4996a36842152c01b2c18261a4c99bad3c072c4"
+    },
+    {
+      "site": 20257079,
+      "word": 150290431,
+      "source": false,
+      "start": 20256832,
+      "end": 20257380,
+      "kind": "complete_rooted_LZ_stream",
+      "sha256": "1a4e921c41c3da73dd9e0c2a395dbd0a76da2dc611b0311f0685e3a2dd31907a"
+    },
+    {
+      "site": 20506359,
+      "word": 150290431,
+      "source": false,
+      "start": 20506112,
+      "end": 20506660,
+      "kind": "exact_copy_of_complete_rooted_LZ_stream",
+      "sha256": "1a4e921c41c3da73dd9e0c2a395dbd0a76da2dc611b0311f0685e3a2dd31907a"
+    },
+    {
+      "site": 21428718,
+      "word": 217398854,
+      "source": false,
+      "start": 21427712,
+      "end": 21429185,
+      "kind": "complete_rooted_LZ_stream",
+      "sha256": "94aaf3342a3f399d476e91bee4996a36842152c01b2c18261a4c99bad3c072c4"
+    }
+  ],
+  "dependencies": [
+    {
+      "start": 16072212,
+      "end": 16072220,
+      "sha256": "12a3ae445661ce5dee78d0650d33362dec29c4f82af05e7e57fb595bbbacf0ca"
+    },
+    {
+      "start": 16072708,
+      "end": 16072716,
+      "sha256": "12a3ae445661ce5dee78d0650d33362dec29c4f82af05e7e57fb595bbbacf0ca"
+    }
+  ]
+}

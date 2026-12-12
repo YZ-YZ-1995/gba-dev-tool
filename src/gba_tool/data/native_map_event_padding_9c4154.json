@@ -1,0 +1,117 @@
+{
+  "format": "native-map-event-padding-1",
+  "source_sha256": "54fcca2edaeb359867d7bd3fc5bd88687e84ea069488be1b0a011bb3eefae6cc",
+  "verified_working_sha256": "42a4653949209b0d09ff89e254e850da470dceb40bfc0f69405522feb11300d3",
+  "range": [
+    10240340,
+    10241700
+  ],
+  "padding": [
+    10233412,
+    10241728
+  ],
+  "retained_source_sha256": "e5fa86d863f367b89108b44b23ea6b051f772ee32636442cc4dc9f5de35c44d7",
+  "references": [],
+  "dependencies": [
+    {
+      "start": 542864,
+      "end": 542992,
+      "sha256": "2a68bf1c1a49c8e43da03a08ccc706abcb67520c0313bf3834cf6665a27b0a50",
+      "source_sha256": "2a68bf1c1a49c8e43da03a08ccc706abcb67520c0313bf3834cf6665a27b0a50"
+    },
+    {
+      "start": 543580,
+      "end": 543704,
+      "sha256": "cde586887f6cec1fad99b2a6dc7ec6f256a06d6a300b55735d1fdb09231e43e6",
+      "source_sha256": "cde586887f6cec1fad99b2a6dc7ec6f256a06d6a300b55735d1fdb09231e43e6"
+    },
+    {
+      "start": 643076,
+      "end": 643148,
+      "sha256": "bf9f0bc5ba13085af1ecd3266214a699fb10dd6b45663999571c63326114ab53",
+      "source_sha256": "bf9f0bc5ba13085af1ecd3266214a699fb10dd6b45663999571c63326114ab53"
+    },
+    {
+      "start": 643212,
+      "end": 643316,
+      "sha256": "a2831bbfd361d9d5c14cf5c86daa03b9eed385de60db0bf96ede42044c51d7aa",
+      "source_sha256": "a2831bbfd361d9d5c14cf5c86daa03b9eed385de60db0bf96ede42044c51d7aa"
+    },
+    {
+      "start": 643356,
+      "end": 643436,
+      "sha256": "4b4073d59e6310afe776afa45c21a9a4b140ccc98df515802bb1f66d20788753",
+      "source_sha256": "4b4073d59e6310afe776afa45c21a9a4b140ccc98df515802bb1f66d20788753"
+    },
+    {
+      "start": 4733652,
+      "end": 4733656,
+      "sha256": "04e04e1b9c2d4145d84125fba8c78688e7d95999ff35f570a99e927cb6c87606",
+      "source_sha256": "04e04e1b9c2d4145d84125fba8c78688e7d95999ff35f570a99e927cb6c87606"
+    },
+    {
+      "start": 4733960,
+      "end": 4733964,
+      "sha256": "360e124d5f03dae2ff4bdcc123112223c8c167b92c80d37053015d9ecfd71da8",
+      "source_sha256": "360e124d5f03dae2ff4bdcc123112223c8c167b92c80d37053015d9ecfd71da8"
+    },
+    {
+      "start": 4743304,
+      "end": 4743308,
+      "sha256": "06b79806fcb4834c888b2efc1a9bc4cfe4814df8122cc817b1c23f773b0cc62b",
+      "source_sha256": "06b79806fcb4834c888b2efc1a9bc4cfe4814df8122cc817b1c23f773b0cc62b"
+    },
+    {
+      "start": 4743348,
+      "end": 4743352,
+      "sha256": "2e357cdcc541267efc64858da67a43b70357378ca2688b97a067e769bc136a47",
+      "source_sha256": "2e357cdcc541267efc64858da67a43b70357378ca2688b97a067e769bc136a47"
+    },
+    {
+      "start": 10231876,
+      "end": 10233412,
+      "sha256": "37eac2ea159bc6498d547b89a288b7edf5601f40a87bb1c7ba5b62f676be775d",
+      "source_sha256": "90b8c52554a85d17bb9b1a2e4bf7cc7676d18e60e739e01de8e4e76a9af5b62b"
+    },
+    {
+      "start": 10240332,
+      "end": 10240340,
+      "sha256": "af5570f5a1810b7af78caf4bc70a660f0df51e42baf91d4de5b2328de0e83dfc",
+      "source_sha256": "af5570f5a1810b7af78caf4bc70a660f0df51e42baf91d4de5b2328de0e83dfc"
+    },
+    {
+      "start": 10241700,
+      "end": 10241708,
+      "sha256": "af5570f5a1810b7af78caf4bc70a660f0df51e42baf91d4de5b2328de0e83dfc",
+      "source_sha256": "af5570f5a1810b7af78caf4bc70a660f0df51e42baf91d4de5b2328de0e83dfc"
+    },
+    {
+      "start": 10258348,
+      "end": 10259884,
+      "sha256": "fbc1a9e603602fcde8a69810286540cc6a8a52ab58acb5d67622a3c17ac1b761",
+      "source_sha256": "5507ce65b8014294eb41dc797eae26a4c40161ab5c3b3a570baeaf8e3f0fa981"
+    },
+    {
+      "start": 10831572,
+      "end": 10831576,
+      "sha256": "99174a6c237efbad20ad00e88eceff5c5c6465aa91fdb5331c98ace3c4e3f899",
+      "source_sha256": "99174a6c237efbad20ad00e88eceff5c5c6465aa91fdb5331c98ace3c4e3f899"
+    },
+    {
+      "start": 10831576,
+      "end": 10831580,
+      "sha256": "c947eaeb5bc72698094208223915009356ecf3c4fba67547fbf840b171ed8526",
+      "source_sha256": "c947eaeb5bc72698094208223915009356ecf3c4fba67547fbf840b171ed8526"
+    }
+  ],
+  "maps": [
+    [
+      16,
+      2
+    ],
+    [
+      15,
+      6
+    ]
+  ]
+}

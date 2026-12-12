@@ -1,0 +1,82 @@
+{
+  "format": "native-map-event-padding-1",
+  "source_sha256": "54fcca2edaeb359867d7bd3fc5bd88687e84ea069488be1b0a011bb3eefae6cc",
+  "verified_working_sha256": "2a603ae15b81b4888b4604fc99c02693b93151de41e90696488e53b48e1599c0",
+  "range": [
+    10450816,
+    10455160
+  ],
+  "padding": [
+    10449803,
+    10459136
+  ],
+  "retained_source_sha256": "dcac278c68ea83f7013ef92d781179057d06cd2e53926f1f7e40074f3899b795",
+  "references": [],
+  "dependencies": [
+    {
+      "start": 542864,
+      "end": 542992,
+      "sha256": "2a68bf1c1a49c8e43da03a08ccc706abcb67520c0313bf3834cf6665a27b0a50"
+    },
+    {
+      "start": 543580,
+      "end": 543704,
+      "sha256": "cde586887f6cec1fad99b2a6dc7ec6f256a06d6a300b55735d1fdb09231e43e6"
+    },
+    {
+      "start": 643076,
+      "end": 643148,
+      "sha256": "bf9f0bc5ba13085af1ecd3266214a699fb10dd6b45663999571c63326114ab53"
+    },
+    {
+      "start": 643212,
+      "end": 643316,
+      "sha256": "a2831bbfd361d9d5c14cf5c86daa03b9eed385de60db0bf96ede42044c51d7aa"
+    },
+    {
+      "start": 643356,
+      "end": 643436,
+      "sha256": "4b4073d59e6310afe776afa45c21a9a4b140ccc98df515802bb1f66d20788753"
+    },
+    {
+      "start": 4737124,
+      "end": 4737128,
+      "sha256": "0e707b8d511c5d0b76594e3e6e8296cc79543ba21470d1e3f6d389d82a21db59"
+    },
+    {
+      "start": 4743800,
+      "end": 4743804,
+      "sha256": "edfb63b6f500ecb0c4f91af1156554d585b4c9b42f3c77d0a3efadfa854c62b2"
+    },
+    {
+      "start": 10449272,
+      "end": 10450816,
+      "sha256": "4d3540ac1fc97dcddc984ee5e78665575a5cc6454fb5fcf4daaf44eb1eb0a570"
+    },
+    {
+      "start": 10455160,
+      "end": 10459340,
+      "sha256": "892ec2f56dbeba3684222f64fdda24bd709768c2c394c0a877858b5cb5892b7a"
+    },
+    {
+      "start": 10831608,
+      "end": 10831612,
+      "sha256": "03a121d5ae620a2ec0eefdf0e1e0a5d33e6d682de16d01f29f509ddf709c0205"
+    },
+    {
+      "start": 10831656,
+      "end": 10831660,
+      "sha256": "7356cf649acefdcaf806277ac6ec212904665706cffc08223b06a874e4e7aabd"
+    },
+    {
+      "start": 11584992,
+      "end": 11584996,
+      "sha256": "775a7a754646c9a8e98f491322b42ce71ce996404f34519a820f842fc72c7e39"
+    },
+    {
+      "start": 13537256,
+      "end": 13537260,
+      "sha256": "094510beb7b4c9ce104e821924af1be95c8c58fea42d75e26f17c1e11c1a83e3"
+    }
+  ]
+}

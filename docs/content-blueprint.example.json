@@ -1,0 +1,60 @@
+{
+  "format": "gba-content-blueprint-1",
+  "move": {
+    "template": 163,
+    "name": "测试水刃",
+    "power": 70,
+    "type": 11,
+    "accuracy": 100,
+    "pp": 20,
+    "category": 0,
+    "priority": 0,
+    "flags": 114,
+    "description": "用高压水刃劈斩，容易击中要害。"
+  },
+  "item": {
+    "template": 181,
+    "name": "训练装置",
+    "price": 3000,
+    "hold_param": 0,
+    "description": "携带时努力值获得量翻倍。",
+    "acquisition": {
+      "wild_carriers": [
+        {"species": 1200, "slots": [800, 800]}
+      ]
+    }
+  },
+  "ability": {
+    "name": "土食",
+    "effect": "earth_eater",
+    "absorb_type": 4,
+    "description": "受到地面属性的招式攻击时，不会受到伤害，而是会回复最大HP的四分之一。"
+  },
+  "species": {
+    "name": "测试新种",
+    "stats": [40, 61, 54, 65, 45, 45],
+    "types": [12, 12],
+    "abilities": [342, 342, 342],
+    "items": [800, 800],
+    "catch_rate": 45,
+    "exp_yield": 62,
+    "ev_yield": 0,
+    "gender_ratio": 127,
+    "egg_cycles": 20,
+    "friendship": 50,
+    "growth": 2,
+    "egg_groups": [1, 1],
+    "evolutions": [
+      {"method": 4, "qualifier": 0, "parameter": 16, "target": 2, "auxiliary": 0}
+    ],
+    "level_up": [
+      {"move": 938, "level": 1},
+      {"move": 1, "level": 5}
+    ],
+    "egg_moves": [938],
+    "tm": {"enable": [0]},
+    "tutor": {"enable": [0]},
+    "tm_moves": {"0": 938},
+    "tutor_moves": {"0": 938}
+  }
+}
