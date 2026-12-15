@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
+<plist version="1.0">
+<dict>
+    <key>CFBundleIdentifier</key><string>dev.gba-tool.launcher</string>
+    <key>CFBundleName</key><string>究极绿宝石开发工具</string>
+    <key>CFBundleDisplayName</key><string>究极绿宝石开发工具</string>
+    <key>CFBundleExecutable</key><string>GBALauncher</string>
+    <key>CFBundleIconFile</key><string>Launcher.icns</string>
+    <key>CFBundlePackageType</key><string>APPL</string>
+    <key>CFBundleDevelopmentRegion</key><string>zh_CN</string>
+    <key>CFBundleShortVersionString</key><string>1.0</string>
+    <key>CFBundleVersion</key><string>1</string>
+    <key>LSMinimumSystemVersion</key><string>11.0</string>
+    <key>NSHighResolutionCapable</key><true/>
+    <key>NSDesktopFolderUsageDescription</key><string>需要读取工具目录中的 Python 脚本、工程与 ROM，并在保存时写入你的修改。</string>
+    <key>NSDocumentsFolderUsageDescription</key><string>用于读取和保存你选择的本机工程。</string>
+    <key>NSDownloadsFolderUsageDescription</key><string>用于读取下载的工具目录和你选择的工程。</string>
+</dict>
+</plist>

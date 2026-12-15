@@ -12,6 +12,7 @@ from .item_icon import item_icon_spans
 from .resource_manager import TABLES as RESOURCE_TABLES, VERIFIED_SHA256
 from .resources import ResourceError
 from .rom import RomError
+from .rom_profiles import NEXT108_SHA256, NEXT108_TRANSACTIONS, journal_checkpoint
 from .web_engine_reference import move_effect_script_slot
 
 _MAIN_ROWS = {"species": "宝可梦基础资料", "moves": "招式战斗数值", "items": "道具资料"}
@@ -20,7 +21,7 @@ _TABLE_ROWS = {**_MAIN_ROWS, "abilities": "特性名称", "dex": "全国图鉴�
                "tm_moves": "学习器招式编号", "tutor_moves": "教学招式编号"}
 _SPECIES_TABLES = {"species", "evolutions", "level_up", "egg", "tm", "tutor"}
 # SHA and applied transaction count of the packaged next108 build receipt.
-_CHECKPOINTS = {"eb08d184c73b67a568feebb811a436e7add79ca42610e4dd44e3e41be222523e": 747}
+_CHECKPOINTS = {NEXT108_SHA256: NEXT108_TRANSACTIONS}
 IMAGE_ROLES = {
     "front_sprite": "正面精灵图", "back_sprite": "背面精灵图", "icon": "宝可梦小图标",
     "normal_palette": "普通调色板", "shiny_palette": "异色调色板", "icon_palette": "小图标调色板",
@@ -64,15 +65,7 @@ class RomMap:
         if (index is None or getattr(project.adapter, "id", None) != UltimateEmerald55Adapter.id
                 or rom.sha256 != VERIFIED_SHA256 or len(rom.history) <= index):
             return None
-        data = bytearray(rom.data)
-        for transaction in reversed(rom.history[index:]):
-            for change in reversed(transaction.changes):
-                start, end = change.offset, change.offset + len(change.after)
-                if (start < 0 or end > len(data) or len(change.before) != len(change.after)
-                        or data[start:end] != change.after):
-                    return None
-                data[start:end] = change.before
-        return bytes(data) if sha256(data).hexdigest() == self.sha256 else None
+        return journal_checkpoint(rom, index, self.sha256)
 
     @cached_property
     def compressed_report(self):

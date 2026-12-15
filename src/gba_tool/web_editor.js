@@ -28,7 +28,7 @@
     const saveButton = buttons.find((button) => button.dataset.action === 'save');
     const saveLabel = node('save-label');
     const saveIcon = node('save-icon');
-    const projectActions = new Set(['latest', 'open', 'open-map-project']);
+    const projectActions = new Set(['latest', 'open', 'open-map-project', 'fork']);
     const reloadActions = new Set(['update', 'undo', 'redo', 'copy', 'import', 'patch_apply']);
     const source = {project: null, tables: [], undo: false, redo: false};
     let table = '';
@@ -39,11 +39,18 @@
     let engineRequest = 0;
     let busy = false;
 
+    const studioElement = node('studio');
+    const studio = window.createStudio({
+        read: (kind, key) => request(query('./api/visual', {kind, ...(key ? {key} : {}), revision: source.revision})),
+        changeRoute, status, ask, apply: applyAction,
+        update: changed => { dirty = changed; syncEditState(); },
+    });
     const query = (path, params) => `${path}?${new URLSearchParams(params)}`;
     const entryIndex = () => Number.isSafeInteger(history.state?.workbenchEntry) ? history.state.workbenchEntry : null;
     const routeFor = (href) => {
         const url = new URL(href, window.location.href);
-        return {url, view: url.searchParams.get('view') === 'rom' ? 'rom' : 'editor'};
+        const view = url.searchParams.get('view');
+        return {url, view: view === 'rom' || studio.isView(view) ? view : 'editor'};
     };
     const initialRoute = routeFor(window.location.href);
     let activeRoute = initialRoute;
@@ -141,7 +148,7 @@
     function setWorkspace(result) {
         Object.assign(source, result);
         source.romMap = result.romMap || null;
-        mapLink.hidden = currentView === 'editor' && !source.romMap?.href;
+        mapLink.hidden = currentView !== 'rom' && !source.romMap?.href;
         const {project} = source;
         const label = node('project-name');
         const delivery = /^ue56-(next\d+)-development$/.exec(project?.name);
@@ -418,20 +425,19 @@
         }
         currentView = view;
         editorView.hidden = view !== 'editor';
-        node('editor-tools').hidden = editorView.hidden;
+        studioElement.hidden = !studio.isView(view);
+        node('editor-tools').hidden = view === 'rom';
         mapElement.hidden = view !== 'rom';
-        if (view === 'editor') {
-            editorLink.setAttribute('aria-current', 'page');
-            mapLink.removeAttribute('aria-current');
-        } else {
-            mapLink.setAttribute('aria-current', 'page');
-            editorLink.removeAttribute('aria-current');
+        for (const link of [editorLink, mapLink, ...document.querySelectorAll('[data-studio]')]) {
+            if (routeFor(link.href).view === view) link.setAttribute('aria-current', 'page');
+            else link.removeAttribute('aria-current');
         }
-        mapLink.hidden = view === 'editor' && ready && !source.romMap?.href;
+        mapLink.hidden = view !== 'rom' && ready && !source.romMap?.href;
         const skip = node('skip-view');
-        skip.href = view === 'rom' ? '#rom-view' : '#editor';
-        skip.textContent = view === 'rom' ? '跳到 ROM 地址图' : '跳到记录详情';
-        if (leavingMap && editorPosition) {
+        skip.href = view === 'rom' ? '#rom-view' : studioElement.hidden ? '#editor' : '#studio-pane';
+        skip.textContent = view === 'rom' ? '跳到 ROM 地址图' : studioElement.hidden ? '跳到记录详情' : '跳到资源详情';
+        if (switching && !studioElement.hidden) window.scrollTo(0, 0);
+        if (switching && view === 'editor' && editorPosition) {
             window.scrollTo(0, editorPosition.windowTop);
             editor.scrollTop = editorPosition.editorTop;
             list.scrollTop = editorPosition.listTop;
@@ -439,7 +445,7 @@
                 (editorPosition.focus?.isConnected ? editorPosition.focus : editorLink).focus({preventScroll: true});
             }
         }
-        if (leavingEditor) {
+        if (switching && view === 'rom') {
             window.scrollTo(0, mapPosition?.windowTop ?? 0);
             mapElement.scrollTop = mapPosition?.mapTop ?? 0;
             if (editorView.contains(focus)) mapElement.focus({preventScroll: true});
@@ -496,6 +502,29 @@
         writeRoute(routeFor(href), true);
     }
 
+    async function openStudio(route) {
+        const {view, url} = route;
+        const key = url.searchParams.get('key');
+        setView(view);
+        try {
+            await studio.show(view, key, source);
+            // Remember the actual first item, so Back and reload restore it too.
+            if (!key && studio.key) url.searchParams.set('key', studio.key);
+            const warp = url.searchParams.get('warp');
+            if (view === 'scene' && warp !== null &&
+                (!/^\d{1,3}$/.test(warp) || !studio.focusWarp(Number(warp)))) {
+                status('已打开地图，未找到传送落点。');
+                return true;
+            }
+            status('就绪');
+        } catch (error) {
+            status(error.message, 'error');
+            if (studio.kind === view) return false;
+            studio.error(view, error.message);
+        }
+        return true;
+    }
+
     async function changeRoute(href, fromHistory = false) {
         const route = routeFor(href);
         if (route.url.origin !== activeRoute.url.origin || route.url.pathname !== activeRoute.url.pathname) return false;
@@ -505,18 +534,41 @@
             return true;
         }
         const locating = route.view === 'editor' && recordFromParams(route.url.searchParams);
-        if (modalOpen() || routing || (ready && busy) || (!ready && locating)) {
+        if (modalOpen() || routing || (ready && busy) || (!ready && (locating || studio.isView(route.view)))) {
             if (fromHistory) restoreRoute();
             else if (!ready && locating) status('工程正在加载。载入后可打开对应条目。');
             return false;
         }
         if (!fromHistory && route.url.href === activeRoute.url.href) {
             if (route.view === 'rom') showMap(route);
+            else if (route.view === 'scene' && route.url.searchParams.has('warp')) await openStudio(route);
             return true;
         }
         routing = true;
         try {
-            if (route.view === 'rom') {
+            const key = route.url.searchParams.get('key');
+            const sameResource = studio.kind === route.view && (!key || studio.key === key);
+            if (route.view !== 'rom' && !sameResource && (studio.kind || studio.isView(route.view))) {
+                if (!await resolveDraft()) {
+                    if (fromHistory) restoreRoute();
+                    return false;
+                }
+                if (dirty) {
+                    if (studio.kind) studio.reset();
+                    else if (!await work('正在恢复资料…', async () => { await loadSelection(table, selectedId); return true; })) {
+                        if (fromHistory) restoreRoute();
+                        return false;
+                    }
+                }
+                if (!studio.isView(route.view)) studio.clear();
+            }
+            if (studio.isView(route.view)) {
+                if (!fromHistory && currentView === 'editor') snapshotEditorRoute();
+                if (!await work('正在读取资源…', () => openStudio(route))) {
+                    if (fromHistory) restoreRoute();
+                    return false;
+                }
+            } else if (route.view === 'rom') {
                 if (!fromHistory && currentView === 'editor') snapshotEditorRoute();
                 showMap(route);
             } else if (!await showEditor(route)) {
@@ -527,7 +579,7 @@
                 activeEntry = entryIndex() ?? activeEntry;
                 activeRoute = route;
             } else {
-                writeRoute(route);
+                if (route.url.href !== activeRoute.url.href) writeRoute(route);
             }
             return true;
         } finally {
@@ -546,7 +598,7 @@
         const active = document.activeElement;
         const focus = loadingProject || editor.contains(active) || active === search || active === tableSelect ? active : null;
         busy = true;
-        editor.inert = true;
+        editor.inert = studioElement.inert = true;
         if (loadingProject) document.body.setAttribute('data-loading-project', '');
         setControls();
         statusbar.setAttribute('aria-busy', 'true');
@@ -558,7 +610,7 @@
             return false;
         } finally {
             busy = false;
-            editor.inert = false;
+            editor.inert = studioElement.inert = false;
             statusbar.removeAttribute('aria-busy');
             if (loadingProject) document.body.removeAttribute('data-loading-project');
             setControls();
@@ -612,8 +664,9 @@
 
     async function applyVisibleDraft() {
         if (!dirty) return true;
-        if (busy || !applyDraft) return false;
+        if (busy || (!applyDraft && !studio.kind)) return false;
         try {
+            if (studio.kind) return Boolean(await studio.apply());
             if (await applyDraft()) return true;
         } catch (error) {
             status(error.message || '未能应用草稿。', 'error');
@@ -672,6 +725,7 @@
     }
 
     const actionText = {
+        visual: '正在校验并应用资源修改…', fork: '正在创建并打开工程副本…',
         latest: '正在打开最新版…', open: '正在打开工程…', save: '正在保存工程…', build: '正在构建 ROM…',
         undo: '正在撤销…', redo: '正在重做…', validate: '正在校验工程…', update: '正在应用修改…',
         copy: '正在复制条目…', import: '正在导入表格…', patch_create: '正在生成补丁…', patch_apply: '正在导入补丁…',
@@ -694,6 +748,7 @@
             try {
                 if (loadingProject) {
                     status('正在读取资料表和条目…');
+                    studio.clear();
                     editorPosition = null;
                     await loadSelection('', null);
                     const linked = await selectWorkspaceRecord();
@@ -701,6 +756,21 @@
                         writeRoute(routeFor('./?view=editor'), true);
                     }
                     message = linked || message;
+                    if (studio.isView(currentView)) {
+                        await openStudio(activeRoute);
+                        writeRoute(activeRoute, true);
+                    }
+                } else if (action === 'visual' || (studio.kind && (reloadActions.has(action) || action === 'build'))) {
+                    const view = studio.kind, key = studio.key;
+                    const restoreMap = currentView === 'rom';
+                    if (action !== 'visual') await loadSelection(table, selectedId, {fresh: true});
+                    try {
+                        await studio.show(view, key, source);
+                    } catch (error) {
+                        studio.error(view, error.message);
+                        message += ' ' + error.message;
+                    }
+                    if (restoreMap) setView('rom');
                 } else if (action === 'copy') {
                     search.value = '';
                     typeSelect.value = '';
@@ -725,6 +795,30 @@
 
     async function command(action) {
         if (busy || modalOpen()) return;
+        if (action === 'history') {
+            await work('正在读取修改记录…', async () => {
+                const report = await request('./api/history');
+                const list = create('div', undefined, 'validation-list');
+                for (const [index, item] of report.history.entries()) {
+                    const line = create('div', undefined, 'history-line');
+                    const offset = item.offset === null ? '' : ' · 起点 0x' + item.offset.toString(16).toUpperCase();
+                    line.append(create('strong', `#${report.count - index}  ${item.label}`),
+                        create('small', `${item.count} 处写入 · ${item.size} B${offset}`));
+                    list.append(line);
+                }
+                status('就绪');
+                await ask({title: '修改记录', note: `共 ${report.count} 笔，显示最近 ${report.history.length} 笔已应用事务。`,
+                    content: list, confirm: '关闭', cancel: false});
+            });
+            return;
+        }
+        if (action === 'fork') {
+            const params = await ask({title: '另存为独立工程', confirm: hasUnsaved() ? '保存后创建并打开' : '创建并打开',
+                note: '复制基准 ROM 和已保存的事务，之后的编辑只影响新副本。相对路径从工具目录计算。',
+                fields: [{key: 'path', label: '新建工程目录', required: true, placeholder: 'workspace/我的版本'}]});
+            if (params && await saveProject()) await applyAction('fork', params);
+            return;
+        }
         if (projectActions.has(action)) {
             const path = action === 'open-map-project' ? linkedProjectPath() : null;
             if (action === 'open-map-project' && !path) return;
@@ -851,7 +945,7 @@
     document.addEventListener('click', (event) => {
         if (!node('more').contains(event.target)) node('more').open = false;
         if (event.defaultPrevented || event.button !== 0 || event.ctrlKey || event.metaKey || event.shiftKey || event.altKey) return;
-        const link = event.target.closest('#editor-view-link, #rom-map-link, a[data-rom-map-link]');
+        const link = event.target.closest('#editor-view-link, #rom-map-link, a[data-rom-map-link], a[data-studio], a[data-studio-link]');
         if (!link) return;
         event.preventDefault();
         void changeRoute(link.href);
@@ -874,7 +968,14 @@
         }
         if (!(event.ctrlKey || event.metaKey) || event.altKey) return;
         const key = event.key.toLowerCase();
-        if (key === 'f' && currentView === 'rom') {
+        if (!studioElement.hidden && key === 'f') {
+            event.preventDefault();
+            studio.focusSearch();
+        } else if (!studioElement.hidden && !busy && (key === 'z' || key === 'y') &&
+            !event.target.closest('input,textarea,[contenteditable]')) {
+            event.preventDefault();
+            studio.undo(key === 'y' || event.shiftKey);
+        } else if (key === 'f' && currentView === 'rom') {
             event.preventDefault();
             mapView.focusSearch();
         } else if (key === 'f' && !search.disabled) {
@@ -904,6 +1005,11 @@
             const linked = await selectWorkspaceRecord();
             if (!source.project) emptyEditor('尚未打开工程', result.message);
             ready = true;
+            if (studio.isView(activeRoute.view)) {
+                await openStudio(activeRoute);
+                writeRoute(activeRoute, true);
+                return true;
+            }
             status(linked || result.message || (source.project ? '就绪' : '尚未打开工程。'),
                 !source.project && result.message ? 'error' : 'normal');
             return true;

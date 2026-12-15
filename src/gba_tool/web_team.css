@@ -1,0 +1,47 @@
+.team-editor { container-type: inline-size; min-width: 0; }
+.team-toolbar, .team-batch, .team-title, .team-stats { display: flex; align-items: center; gap: 7px; }
+.team-toolbar { justify-content: space-between; flex-wrap: wrap; margin-bottom: 12px; gap: 10px 20px; }
+.team-batch { flex-wrap: wrap; font-size: .9rem; }
+.team-batch > input { margin-inline-start: 6px; }
+.team-editor input[type="number"]:not([type="radio"]):not([type="checkbox"]) {
+    width: 5rem; padding: 4px 6px; min-height: 34px; text-align: center; font-variant-numeric: tabular-nums;
+}
+.team-editor input[type="number"]:invalid { color: var(--error); border-color: var(--error); }
+.team-list { display: grid; grid-template-columns: repeat(auto-fill, minmax(min(100%, 310px), 1fr)); gap: 14px; }
+.team-card {
+    display: grid; min-width: 0; gap: 9px; align-content: start; padding: 12px;
+    border: 1px solid var(--line); border-radius: 8px; background: var(--paper);
+}
+.team-card.is-edited { border-color: var(--accent-line); box-shadow: inset 3px 0 var(--accent); }
+.team-title {
+    padding: 8px 10px; margin: -12px -12px 0; border-radius: 8px 8px 0 0; background: var(--panel);
+    border-bottom: 1px solid var(--line);
+}
+.team-title > span { font: .85rem var(--data-font); color: var(--muted); }
+.team-title img { image-rendering: pixelated; flex: none; }
+.team-card button {
+    display: block; min-height: 34px; min-width: 0; overflow: hidden; text-overflow: ellipsis;
+    text-align: start; border-color: var(--line); font-size: .93rem; padding: 5px 8px;
+}
+.team-card .team-species { flex: 1; font-size: 1rem; font-weight: 650; }
+.team-card .team-species:hover:not(:disabled) { background: var(--paper); }
+.team-title button:last-child {
+    text-align: center; width: 34px; padding: 0; color: var(--muted); border-color: transparent; background: transparent;
+}
+.team-card :is(button, input):disabled { opacity: 1; color: var(--muted); background: var(--panel); }
+.team-title button:last-child:disabled { opacity: .45; }
+.team-stats { font-size: .95rem; }
+.team-stats > span { font-size: .9rem; color: var(--muted); }
+.team-stats > button { flex: 1; }
+.team-moves { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 6px; }
+.team-picker :is(input[type="search"], select) { width: 100%; min-width: 0; }
+.team-picker select { padding: 3px; }
+.team-picker option { padding: 6px 8px; border-radius: 4px; }
+@container (max-width: 370px) {
+    .team-batch { gap: 4px; }
+    .team-batch button { padding-inline: 5px; }
+    .team-batch > input { margin-inline-start: 0; }
+    .team-toolbar { gap: 8px; }
+    .team-card { padding: 9px; }
+    .team-title { margin: -9px -9px 0; padding: 6px; gap: 5px; }
+}

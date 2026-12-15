@@ -17,6 +17,7 @@ from pathlib import Path
 import re
 
 VERIFIED_SHA256 = "54fcca2edaeb359867d7bd3fc5bd88687e84ea069488be1b0a011bb3eefae6cc"
+NEXT108_SHA256 = "eb08d184c73b67a568feebb811a436e7add79ca42610e4dd44e3e41be222523e"
 # A different UE55 build found in the workspace (究极绿宝石5.5.gba). Its table
 # layout is shifted by -0x40 from 0x1D5xxxx onward and its battle code differs.
 VARIANT_SHA256 = "2c33a082a8d8d3ee70e8ba36f9f565572d4ac0510b4b9b31099de0413702a8ac"
@@ -222,3 +223,22 @@ def _adapter_name(fingerprint):
     if factory is None:
         raise ValueError("No adapter registered for this fingerprint")
     return factory.name
+
+
+# The next108 release receipt records this many transactions.
+NEXT108_TRANSACTIONS = 747
+
+
+def journal_checkpoint(rom, index, digest):
+    """Reverse only verified post-images to recover the exact published ROM."""
+    if len(rom.history) < index:
+        return None
+    data = bytearray(rom.data)
+    for transaction in reversed(rom.history[index:]):
+        for change in reversed(transaction.changes):
+            start, end = change.offset, change.offset + len(change.after)
+            if (start < 0 or end > len(data) or len(change.before) != len(change.after)
+                    or data[start:end] != change.after):
+                return None
+            data[start:end] = change.before
+    return bytes(data) if hashlib.sha256(data).hexdigest() == digest else None

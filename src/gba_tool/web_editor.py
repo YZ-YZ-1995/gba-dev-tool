@@ -11,6 +11,7 @@ from time import strftime
 from urllib.parse import parse_qs, urlencode, urlsplit
 import webbrowser
 
+from . import web_assets
 from .item_icon import preview_item_icon
 from .project import Project
 from .rom import RomError
@@ -21,6 +22,9 @@ from .web_rom_map import load_rom_map
 
 
 _STATIC = {
+    **{f"/web_{name}.{ext}": (f"web_{name}.{ext}", f"text/{mime}; charset=utf-8")
+       for name in ("studio", "scene", "character", "encounters", "team")
+       for ext, mime in (("css", "css"), ("js", "javascript"))},
     "/web_icons.js": ("web_icons.js", "text/javascript; charset=utf-8"),
     "/web_icons.svg": ("web_icons.svg", "image/svg+xml"),
     "/": ("web_editor.html", "text/html; charset=utf-8"),
@@ -218,6 +222,14 @@ class Workbench:
             project.save()
             self.saved = self.stamp()
             message = "项目已保存。"
+        elif action == "visual":
+            message = web_assets.apply(self, arguments)
+        elif action == "fork":
+            if before != self.saved:
+                raise RomError("请先保存当前工程，再创建副本。")
+            output = project.fork(_path(arguments.get("path")))
+            self.load(_read_project(output, None))
+            return self.state()
         elif action == "build":
             output = self.output(arguments.get("path"), ".gba")
             if output.suffix.lower() != ".gba":
@@ -354,7 +366,7 @@ class Handler(BaseHTTPRequestHandler):
         self.send_header("X-Content-Type-Options", "nosniff")
         self.send_header("Cross-Origin-Resource-Policy", "same-origin")
         self.send_header("Content-Security-Policy", "default-src 'self'; script-src 'self'; "
-                         "style-src 'self' 'unsafe-inline'; frame-ancestors 'none'; object-src 'none'; base-uri 'none'")
+                         "img-src 'self' data: blob:; style-src 'self' 'unsafe-inline'; frame-ancestors 'none'; object-src 'none'; base-uri 'none'")
         if filename:
             self.send_header("Content-Disposition", f'attachment; filename="{filename}"')
         if encoding:
@@ -429,11 +441,24 @@ class Handler(BaseHTTPRequestHandler):
                 if failure is not None:
                     self.send_json(failure, status=400)
                     return
-            elif not post and route in ("/api/state", "/api/rows", "/api/record", "/api/export", "/api/asset"):
+            elif not post and route in ("/api/state", "/api/visual", "/api/history", "/api/rows", "/api/record", "/api/export", "/api/asset"):
                 query = {key: values[0] for key, values in parse_qs(request.query, max_num_fields=12).items()}
                 with workbench.lock:
                     if route == "/api/state":
                         result = workbench.state()
+                    elif route == "/api/visual":
+                        if query.get("revision") != str(workbench.revision):
+                            raise RomError("工程已更新，请刷新页面后重试。")
+                        result = web_assets.read(workbench, query.get("kind"), query.get("key"))
+                    elif route == "/api/history":
+                        if not workbench.project:
+                            raise RomError("请先打开工程。")
+                        rom = workbench.project.rom
+                        result = {"count": len(rom.history), "history": [
+                            {"label": entry.label, "count": len(entry.changes),
+                             "size": sum(len(c.after) for c in entry.changes),
+                             "offset": entry.changes[0].offset if entry.changes else None}
+                            for entry in reversed(rom.history[-50:])]}
                     elif route == "/api/rows":
                         table = workbench.table(query.get("table"), reference=True)
                         workbench.require_map_rom(query.get("rom"), query.get("scope"), table)

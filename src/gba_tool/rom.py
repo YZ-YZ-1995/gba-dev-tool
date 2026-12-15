@@ -32,6 +32,9 @@ class Transaction:
     recycled_before: list[tuple[int, int]] = field(default_factory=list)
     recycled_after: list[tuple[int, int]] = field(default_factory=list)
     allocation_events: list[tuple[int, str, int, int]] = field(default_factory=list)
+    # Reconstructed from the resource's validated edit plan during replay.
+    # Never trust a serialized permission or turn it into general ROM access.
+    verified_writes: frozenset[tuple[int, bytes]] = frozenset()
 
 
 class RomImage:
@@ -254,7 +257,8 @@ class RomImage:
     def write(self, offset, data, label="Edit ROM"):
         data = bytes(data)
         self._bounds(offset, len(data))
-        if not self._writable(offset, offset + len(data)) and not (
+        verified = self._pending and (offset, data) in self._pending.verified_writes
+        if not verified and not self._writable(offset, offset + len(data)) and not (
                 data == b"\xff" * len(data)
                 and self._writable(offset, offset + len(data), allocations=[], recycled=[])):
             raise RomError(f"Write at 0x{offset:X} is outside verified regions / allocated space")
@@ -414,6 +418,8 @@ class RomImage:
             # of the before/after allocation sets.
             allowed = sorted(set(entry.allocations_before) | set(entry.allocations_after))
             for c in entry.changes:
+                if (c.offset, c.after) in entry.verified_writes:
+                    continue
                 if not self._writable(c.offset, c.offset + len(c.after),
                                       allocations=allowed if c.allocations is None else c.allocations,
                                       recycled=entry.recycled_before if c.recycled is None else c.recycled) and not (

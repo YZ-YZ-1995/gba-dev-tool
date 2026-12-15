@@ -9,7 +9,17 @@
 <link rel="stylesheet" href="./web_record.css">
 <link rel="stylesheet" href="./web_learnsets.css">
 <link rel="stylesheet" href="./web_map.css">
+<link rel="stylesheet" href="./web_studio.css">
+<link rel="stylesheet" href="./web_scene.css">
+<link rel="stylesheet" href="./web_character.css">
+<link rel="stylesheet" href="./web_encounters.css">
+<link rel="stylesheet" href="./web_team.css">
 <script defer src="./web_icons.js"></script>
+<script defer src="./web_studio.js"></script>
+<script defer src="./web_scene.js"></script>
+<script defer src="./web_character.js"></script>
+<script defer src="./web_encounters.js"></script>
+<script defer src="./web_team.js"></script>
 <script defer src="./web_learnsets.js"></script>
 <script defer src="./web_record.js"></script>
 <script defer src="./web_map.js"></script>
@@ -54,6 +64,18 @@
         <a class="button" id="editor-view-link" href="./?view=editor" aria-current="page">
             <svg class="icon" aria-hidden="true"><use href="./web_icons.svg#table-2"/></svg>资料编辑
         </a>
+        <a class="button" data-studio="character" href="./?view=character">
+            <svg class="icon" aria-hidden="true"><use href="./web_icons.svg#character"/></svg>人物图片
+        </a>
+        <a class="button" data-studio="scene" href="./?view=scene">
+            <svg class="icon" aria-hidden="true"><use href="./web_icons.svg#scene"/></svg>地图编辑
+        </a>
+        <a class="button" data-studio="team" href="./?view=team">
+            <svg class="icon" aria-hidden="true"><use href="./web_icons.svg#team"/></svg>训练家队伍
+        </a>
+        <a class="button" data-studio="encounter" href="./?view=encounter">
+            <svg class="icon" aria-hidden="true"><use href="./web_icons.svg#encounter"/></svg>野外遭遇
+        </a>
         <a class="button" id="rom-map-link" href="./?view=rom" hidden>
             <svg class="icon" aria-hidden="true"><use href="./web_icons.svg#map"/></svg>ROM 地址图
         </a>
@@ -86,6 +108,8 @@
                 <svg class="icon" aria-hidden="true"><use href="./web_icons.svg#ellipsis"/></svg>
             </summary>
             <div class="menu-items">
+                <button type="button" data-action="fork" disabled><svg class="icon" aria-hidden="true"><use href="./web_icons.svg#copy"/></svg>另存为独立工程…</button>
+                <button type="button" data-action="history" disabled><svg class="icon" aria-hidden="true"><use href="./web_icons.svg#rotate-ccw"/></svg>查看修改记录…</button>
                 <button type="button" data-action="copy" disabled><svg class="icon" aria-hidden="true"><use href="./web_icons.svg#copy"/></svg>复制到现有条目…</button>
                 <button type="button" data-action="import" disabled><svg class="icon" aria-hidden="true"><use href="./web_icons.svg#upload"/></svg>从文件导入表格…</button>
                 <a class="button" id="export-json" aria-disabled="true" download><svg class="icon" aria-hidden="true"><use href="./web_icons.svg#download"/></svg>导出 JSON 表格</a>
@@ -127,6 +151,42 @@
         </div>
     </aside>
     <section class="editor" id="editor" aria-label="记录详情" tabindex="-1"></section>
+</main>
+<main class="workspace studio" id="studio" hidden>
+    <aside class="catalog" aria-labelledby="studio-heading">
+        <div class="catalog-heading">
+            <h2 id="studio-heading"></h2>
+            <small id="studio-count" role="status"></small>
+            <button type="button" id="studio-toggle" aria-expanded="false" aria-controls="studio-catalog">查找条目</button>
+        </div>
+        <div id="studio-catalog">
+            <div class="catalog-controls">
+                <label class="catalog-search">
+                    <svg class="icon search-icon" aria-hidden="true"><use href="./web_icons.svg#search"/></svg>
+                    <input type="search" id="studio-search" aria-label="查找资源" autocomplete="off" spellcheck="false">
+                    <kbd aria-hidden="true">Ctrl F</kbd>
+                </label>
+                <div class="studio-filter">
+                    <select id="studio-group" aria-label="资源分类"></select>
+                    <label><input type="checkbox" id="studio-writable">仅可编辑</label>
+                </div>
+            </div>
+            <ul class="catalog-list" id="studio-list" aria-label="资源列表"></ul>
+        </div>
+    </aside>
+    <section class="studio-pane" id="studio-pane" tabindex="-1" aria-label="资源详情">
+        <header class="studio-top">
+            <div><h1 id="studio-name"></h1><div id="studio-info"></div></div>
+            <div class="studio-actions">
+                <span id="studio-summary" role="status"></span>
+                <button type="button" id="studio-undo" title="撤销本次编辑中的一步 (Ctrl+Z)" aria-label="撤销一步" disabled><svg class="icon" aria-hidden="true"><use href="./web_icons.svg#undo-2"/></svg></button>
+                <button type="button" id="studio-redo" title="重做一步 (Ctrl+Shift+Z)" aria-label="重做一步" disabled><svg class="icon" aria-hidden="true"><use href="./web_icons.svg#redo-2"/></svg></button>
+                <button type="button" id="studio-reset" disabled>重置</button>
+            </div>
+        </header>
+        <p id="studio-notice" hidden></p>
+        <div id="studio-host"></div>
+    </section>
 </main>
 <section id="rom-view" class="rom-view" role="main" aria-labelledby="rom-title" tabindex="-1" hidden>
   <div class="rom-frame">

@@ -80,7 +80,8 @@ class ProjectOpenCache:
     @classmethod
     def create(cls, directory, source_digest, journal_digest):
         try:
-            project = sha256(os.fsencode(os.path.normcase(directory))).digest()
+            # macOS exposes the same temp folder under /var and /private/var.
+            project = sha256(os.fsencode(os.path.normcase(Path(directory).resolve()))).digest()
             folder = _cache_directory()
             identity = project + source_digest + journal_digest + _tool_digest()
             return cls(folder / f"{project.hex()}.bin", _secret(folder), identity)

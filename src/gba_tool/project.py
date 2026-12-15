@@ -1230,6 +1230,9 @@ class Project:
                     or any(a[0] > b[0] for a, b in zip(events, events[1:]))):
                 raise RomError("Invalid allocation event journal")
         with self.rom.transaction(entry["label"]):
+            if entry["label"].startswith("可视编辑 · "):
+                from .visual_assets import authorize_replay
+                authorize_replay(self, entry)
             # Legacy journals authorize the validated before/after allocation union.
             if events is None:
                 self.rom.allocations = sorted({*map(tuple, self.rom.allocations), *after})
